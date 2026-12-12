@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="仅放大突破当日的六段行情。图外的 20 日历史须先核对。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>海龟汤，当日假突破 · K 线图</title>
+<desc>仅放大突破当日的六段行情。图外的 20 日历史须先核对。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,176.28 L297,176.28" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="180.28" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">97.5</text>
+<path d="M45,137.67 L297,137.67" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="141.67" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,99.06 L297,99.06" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="103.06" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">102.5</text>
+<path d="M45,60.44 L297,60.44" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="64.44" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M47.1,137.67 L294.9,137.67" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M294.9,137.67 L300,137.67" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,137.67 L308,137.67" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 104　高 106　低 103　收 105</title>
+<path d="M66,45 L66,91.33" stroke="#0e897b" stroke-width="1.45" />
+<rect x="57.5" width="17" y="60.44" height="15.44" rx="1" fill="#0e897b"/>
+</g>
+<text x="66" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 105　高 105　低 101　收 102</title>
+<path d="M108,60.44 L108,122.22" stroke="#d4504c" stroke-width="1.45" />
+<rect x="99.5" width="17" y="60.44" height="46.33" rx="1" fill="#d4504c"/>
+</g>
+<text x="108" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 102　高 102　低 97　收 99</title>
+<path d="M150,106.78 L150,184" stroke="#d4504c" stroke-width="1.45" />
+<rect x="141.5" width="17" y="106.78" height="46.33" rx="1" fill="#d4504c"/>
+</g>
+<text x="150" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 99　高 100　低 98　收 99</title>
+<path d="M192,137.67 L192,168.56" stroke="#506366" stroke-width="1.45" />
+<rect x="183.5" width="17" y="153.11" height="1.8" rx="1" fill="#506366"/>
+</g>
+<text x="192" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 99　高 102　低 99　收 101</title>
+<path d="M234,106.78 L234,153.11" stroke="#0e897b" stroke-width="1.45" />
+<rect x="225.5" width="17" y="122.22" height="30.89" rx="1" fill="#0e897b"/>
+</g>
+<text x="234" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 101　高 105　低 100　收 104</title>
+<path d="M276,60.44 L276,137.67" stroke="#0e897b" stroke-width="1.45" />
+<rect x="267.5" width="17" y="75.89" height="46.33" rx="1" fill="#0e897b"/>
+</g>
+<text x="276" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<text x="312" y="142.37" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">20 日旧低</text>
+<path d="M234,106.78 L234,24" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="234" cy="106.78" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="234" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">当天收回</text>
+<path d="M150,184 L150,203" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="150" cy="184" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="150" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">跌破</text>
+</svg>

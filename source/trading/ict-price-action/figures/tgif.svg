@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="每根为一天。周五收盘 113，回撤了 7 ÷ 30，约为 23.3%。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>周末前的回吐 · K 线图</title>
+<desc>每根为一天。周五收盘 113，回撤了 7 ÷ 30，约为 23.3%。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,152.4 L297,152.4" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="156.4" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
+<path d="M45,110.27 L297,110.27" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="114.27" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">104</text>
+<path d="M45,68.13 L297,68.13" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="72.13" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">112</text>
+<path d="M45,26 L297,26" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<path d="M47.52,184 L294.48,184" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M198.72,26 L294.48,26" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<rect x="249.12" y="57.6" width="45.36" height="15.8" fill="#975922" fill-opacity=".115" stroke="#975922" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M294.48,26 L300,26" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,26 L308,26" stroke="#315a9f" stroke-width="1" />
+<path d="M294.48,65.5 L300,65.5" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,65.5 L308,65.5" stroke="#975922" stroke-width="1" />
+<path d="M294.48,184 L300,184" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,184 L308,184" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 94　高 100　低 90　收 99</title>
+<path d="M70.2,131.33 L70.2,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="61.7" width="17" y="136.6" height="26.33" rx="1" fill="#0e897b"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">一</text>
+<g>
+<title>第 2 根　开 99　高 109　低 98　收 108</title>
+<path d="M120.6,83.93 L120.6,141.87" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="89.2" height="47.4" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">二</text>
+<g>
+<title>第 3 根　开 108　高 116　低 106　收 115</title>
+<path d="M171,47.07 L171,99.73" stroke="#0e897b" stroke-width="1.45" />
+<rect x="162.5" width="17" y="52.33" height="36.87" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">三</text>
+<g>
+<title>第 4 根　开 115　高 120　低 113　收 119</title>
+<path d="M221.4,26 L221.4,62.87" stroke="#0e897b" stroke-width="1.45" />
+<rect x="212.9" width="17" y="31.27" height="21.07" rx="1" fill="#0e897b"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">四</text>
+<g>
+<title>第 5 根　开 119　高 119　低 110　收 113</title>
+<path d="M271.8,31.27 L271.8,78.67" stroke="#d4504c" stroke-width="1.45" />
+<rect x="263.3" width="17" y="31.27" height="31.6" rx="1" fill="#d4504c"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">五</text>
+<text x="312" y="30.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">高 120</text>
+<text x="312" y="70.2" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">回吐区</text>
+<text x="312" y="188.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">周低 90</text>
+<path d="M271.8,78.67 L271.8,203" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="271.8" cy="78.67" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="271.8" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">周五回撤</text>
+</svg>

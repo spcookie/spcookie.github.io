@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="取两段影线各自的中点，两者之间的距离和影线重合宽度是两个数。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>隐含 FVG · K 线图</title>
+<desc>取两段影线各自的中点，两者之间的距离和影线重合宽度是两个数。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,173.7 L297,173.7" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="177.7" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
+<path d="M45,132.52 L297,132.52" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="136.52" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">104</text>
+<path d="M45,91.33 L297,91.33" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="95.33" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">112</text>
+<path d="M45,50.15 L297,50.15" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="54.15" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<rect x="97.92" y="101.63" width="196.56" height="46.33" fill="#046a5e" fill-opacity=".115" stroke="#046a5e" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M294.48,124.8 L300,124.8" stroke="#046a5e" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,124.8 L308,124.8" stroke="#046a5e" stroke-width="1" />
+<g>
+<title>第 1 根　开 95　高 105　低 94　收 97</title>
+<path d="M70.2,127.37 L70.2,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="61.7" width="17" y="168.56" height="10.3" rx="1" fill="#0e897b"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 97　高 120　低 96　收 119</title>
+<path d="M120.6,50.15 L120.6,173.7" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="55.3" height="113.26" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 116　高 120　低 104　收 118</title>
+<path d="M171,50.15 L171,132.52" stroke="#0e897b" stroke-width="1.45" />
+<rect x="162.5" width="17" y="60.44" height="10.3" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 118　高 121　低 109　收 112</title>
+<path d="M221.4,45 L221.4,106.78" stroke="#d4504c" stroke-width="1.45" />
+<rect x="212.9" width="17" y="60.44" height="30.89" rx="1" fill="#d4504c"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 112　高 117　低 110　收 115</title>
+<path d="M271.8,65.59 L271.8,101.63" stroke="#0e897b" stroke-width="1.45" />
+<rect x="263.3" width="17" y="75.89" height="15.44" rx="1" fill="#0e897b"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<text x="312" y="129.5" text-anchor="start" font-size="13.5" font-weight="600" fill="#046a5e">隐含区</text>
+<path d="M70.2,147.96 L70.2,24" stroke="#315a9f" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="70.2" cy="147.96" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#315a9f"/>
+<text x="70.2" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#315a9f">中点 101</text>
+<path d="M171,101.63 L171,203" stroke="#315a9f" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="171" cy="101.63" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#315a9f"/>
+<text x="171" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#315a9f">中点 110</text>
+</svg>

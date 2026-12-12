@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 6 根有两个作用。收回 106 下方，同时把这个拒绝块的下沿抬到 105。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>拒绝块 · K 线图</title>
+<desc>第 6 根有两个作用。收回 106 下方，同时把这个拒绝块的下沿抬到 105。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,169.65 L297,169.65" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="173.65" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,121.71 L297,121.71" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="125.71" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M45,73.76 L297,73.76" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="77.76" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">110</text>
+<rect x="158.4" y="45" width="137.2" height="76.71" fill="#b73f3c" fill-opacity=".115" stroke="#b73f3c" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M74.4,112.12 L211.6,112.12" stroke="#975922" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M295.6,83.35 L300,83.35" stroke="#b73f3c" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,83.35 L308,83.35" stroke="#b73f3c" stroke-width="1" />
+<path d="M211.6,112.12 L300,112.12" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,112.12 L308,112.12" stroke="#975922" stroke-width="1" />
+<g>
+<title>第 1 根　开 100　高 104　低 98　收 103</title>
+<path d="M59,131.29 L59,188.82" stroke="#0e897b" stroke-width="1.45" />
+<rect x="51.44" width="15.12" y="140.88" height="28.76" rx="1" fill="#0e897b"/>
+</g>
+<text x="59" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 103　高 109　低 101　收 106</title>
+<path d="M87,83.35 L87,160.06" stroke="#0e897b" stroke-width="1.45" />
+<rect x="79.44" width="15.12" y="112.12" height="28.76" rx="1" fill="#0e897b"/>
+</g>
+<text x="87" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 106　高 107　低 99　收 100</title>
+<path d="M115,102.53 L115,179.24" stroke="#d4504c" stroke-width="1.45" />
+<rect x="107.44" width="15.12" y="112.12" height="57.53" rx="1" fill="#d4504c"/>
+</g>
+<text x="115" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 100　高 104　低 99　收 102</title>
+<path d="M143,131.29 L143,179.24" stroke="#0e897b" stroke-width="1.45" />
+<rect x="135.44" width="15.12" y="150.47" height="19.18" rx="1" fill="#0e897b"/>
+</g>
+<text x="143" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 102　高 113　低 101　收 103</title>
+<path d="M171,45 L171,160.06" stroke="#0e897b" stroke-width="1.45" />
+<rect x="163.44" width="15.12" y="140.88" height="9.59" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 103　高 106　低 101　收 105</title>
+<path d="M199,112.12 L199,160.06" stroke="#0e897b" stroke-width="1.45" />
+<rect x="191.44" width="15.12" y="121.71" height="19.18" rx="1" fill="#0e897b"/>
+</g>
+<text x="199" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<g>
+<title>第 7 根　开 105　高 107　低 99　收 100</title>
+<path d="M227,102.53 L227,179.24" stroke="#d4504c" stroke-width="1.45" />
+<rect x="219.44" width="15.12" y="121.71" height="47.94" rx="1" fill="#d4504c"/>
+</g>
+<text x="227" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">7</text>
+<g>
+<title>第 8 根　开 100　高 109　低 99　收 103</title>
+<path d="M255,83.35 L255,179.24" stroke="#0e897b" stroke-width="1.45" />
+<rect x="247.44" width="15.12" y="140.88" height="28.76" rx="1" fill="#0e897b"/>
+</g>
+<text x="255" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">8</text>
+<g>
+<title>第 9 根　开 103　高 104　低 96　收 98</title>
+<path d="M283,131.29 L283,208" stroke="#d4504c" stroke-width="1.45" />
+<rect x="275.44" width="15.12" y="140.88" height="47.94" rx="1" fill="#d4504c"/>
+</g>
+<text x="283" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">9</text>
+<text x="312" y="88.05" text-anchor="start" font-size="13.5" font-weight="600" fill="#b73f3c">RB</text>
+<text x="312" y="116.82" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">旧实体顶</text>
+<path d="M171,45 L171,24" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="171" cy="45" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="171" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">影线尖端</text>
+</svg>

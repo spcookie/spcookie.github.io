@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="只画比四分位新增的四条线。第 8 根的最高价，正好落在新增的 62.5% 线上。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>八分位 · K 线图</title>
+<desc>只画比四分位新增的四条线。第 8 根的最高价，正好落在新增的 62.5% 线上。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,171.6 L297,171.6" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="175.6" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
+<path d="M45,123.07 L297,123.07" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="127.07" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">104</text>
+<path d="M45,74.53 L297,74.53" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="78.53" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">112</text>
+<path d="M45,26 L297,26" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<path d="M158.4,110.93 L295.6,110.93" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M158.4,86.67 L295.6,86.67" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M158.4,62.4 L295.6,62.4" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M158.4,38.13 L295.6,38.13" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M295.6,38.13 L300,38.13" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,38.13 L308,38.13" stroke="#315a9f" stroke-width="1" />
+<path d="M295.6,62.4 L300,62.4" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,62.4 L308,62.4" stroke="#315a9f" stroke-width="1" />
+<path d="M295.6,86.67 L300,86.67" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,86.67 L308,86.67" stroke="#315a9f" stroke-width="1" />
+<path d="M295.6,110.93 L300,110.93" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,110.93 L308,110.93" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 100　高 104　低 96　收 103</title>
+<path d="M59,123.07 L59,171.6" stroke="#0e897b" stroke-width="1.45" />
+<rect x="51.44" width="15.12" y="129.13" height="18.2" rx="1" fill="#0e897b"/>
+</g>
+<text x="59" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 103　高 109　低 90　收 94</title>
+<path d="M87,92.73 L87,208" stroke="#d4504c" stroke-width="1.45" />
+<rect x="79.44" width="15.12" y="129.13" height="54.6" rx="1" fill="#d4504c"/>
+</g>
+<text x="87" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 94　高 105　低 93　收 102</title>
+<path d="M115,117 L115,189.8" stroke="#0e897b" stroke-width="1.45" />
+<rect x="107.44" width="15.12" y="135.2" height="48.53" rx="1" fill="#0e897b"/>
+</g>
+<text x="115" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 102　高 104　低 98　收 100</title>
+<path d="M143,123.07 L143,159.47" stroke="#d4504c" stroke-width="1.45" />
+<rect x="135.44" width="15.12" y="135.2" height="12.13" rx="1" fill="#d4504c"/>
+</g>
+<text x="143" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 100　高 120　低 99　收 104</title>
+<path d="M171,26 L171,153.4" stroke="#0e897b" stroke-width="1.45" />
+<rect x="163.44" width="15.12" y="123.07" height="24.27" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 104　高 105　低 99　收 100</title>
+<path d="M199,117 L199,153.4" stroke="#d4504c" stroke-width="1.45" />
+<rect x="191.44" width="15.12" y="123.07" height="24.27" rx="1" fill="#d4504c"/>
+</g>
+<text x="199" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<g>
+<title>第 7 根　开 100　高 106　低 99　收 103</title>
+<path d="M227,110.93 L227,153.4" stroke="#0e897b" stroke-width="1.45" />
+<rect x="219.44" width="15.12" y="129.13" height="18.2" rx="1" fill="#0e897b"/>
+</g>
+<text x="227" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">7</text>
+<g>
+<title>第 8 根　开 103　高 114　低 102　收 105</title>
+<path d="M255,62.4 L255,135.2" stroke="#0e897b" stroke-width="1.45" />
+<rect x="247.44" width="15.12" y="117" height="12.13" rx="1" fill="#0e897b"/>
+</g>
+<text x="255" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">8</text>
+<g>
+<title>第 9 根　开 105　高 108　低 96　收 101</title>
+<path d="M283,98.8 L283,171.6" stroke="#d4504c" stroke-width="1.45" />
+<rect x="275.44" width="15.12" y="117" height="24.27" rx="1" fill="#d4504c"/>
+</g>
+<text x="283" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">9</text>
+<text x="312" y="42.83" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">87.5%</text>
+<text x="312" y="67.1" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">62.5%</text>
+<text x="312" y="91.37" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">37.5%</text>
+<text x="312" y="115.63" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">12.5%</text>
+</svg>

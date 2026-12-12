@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="影线端点决定有没有跳空，前收和后开决定蓝框画多宽。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>真空块 · K 线图</title>
+<desc>影线端点决定有没有跳空，前收和后开决定蓝框画多宽。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,165.87 L297,165.87" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="169.87" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">102</text>
+<path d="M45,129.61 L297,129.61" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="133.61" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">108</text>
+<path d="M45,93.35 L297,93.35" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="97.35" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">114</text>
+<path d="M45,57.09 L297,57.09" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="61.09" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<rect x="47.52" y="81.26" width="246.96" height="60.43" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M294.48,111.48 L300,111.48" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,111.48 L308,111.48" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 100　高 108　低 99　收 106</title>
+<path d="M70.2,129.61 L70.2,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="61.7" width="17" y="141.7" height="36.26" rx="1" fill="#0e897b"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 116　高 121　低 114　收 119</title>
+<path d="M120.6,51.04 L120.6,93.35" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="63.13" height="18.13" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 119　高 122　低 112　收 114</title>
+<path d="M171,45 L171,105.43" stroke="#d4504c" stroke-width="1.45" />
+<rect x="162.5" width="17" y="63.13" height="30.22" rx="1" fill="#d4504c"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 114　高 116　低 106　收 107</title>
+<path d="M221.4,81.26 L221.4,141.7" stroke="#d4504c" stroke-width="1.45" />
+<rect x="212.9" width="17" y="93.35" height="42.3" rx="1" fill="#d4504c"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 107　高 110　低 102　收 105</title>
+<path d="M271.8,117.52 L271.8,165.87" stroke="#d4504c" stroke-width="1.45" />
+<rect x="263.3" width="17" y="135.65" height="12.09" rx="1" fill="#d4504c"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<text x="312" y="116.18" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">真空块</text>
+<path d="M70.2,129.61 L70.2,24" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="70.2" cy="129.61" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="70.2" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">高 108</text>
+<path d="M120.6,93.35 L120.6,203" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="120.6" cy="93.35" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="120.6" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">低 114</text>
+</svg>

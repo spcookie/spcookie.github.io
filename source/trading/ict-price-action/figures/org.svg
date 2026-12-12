@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 1 根和第 2 根之间省略电子盘。图中的价格断开来自指定的时段切法。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>开盘缺口重估 · K 线图</title>
+<desc>第 1 根和第 2 根之间省略电子盘。图中的价格断开来自指定的时段切法。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,174.73 L297,174.73" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="178.73" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,137.67 L297,137.67" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="141.67" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">104</text>
+<path d="M45,100.6 L297,100.6" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="104.6" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">108</text>
+<path d="M45,63.53 L297,63.53" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="67.53" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">112</text>
+<rect x="89.1" y="82.07" width="205.8" height="92.67" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M89.1,128.4 L294.9,128.4" stroke="#975922" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M294.9,128.4 L300,128.4" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,128.4 L308,128.4" stroke="#315a9f" stroke-width="1" />
+<path d="M294.9,128.4 L300,128.4" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,128.4 L308,149.9" stroke="#975922" stroke-width="1" />
+<g>
+<title>第 1 根　开 103　高 104　低 99　收 100</title>
+<path d="M66,137.67 L66,184" stroke="#d4504c" stroke-width="1.45" />
+<rect x="57.5" width="17" y="146.93" height="27.8" rx="1" fill="#d4504c"/>
+</g>
+<text x="66" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 110　高 114　低 110　收 113</title>
+<path d="M108,45 L108,82.07" stroke="#0e897b" stroke-width="1.45" />
+<rect x="99.5" width="17" y="54.27" height="27.8" rx="1" fill="#0e897b"/>
+</g>
+<text x="108" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 113　高 113　低 108　收 109</title>
+<path d="M150,54.27 L150,100.6" stroke="#d4504c" stroke-width="1.45" />
+<rect x="141.5" width="17" y="54.27" height="37.07" rx="1" fill="#d4504c"/>
+</g>
+<text x="150" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 109　高 110　低 106　收 107</title>
+<path d="M192,82.07 L192,119.13" stroke="#d4504c" stroke-width="1.45" />
+<rect x="183.5" width="17" y="91.33" height="18.53" rx="1" fill="#d4504c"/>
+</g>
+<text x="192" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 107　高 108　低 104　收 106</title>
+<path d="M234,100.6 L234,137.67" stroke="#d4504c" stroke-width="1.45" />
+<rect x="225.5" width="17" y="109.87" height="9.27" rx="1" fill="#d4504c"/>
+</g>
+<text x="234" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 106　高 109　低 105　收 108</title>
+<path d="M276,91.33 L276,128.4" stroke="#0e897b" stroke-width="1.45" />
+<rect x="267.5" width="17" y="100.6" height="18.53" rx="1" fill="#0e897b"/>
+</g>
+<text x="276" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<text x="312" y="133.1" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">开盘缺口</text>
+<text x="312" y="154.6" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">半补 105</text>
+<path d="M108,45 L108,24" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="108" cy="45" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="108" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">先向外</text>
+<path d="M234,137.67 L234,203" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="234" cy="137.67" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="234" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">已过一半</text>
+</svg>

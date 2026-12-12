@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="蓝色标出两段实体间隙。金色框标出中间那根的实体范围，这就是悬浮块。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>悬浮块 · K 线图</title>
+<desc>蓝色标出两段实体间隙。金色框标出中间那根的实体范围，这就是悬浮块。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,194 L297,194" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="198" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
+<path d="M45,138 L297,138" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="142" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">104</text>
+<path d="M45,82 L297,82" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="86" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">112</text>
+<path d="M45,26 L297,26" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<rect x="47.52" y="159" width="146.16" height="14" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="97.92" y="82" width="95.76" height="21" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="97.92" y="103" width="196.56" height="56" fill="#975922" fill-opacity=".115" stroke="#975922" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M193.68,92.5 L300,92.5" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,92.5 L308,92.5" stroke="#315a9f" stroke-width="1" />
+<path d="M294.48,131 L300,131" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,131 L308,131" stroke="#975922" stroke-width="1" />
+<path d="M193.68,166 L300,166" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,166 L308,166" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 95　高 101　低 94　收 99</title>
+<path d="M70.2,159 L70.2,208" stroke="#0e897b" stroke-width="1.45" />
+<rect x="61.7" width="17" y="173" height="28" rx="1" fill="#0e897b"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 101　高 112　低 98　收 109</title>
+<path d="M120.6,82 L120.6,180" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="103" height="56" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 112　高 120　低 108　收 118</title>
+<path d="M171,26 L171,110" stroke="#0e897b" stroke-width="1.45" />
+<rect x="162.5" width="17" y="40" height="42" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 118　高 120　低 107　收 108</title>
+<path d="M221.4,26 L221.4,117" stroke="#d4504c" stroke-width="1.45" />
+<rect x="212.9" width="17" y="40" height="70" rx="1" fill="#d4504c"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 108　高 111　低 98　收 100</title>
+<path d="M271.8,89 L271.8,180" stroke="#d4504c" stroke-width="1.45" />
+<rect x="263.3" width="17" y="110" height="56" rx="1" fill="#d4504c"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<text x="312" y="97.2" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">上方 VI</text>
+<text x="312" y="135.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">悬浮块</text>
+<text x="312" y="170.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">下方 VI</text>
+</svg>

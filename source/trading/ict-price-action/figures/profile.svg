@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="五根日线。周二确定的是当天低点，周低是周末才能验证的结果。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>一周的高低可能何时形成 · K 线图</title>
+<desc>五根日线。周二确定的是当天低点，周低是周末才能验证的结果。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,176.68 L297,176.68" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="180.68" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">95</text>
+<path d="M45,140.11 L297,140.11" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="144.11" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,103.53 L297,103.53" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="107.53" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M45,66.95 L297,66.95" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="70.95" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">110</text>
+<path d="M47.52,140.11 L294.48,140.11" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M294.48,140.11 L300,140.11" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,140.11 L308,140.11" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 100　高 104　低 98　收 99</title>
+<path d="M70.2,110.84 L70.2,154.74" stroke="#d4504c" stroke-width="1.45" />
+<rect x="61.7" width="17" y="140.11" height="7.32" rx="1" fill="#d4504c"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">一</text>
+<g>
+<title>第 2 根　开 99　高 102　低 94　收 101</title>
+<path d="M120.6,125.47 L120.6,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="132.79" height="14.63" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">二</text>
+<g>
+<title>第 3 根　开 101　高 108　低 100　收 107</title>
+<path d="M171,81.58 L171,140.11" stroke="#0e897b" stroke-width="1.45" />
+<rect x="162.5" width="17" y="88.89" height="43.89" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">三</text>
+<g>
+<title>第 4 根　开 107　高 112　低 105　收 111</title>
+<path d="M221.4,52.32 L221.4,103.53" stroke="#0e897b" stroke-width="1.45" />
+<rect x="212.9" width="17" y="59.63" height="29.26" rx="1" fill="#0e897b"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">四</text>
+<g>
+<title>第 5 根　开 111　高 113　低 107　收 109</title>
+<path d="M271.8,45 L271.8,88.89" stroke="#d4504c" stroke-width="1.45" />
+<rect x="263.3" width="17" y="59.63" height="14.63" rx="1" fill="#d4504c"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">五</text>
+<text x="312" y="144.81" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">周开 100</text>
+<path d="M271.8,45 L271.8,24" stroke="#315a9f" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="271.8" cy="45" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#315a9f"/>
+<text x="271.8" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#315a9f">周末核对</text>
+<path d="M120.6,184 L120.6,203" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="120.6" cy="184" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="120.6" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">候选低点</text>
+</svg>

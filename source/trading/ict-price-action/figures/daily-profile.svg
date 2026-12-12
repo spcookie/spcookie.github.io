@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="前三根代表亚洲时段，第 4 根代表伦敦早段，第 5 根才出现延迟下探。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>伦敦时段的正常与延迟摆动 · K 线图</title>
+<desc>前三根代表亚洲时段，第 4 根代表伦敦早段，第 5 根才出现延迟下探。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,155.27 L297,155.27" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="159.27" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">99</text>
+<path d="M45,112.18 L297,112.18" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="116.18" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">102</text>
+<path d="M45,69.09 L297,69.09" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="73.09" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M45,26 L297,26" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">108</text>
+<rect x="46.8" y="97.82" width="104.4" height="57.45" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M46.8,126.55 L295.2,126.55" stroke="#975922" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M295.2,126.55 L300,126.55" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,126.55 L308,126.55" stroke="#975922" stroke-width="1" />
+<path d="M151.2,126.55 L300,126.55" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,126.55 L308,148.05" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 101　高 103　低 100　收 102</title>
+<path d="M63,97.82 L63,140.91" stroke="#0e897b" stroke-width="1.45" />
+<rect x="54.5" width="17" y="112.18" height="14.36" rx="1" fill="#0e897b"/>
+</g>
+<text x="63" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 102　高 102　低 99　收 100</title>
+<path d="M99,112.18 L99,155.27" stroke="#d4504c" stroke-width="1.45" />
+<rect x="90.5" width="17" y="112.18" height="28.73" rx="1" fill="#d4504c"/>
+</g>
+<text x="99" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 100　高 102　低 100　收 101</title>
+<path d="M135,112.18 L135,140.91" stroke="#0e897b" stroke-width="1.45" />
+<rect x="126.5" width="17" y="126.55" height="14.36" rx="1" fill="#0e897b"/>
+</g>
+<text x="135" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 101　高 102　低 100　收 101</title>
+<path d="M171,112.18 L171,140.91" stroke="#506366" stroke-width="1.45" />
+<rect x="162.5" width="17" y="126.55" height="1.8" rx="1" fill="#506366"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 101　高 101　低 97　收 100</title>
+<path d="M207,126.55 L207,184" stroke="#d4504c" stroke-width="1.45" />
+<rect x="198.5" width="17" y="126.55" height="14.36" rx="1" fill="#d4504c"/>
+</g>
+<text x="207" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 100　高 105　低 99　收 104</title>
+<path d="M243,69.09 L243,155.27" stroke="#0e897b" stroke-width="1.45" />
+<rect x="234.5" width="17" y="83.45" height="57.45" rx="1" fill="#0e897b"/>
+</g>
+<text x="243" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<g>
+<title>第 7 根　开 104　高 108　低 103　收 107</title>
+<path d="M279,26 L279,97.82" stroke="#0e897b" stroke-width="1.45" />
+<rect x="270.5" width="17" y="40.36" height="43.09" rx="1" fill="#0e897b"/>
+</g>
+<text x="279" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">7</text>
+<text x="312" y="131.25" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">开盘 101</text>
+<text x="312" y="152.75" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">亚洲区间</text>
+<path d="M207,184 L207,203" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="207" cy="184" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="207" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">延迟下探</text>
+</svg>

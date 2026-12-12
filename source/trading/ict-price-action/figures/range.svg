@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="窄带只为突出上沿、中点和下沿。整个 100 至 110 的下半段都在折价一侧，106 也包括在内。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>溢价、折价与均衡线 · K 线图</title>
+<desc>窄带只为突出上沿、中点和下沿。整个 100 至 110 的下半段都在折价一侧，106 也包括在内。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,184 L297,184" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="188" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,144.5 L297,144.5" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="148.5" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M45,105 L297,105" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="109" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">110</text>
+<path d="M45,65.5 L297,65.5" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="69.5" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">115</text>
+<path d="M45,26 L297,26" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
+<rect x="46.58" y="176.1" width="248.85" height="7.9" fill="#046a5e" fill-opacity=".115" stroke="#046a5e" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="46.58" y="101.05" width="248.85" height="7.9" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="46.58" y="26" width="248.85" height="7.9" fill="#b73f3c" fill-opacity=".115" stroke="#b73f3c" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M295.43,29.95 L300,29.95" stroke="#b73f3c" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,29.95 L308,29.95" stroke="#b73f3c" stroke-width="1" />
+<path d="M295.43,105 L300,105" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,105 L308,105" stroke="#315a9f" stroke-width="1" />
+<path d="M295.43,180.05 L300,180.05" stroke="#046a5e" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,180.05 L308,180.05" stroke="#046a5e" stroke-width="1" />
+<g>
+<title>第 1 根　开 104　高 106　低 100　收 102</title>
+<path d="M60.75,136.6 L60.75,184" stroke="#d4504c" stroke-width="1.45" />
+<rect x="52.25" width="17" y="152.4" height="15.8" rx="1" fill="#d4504c"/>
+</g>
+<text x="60.75" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 102　高 107　低 101　收 106</title>
+<path d="M92.25,128.7 L92.25,176.1" stroke="#0e897b" stroke-width="1.45" />
+<rect x="83.75" width="17" y="136.6" height="31.6" rx="1" fill="#0e897b"/>
+</g>
+<text x="92.25" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 106　高 114　低 105　收 113</title>
+<path d="M123.75,73.4 L123.75,144.5" stroke="#0e897b" stroke-width="1.45" />
+<rect x="115.25" width="17" y="81.3" height="55.3" rx="1" fill="#0e897b"/>
+</g>
+<text x="123.75" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 113　高 120　低 112　收 118</title>
+<path d="M155.25,26 L155.25,89.2" stroke="#0e897b" stroke-width="1.45" />
+<rect x="146.75" width="17" y="41.8" height="39.5" rx="1" fill="#0e897b"/>
+</g>
+<text x="155.25" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 118　高 119　低 112　收 114</title>
+<path d="M186.75,33.9 L186.75,89.2" stroke="#d4504c" stroke-width="1.45" />
+<rect x="178.25" width="17" y="41.8" height="31.6" rx="1" fill="#d4504c"/>
+</g>
+<text x="186.75" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 114　高 115　低 108　收 109</title>
+<path d="M218.25,65.5 L218.25,120.8" stroke="#d4504c" stroke-width="1.45" />
+<rect x="209.75" width="17" y="73.4" height="39.5" rx="1" fill="#d4504c"/>
+</g>
+<text x="218.25" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<g>
+<title>第 7 根　开 109　高 111　低 105　收 106</title>
+<path d="M249.75,97.1 L249.75,144.5" stroke="#d4504c" stroke-width="1.45" />
+<rect x="241.25" width="17" y="112.9" height="23.7" rx="1" fill="#d4504c"/>
+</g>
+<text x="249.75" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">7</text>
+<g>
+<title>第 8 根　开 106　高 111　低 105　收 110</title>
+<path d="M281.25,97.1 L281.25,144.5" stroke="#0e897b" stroke-width="1.45" />
+<rect x="272.75" width="17" y="105" height="31.6" rx="1" fill="#0e897b"/>
+</g>
+<text x="281.25" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">8</text>
+<text x="312" y="34.65" text-anchor="start" font-size="13.5" font-weight="600" fill="#b73f3c">Premium</text>
+<text x="312" y="109.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">EQ 110</text>
+<text x="312" y="184.75" text-anchor="start" font-size="13.5" font-weight="600" fill="#046a5e">Discount</text>
+<path d="M249.75,144.5 L249.75,203" stroke="#975922" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="249.75" cy="144.5" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#975922"/>
+<text x="249.75" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#975922">收 106</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 3 根低点给出标记位置。等它收盘高于第 2 根，才知道此次推进符合条件。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>即时再平衡 · K 线图</title>
+<desc>第 3 根低点给出标记位置。等它收盘高于第 2 根，才知道此次推进符合条件。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,184 L297,184" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="188" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">90</text>
+<path d="M45,146.09 L297,146.09" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="150.09" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
+<path d="M45,108.18 L297,108.18" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="112.18" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">102</text>
+<path d="M45,70.27 L297,70.27" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="74.27" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">108</text>
+<rect x="47.52" y="120.82" width="146.16" height="12.64" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M193.68,127.14 L300,127.14" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,127.14 L308,127.14" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 94　高 100　低 90　收 98</title>
+<path d="M70.2,120.82 L70.2,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="61.7" width="17" y="133.45" height="25.27" rx="1" fill="#0e897b"/>
+</g>
+<text x="70.2" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 98　高 104　低 97　收 102</title>
+<path d="M120.6,95.55 L120.6,139.77" stroke="#0e897b" stroke-width="1.45" />
+<rect x="112.1" width="17" y="108.18" height="25.27" rx="1" fill="#0e897b"/>
+</g>
+<text x="120.6" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 102　高 106　低 99　收 105</title>
+<path d="M171,82.91 L171,127.14" stroke="#0e897b" stroke-width="1.45" />
+<rect x="162.5" width="17" y="89.23" height="18.95" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 105　高 108　低 101　收 103</title>
+<path d="M221.4,70.27 L221.4,114.5" stroke="#d4504c" stroke-width="1.45" />
+<rect x="212.9" width="17" y="89.23" height="12.64" rx="1" fill="#d4504c"/>
+</g>
+<text x="221.4" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 103　高 112　低 102　收 111</title>
+<path d="M271.8,45 L271.8,108.18" stroke="#0e897b" stroke-width="1.45" />
+<rect x="263.3" width="17" y="51.32" height="50.55" rx="1" fill="#0e897b"/>
+</g>
+<text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<text x="312" y="131.84" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">首根上影</text>
+<path d="M171,82.91 L171,24" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="171" cy="82.91" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="171" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">收 105</text>
+<path d="M171,127.14 L171,203" stroke="#046a5e" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="171" cy="127.14" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#046a5e"/>
+<text x="171" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#046a5e">IR 99</text>
+</svg>

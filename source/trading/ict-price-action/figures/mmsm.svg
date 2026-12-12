@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="和上图共用相反的价格路径。顶部之后，先观察能否持续收在 100 下方。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>做市商卖出模型 · K 线图</title>
+<desc>和上图共用相反的价格路径。顶部之后，先观察能否持续收在 100 下方。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,180.83 L297,180.83" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="184.83" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">95</text>
+<path d="M45,135.56 L297,135.56" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="139.56" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>
+<path d="M45,90.28 L297,90.28" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="94.28" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">105</text>
+<path d="M45,45 L297,45" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="49" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">110</text>
+<rect x="46.15" y="162.72" width="249.71" height="36.22" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="46.15" y="45" width="158.07" height="36.22" fill="#975922" fill-opacity=".115" stroke="#975922" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M204.22,63.11 L300,63.11" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,63.11 L308,63.11" stroke="#975922" stroke-width="1" />
+<path d="M295.85,180.83 L300,180.83" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,180.83 L308,180.83" stroke="#315a9f" stroke-width="1" />
+<g>
+<title>第 1 根　开 95　高 97　低 93　收 96</title>
+<path d="M56.45,162.72 L56.45,198.94" stroke="#0e897b" stroke-width="1.45" />
+<rect x="50.27" width="12.37" y="171.78" height="9.06" rx="1" fill="#0e897b"/>
+</g>
+<text x="56.45" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">1</text>
+<g>
+<title>第 2 根　开 96　高 97　低 94　收 95</title>
+<path d="M79.36,162.72 L79.36,189.89" stroke="#d4504c" stroke-width="1.45" />
+<rect x="73.18" width="12.37" y="171.78" height="9.06" rx="1" fill="#d4504c"/>
+</g>
+<text x="79.36" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">2</text>
+<g>
+<title>第 3 根　开 95　高 100　低 94　收 99</title>
+<path d="M102.27,135.56 L102.27,189.89" stroke="#0e897b" stroke-width="1.45" />
+<rect x="96.09" width="12.37" y="144.61" height="36.22" rx="1" fill="#0e897b"/>
+</g>
+<text x="102.27" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">3</text>
+<g>
+<title>第 4 根　开 99　高 104　低 98　收 103</title>
+<path d="M125.18,99.33 L125.18,153.67" stroke="#0e897b" stroke-width="1.45" />
+<rect x="119" width="12.37" y="108.39" height="36.22" rx="1" fill="#0e897b"/>
+</g>
+<text x="125.18" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">4</text>
+<g>
+<title>第 5 根　开 103　高 104　低 100　收 101</title>
+<path d="M148.09,99.33 L148.09,135.56" stroke="#d4504c" stroke-width="1.45" />
+<rect x="141.91" width="12.37" y="108.39" height="18.11" rx="1" fill="#d4504c"/>
+</g>
+<text x="148.09" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
+<g>
+<title>第 6 根　开 101　高 109　低 101　收 107</title>
+<path d="M171,54.06 L171,126.5" stroke="#0e897b" stroke-width="1.45" />
+<rect x="164.81" width="12.37" y="72.17" height="54.33" rx="1" fill="#0e897b"/>
+</g>
+<text x="171" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">6</text>
+<g>
+<title>第 7 根　开 107　高 108　低 102　收 103</title>
+<path d="M193.91,63.11 L193.91,117.44" stroke="#d4504c" stroke-width="1.45" />
+<rect x="187.72" width="12.37" y="72.17" height="36.22" rx="1" fill="#d4504c"/>
+</g>
+<text x="193.91" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">7</text>
+<g>
+<title>第 8 根　开 103　高 104　低 98　收 99</title>
+<path d="M216.82,99.33 L216.82,153.67" stroke="#d4504c" stroke-width="1.45" />
+<rect x="210.63" width="12.37" y="108.39" height="36.22" rx="1" fill="#d4504c"/>
+</g>
+<text x="216.82" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">8</text>
+<g>
+<title>第 9 根　开 99　高 102　低 98　收 101</title>
+<path d="M239.73,117.44 L239.73,153.67" stroke="#0e897b" stroke-width="1.45" />
+<rect x="233.54" width="12.37" y="126.5" height="18.11" rx="1" fill="#0e897b"/>
+</g>
+<text x="239.73" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">9</text>
+<g>
+<title>第 10 根　开 101　高 102　低 95　收 96</title>
+<path d="M262.64,117.44 L262.64,180.83" stroke="#d4504c" stroke-width="1.45" />
+<rect x="256.45" width="12.37" y="126.5" height="45.28" rx="1" fill="#d4504c"/>
+</g>
+<text x="262.64" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10</text>
+<g>
+<title>第 11 根　开 96　高 97　低 92　收 93</title>
+<path d="M285.55,162.72 L285.55,208" stroke="#d4504c" stroke-width="1.45" />
+<rect x="279.36" width="12.37" y="171.78" height="27.17" rx="1" fill="#d4504c"/>
+</g>
+<text x="285.55" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">11</text>
+<text x="312" y="67.81" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">日线溢价</text>
+<text x="312" y="185.53" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">原始盘整</text>
+<path d="M239.73,117.44 L239.73,24" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="239.73" cy="117.44" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="239.73" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">右侧反抽</text>
+<path d="M171,54.06 L171,24" stroke="#b73f3c" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="171" cy="54.06" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#b73f3c"/>
+<text x="171" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b73f3c">上冲极值</text>
+</svg>

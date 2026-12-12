@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="横轴抽取关键分钟，略去未触及中点的中间柱。前三根连续，从开盘标签 10:49 到 10:51。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<title>银弹，特定一小时内的机会 · K 线图</title>
+<desc>横轴抽取关键分钟，略去未触及中点的中间柱。前三根连续，从开盘标签 10:49 到 10:51。</desc>
+<rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
+<path d="M45,160.3 L297,160.3" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="164.3" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5005</text>
+<path d="M45,120.8 L297,120.8" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="124.8" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5010</text>
+<path d="M45,81.3 L297,81.3" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="85.3" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5015</text>
+<path d="M45,41.8 L297,41.8" stroke="#e1e9e9" stroke-width="1" />
+<text x="36" y="45.8" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5020</text>
+<rect x="131.1" y="136.6" width="163.8" height="15.8" fill="#046a5e" fill-opacity=".115" stroke="#046a5e" stroke-opacity=".65" stroke-width="1.15"/>
+<path d="M47.1,26 L294.9,26" stroke="#315a9f" stroke-width="1.55" stroke-dasharray="6 4"/>
+<path d="M294.9,26 L300,26" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,26 L308,26" stroke="#315a9f" stroke-width="1" />
+<path d="M294.9,144.5 L300,144.5" stroke="#046a5e" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,144.5 L308,144.5" stroke="#046a5e" stroke-width="1" />
+<g>
+<title>第 1 根　开 5003　高 5006　低 5002　收 5005</title>
+<path d="M66,152.4 L66,184" stroke="#0e897b" stroke-width="1.45" />
+<rect x="57.5" width="17" y="160.3" height="15.8" rx="1" fill="#0e897b"/>
+</g>
+<text x="66" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10:49</text>
+<g>
+<title>第 2 根　开 5005　高 5010　低 5004　收 5009</title>
+<path d="M108,120.8 L108,168.2" stroke="#0e897b" stroke-width="1.45" />
+<rect x="99.5" width="17" y="128.7" height="31.6" rx="1" fill="#0e897b"/>
+</g>
+<text x="108" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10:50</text>
+<g>
+<title>第 3 根　开 5009　高 5012　低 5008　收 5011</title>
+<path d="M150,105 L150,136.6" stroke="#0e897b" stroke-width="1.45" />
+<rect x="141.5" width="17" y="112.9" height="15.8" rx="1" fill="#0e897b"/>
+</g>
+<text x="150" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10:51</text>
+<g>
+<title>第 4 根　开 5011　高 5013　低 5009　收 5010</title>
+<path d="M192,97.1 L192,128.7" stroke="#d4504c" stroke-width="1.45" />
+<rect x="183.5" width="17" y="112.9" height="7.9" rx="1" fill="#d4504c"/>
+</g>
+<text x="192" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10:52</text>
+<g>
+<title>第 5 根　开 5010　高 5011　低 5007　收 5010</title>
+<path d="M234,112.9 L234,144.5" stroke="#506366" stroke-width="1.45" />
+<rect x="225.5" width="17" y="120.8" height="1.8" rx="1" fill="#506366"/>
+</g>
+<text x="234" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">10:59</text>
+<g>
+<title>第 6 根　开 5010　高 5018　低 5009　收 5017</title>
+<path d="M276,57.6 L276,128.7" stroke="#0e897b" stroke-width="1.45" />
+<rect x="267.5" width="17" y="65.5" height="55.3" rx="1" fill="#0e897b"/>
+</g>
+<text x="276" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">11:00</text>
+<text x="312" y="30.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">目标 5022</text>
+<text x="312" y="149.2" text-anchor="start" font-size="13.5" font-weight="600" fill="#046a5e">FVG</text>
+<path d="M234,144.5 L234,203" stroke="#975922" stroke-width="1.15" stroke-dasharray="2 3"/>
+<circle cx="234" cy="144.5" r="3.35" stroke="#ffffff" stroke-width="1.35" fill="#975922"/>
+<text x="234" y="216" text-anchor="middle" font-size="13.5" font-weight="600" fill="#975922">窗内触达</text>
+</svg>
