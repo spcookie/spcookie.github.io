@@ -1,3 +1,6 @@
+<% if (page.path !== '404.html' && path !== '404.html') { %>
+  <script src="<%- url_for('/js/blog-stats.js') %>" defer></script>
+<% } %>
 <% if (config.mermaid.enable) { %>
     <script src='https://unpkg.com/mermaid@<%= config.mermaid.version %>/dist/mermaid.min.js'></script>
     <script>

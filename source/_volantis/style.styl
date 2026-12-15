@@ -93,3 +93,87 @@ table
 // 代码块去掉边框
 .article pre
   border: none !important
+
+// 保留 Volantis 布局、图标与组件。页面共用底色，模块间用细线分隔。
+@css {
+  :root { --fine-rule: rgba(126,119,145,.18); }
+  html { scroll-padding-top:80px; }
+  #l_header { box-shadow:none; border-bottom:1px solid var(--fine-rule); }
+  #l_main.no_sidebar { padding-inline:0; }
+  #l_main .post, #l_main .post:hover, #l_side .widget, #l_main .white-box {
+    box-shadow:none; border-radius:0;
+  }
+  #l_main .post-wrapper + .post-wrapper,
+  #l_main article#comments { border-top:1px solid var(--fine-rule); }
+  #l_main .post h1.title::after { border-top:1px solid var(--fine-rule); }
+  #l_main .post h1.title { line-height:1.5; text-wrap:balance; overflow-wrap:anywhere; }
+  #post-body { overflow-wrap:anywhere; }
+  #post-body p, #post-body li { line-height:1.88; }
+  #post-body :is(h1,h2,h3,h4,h5,h6) { background:none; }
+  #post-body .header-anchor { opacity:0; margin-left:.2em; }
+  #post-body :is(h1,h2,h3,h4,h5,h6):hover .header-anchor,
+  #post-body .header-anchor:focus { opacity:1; }
+  #l_header input, #l_cover input, #comments :is(textarea,input,button) {
+    font-family:inherit;
+  }
+  #l_main :is(code,pre,kbd,samp), #post-body :is(code,pre)[class*="language-"] {
+    font-family:"Courier New", Courier, "Songti SC", "Noto Serif CJK SC", SimSun, monospace;
+  }
+  #l_main .btn-copy { font-family:Georgia, "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", STSong, SimSun, "Times New Roman", serif; }
+  #l_side .widget header, #l_side .widget header a { color:var(--color-h2); }
+  #l_side .widget header .name { font-size:1rem; }
+  #l_side .widget .content { text-align:left; }
+  #l_main, #l_side { min-width:0; }
+  #l_main .post #top .new-meta-box { row-gap:5px; margin-block:12px; }
+  #l_main .post #top .new-meta-item, #l_main .post #top .new-meta-item :is(a,p) { padding-block:1px; }
+  #l_side .widget-sticky, #l_side .toc-wrapper .content { scrollbar-color:var(--fine-rule) transparent; }
+  @media (prefers-color-scheme:dark) {
+    :root:not([color-scheme]) :is(#l_side header,.new-meta-item) i.WISTERIA { color:#b99acf; }
+  }
+  :root[color-scheme="dark"] :is(#l_side header,.new-meta-item) i.WISTERIA { color:#b99acf; }
+  @media (min-width:769px) {
+    #l_side .widget-sticky { max-height:calc(100vh - 96px); overflow-y:auto; scrollbar-width:thin; }
+    #l_side .widget-sticky > section { border-top:1px solid var(--fine-rule); }
+    #l_side .toc-wrapper .content { max-height:clamp(172px,30vh,320px); }
+    #l_side .widget.blogger .avatar.circle { width:96px; height:96px; margin-top:20px; margin-bottom:8px; }
+    #l_side .widget.blogger .avatar.circle img { width:100%; height:100%; object-fit:cover; }
+    #l_side .widget.blogger .content .text { text-align:center; }
+    #l_side .widget.category .entry a { line-height:1.8; }
+  }
+  @media (max-width:768px) {
+    #l_main .post h1.title { font-size:1.6rem !important; }
+    #l_side .toc-wrapper { box-shadow:0 4px 20px rgba(0,0,0,.1); }
+    #post-body table { display:block !important; max-width:100%; overflow-x:auto; }
+  }
+  @media (max-width:500px) {
+    #l_main .post #top .new-meta-item, #l_main .post #top .new-meta-item p { font-size:12px; }
+    #l_main .post #top .new-meta-item:not(:last-child) { margin-right:10px; }
+  }
+  @media (max-width:840px) and (min-width:501px) {
+    #l_header .menu .m-pc > li > a { padding-inline:6px; font-size:14px; }
+    #l_header #wrapper .nav-main .title { padding-inline:0 4px; font-size:17px; }
+    #l_header .m_search, #l_header .m_search:hover { max-width:96px; }
+  }
+  /* 仅阅读模式。外缘随窗口变宽，正文在大屏上维持舒适行长。 */
+  #safearea.common_read {
+    margin-inline:clamp(14px, calc(25vw - 192px), 10vw);
+    margin-top:0;
+    padding-block:clamp(12px, 2.2vw, 34px);
+  }
+  #safearea.common_read .body-wrapper { max-width:1120px; }
+  #l_main.common_read_main { width:100% !important; max-width:none; }
+  #l_main #post.post_read {
+    padding:clamp(20px, 3vw, 42px);
+    margin:0;
+    border-radius:6px !important;
+    box-shadow:0 0 0 1px rgba(124,115,145,.08) !important;
+  }
+  #read_bkg { --color-read-bkg:#f6f5f8; }
+  :root[color-scheme="dark"] #read_bkg { --color-read-bkg:#19191e; }
+  @media (prefers-color-scheme:dark) {
+    :root:not([color-scheme]) #read_bkg { --color-read-bkg:#19191e; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    #l_header *, #l_side *, #l_main .post { transition:none !important; animation:none !important; }
+  }
+}

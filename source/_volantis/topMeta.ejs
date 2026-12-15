@@ -1,0 +1,9 @@
+<% if (is_post()) { %>
+  <% const counter = theme.article.body.meta_library.counter; %>
+  <div class="new-meta-item browse">
+    <a class="notlink"><p>
+      <i class="<%= counter.icon %> fa-fw" aria-hidden="true"></i>
+      <span data-blog-stat="postPv">—</span> <span><%= counter.unit %></span>
+    </p></a>
+  </div>
+<% } %>
