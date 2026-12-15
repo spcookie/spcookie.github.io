@@ -41,6 +41,8 @@ node tools/import-stats.js snapshot.json --apply
 
 安装依赖和主题子模块后运行以下命令。测试使用内存 PostgreSQL（PGlite），无需线上凭据。
 
+Hexo 的 `posts/:hash/` 链接包含文章发布时间。构建和预览脚本统一使用 Vercel 的 UTC 时区，避免同一篇文章在不同机器上产生两个统计路径。首次切换时先清理 Hexo 缓存，之后使用 `npm run build` 和 `npm run server`。
+
 ```sh
 npm run clean && npm run build
 npm test
