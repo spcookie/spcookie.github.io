@@ -1,0 +1,185 @@
+---
+import type { MarkdownHeading } from "astro";
+
+interface Props {
+	headings: MarkdownHeading[];
+}
+
+const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && depth <= 4 && slug);
+---
+
+{entries.length > 0 && (
+	<details class="toc" data-post-toc data-pagefind-ignore>
+		<summary>文章目录</summary>
+		<nav aria-label="文章目录">
+			{/* Tocbot replaces these plain links when JavaScript is available. */}
+			{entries.map(({ slug, text }) => <a href={`#${encodeURIComponent(slug)}`}>{text}</a>)}
+		</nav>
+	</details>
+)}
+
+<script>
+	import tocbot from "tocbot";
+
+	const toc = document.querySelector<HTMLDetailsElement>("[data-post-toc]");
+	const nav = toc?.querySelector("nav");
+	if (toc && nav) {
+		const desktop = window.matchMedia("(min-width: 1360px)");
+		const setLayout = () => { toc.open = desktop.matches; };
+		setLayout();
+		desktop.addEventListener("change", setLayout);
+		toc.addEventListener("keydown", (event) => {
+			if (event.key === "Escape" && toc.open) {
+				toc.open = false;
+				toc.querySelector("summary")?.focus();
+			}
+		});
+
+		tocbot.init({
+			tocElement: nav,
+			contentSelector: ".post-article",
+			headingSelector: "h2[id], h3[id], h4[id]",
+			collapseDepth: nav.childElementCount > 20 ? 2 : 6,
+			hasInnerContainers: true,
+			headingsOffset: 86,
+			tocScrollOffset: 120,
+			scrollHandlerType: "throttle",
+			scrollSmooth: false, // Sienna handles smooth scrolling and reduced motion in CSS.
+			onClick: () => {
+				if (!desktop.matches) toc.open = false;
+			},
+		});
+
+		// Keep Tocbot's link and child list adjacent so it can expand the active branch.
+		const lists = nav.querySelectorAll<HTMLOListElement>("ol.is-collapsible");
+		for (const [i, list] of lists.entries()) {
+			const link = list.previousElementSibling;
+			if (!link) continue;
+			const toggle = document.createElement("button");
+			toggle.type = "button";
+			list.id = `toc-children-${i}`;
+			toggle.setAttribute("aria-label", `${link.textContent}的子目录`);
+			toggle.setAttribute("aria-controls", list.id);
+			toggle.addEventListener("click", () => {
+				// A manually opened branch stays outside automatic collapsing until closed.
+				const collapsed = list.classList.toggle("is-collapsed");
+				list.classList.toggle("is-collapsible", collapsed);
+			});
+			link.before(toggle);
+		}
+
+		// Expose Tocbot's own active and collapsed states to screen readers.
+		function syncAria() {
+			nav?.querySelector("[aria-current]")?.removeAttribute("aria-current");
+			nav?.querySelector(".is-active-link")?.setAttribute("aria-current", "location");
+			for (const list of lists) {
+				list.parentElement?.querySelector("button")?.setAttribute(
+					"aria-expanded", String(!list.classList.contains("is-collapsed")),
+				);
+			}
+		}
+		syncAria();
+		new MutationObserver(syncAria).observe(nav, { subtree: true, attributeFilter: ["class"] });
+	}
+</script>
+
+<style is:global>
+	.toc {
+		font: 14px/1.55 var(--font-sans);
+		color: hsl(var(--theme-text-muted));
+		border-bottom: 1px solid var(--hairline);
+		margin: -18px 0 28px;
+		padding-bottom: 8px;
+	}
+	.toc summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		min-height: 40px;
+		font-weight: 600;
+		letter-spacing: 0.1em;
+		color: hsl(var(--theme-text));
+		cursor: pointer;
+		list-style: none;
+	}
+	.toc summary::-webkit-details-marker { display: none; }
+	.toc summary::after, .toc button::after {
+		content: "";
+		display: block;
+		width: 7px;
+		height: 7px;
+		margin: 0 4px;
+		border: solid currentColor;
+		border-width: 0 1.5px 1.5px 0;
+		transform: rotate(45deg);
+	}
+	.toc[open] summary::after { transform: rotate(-135deg); }
+	.toc button[aria-expanded="false"]::after { transform: rotate(-45deg); }
+	.toc nav {
+		position: relative;
+		max-height: 52dvh;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		scrollbar-width: thin;
+		scrollbar-color: var(--hairline) transparent;
+	}
+	.toc ol { list-style: none; margin: 0; padding: 0; }
+	.toc nav > ol { border-inline-start: 1px solid var(--hairline); margin: 5px 0; }
+	.toc .toc-list-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+	.toc .toc-list-item > ol { grid-column: 1 / -1; }
+	.toc .is-collapsed { display: none; }
+	.toc button { grid-area: 1 / 2; padding: 0 9px; cursor: pointer; }
+	.toc a {
+		display: block;
+		grid-area: 1 / 1;
+		padding: 7px 10px 7px 14px;
+		border-inline-start: 2px solid transparent;
+		margin-inline-start: -1px;
+		overflow-wrap: anywhere;
+	}
+	.toc .node-name--H2 { font-weight: 500; }
+	.toc .node-name--H3 { padding-inline-start: 28px; font-size: 0.96em; }
+	.toc .node-name--H4 { padding-inline-start: 42px; font-size: 0.96em; }
+	.toc .is-active-link {
+		border-color: currentColor;
+		background: var(--accent-soft);
+		font-weight: 600;
+	}
+	.toc .is-active-link, .toc :is(a, button, summary):hover { color: hsl(var(--theme-accent)); }
+	.toc :is(a, button, summary):focus-visible {
+		outline: 2px solid hsl(var(--theme-accent));
+		outline-offset: -2px;
+	}
+	@media screen and (min-width: 1360px) {
+		/* Keep the article on the viewport centerline. The TOC uses the right margin. */
+		.wrap--post:has(.toc) {
+			--toc-width: 240px;
+			--toc-offset: calc(var(--post-width) / 2 + 24px);
+			--page-inset: 24px;
+			max-width: calc(2 * (var(--toc-offset) + var(--toc-width) + var(--page-inset)));
+			padding-inline: var(--page-inset);
+		}
+		.wrap--post:has(.toc) > :is(main, footer) {
+			width: min(100%, var(--post-width));
+			margin-inline: auto;
+		}
+		.toc {
+			--toc-top: max(88px, 12vh);
+			position: fixed;
+			top: var(--toc-top);
+			left: calc(50% + var(--toc-offset));
+			right: var(--page-inset);
+			max-width: var(--toc-width);
+			font-size: 13px;
+			border: none;
+			margin: 0;
+			padding: 0;
+		}
+		.toc nav { max-height: calc(100vh - var(--toc-top) - 138px); }
+		.toc a { padding-block: 5px; }
+		.toc button { padding: 0 6px; }
+	}
+	@media print {
+		.toc { display: none; }
+	}
+</style>

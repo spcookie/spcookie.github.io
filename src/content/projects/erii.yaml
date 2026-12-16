@@ -1,0 +1,5 @@
+name: Erii
+href: https://github.com/spcookie/erii
+stack: Kotlin · Ktor
+desc: 能记住聊天内容的 AI 群聊机器人。它会根据对话气氛主动接话，也能记下待办并按时提醒。
+order: 1

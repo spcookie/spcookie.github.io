@@ -1,0 +1,157 @@
+<dialog id="photo-viewer" aria-label="查看大图">
+	<header>
+		<button type="button" data-step="-1" aria-label="上一张">←</button>
+		<span aria-live="polite"></span>
+		<button type="button" data-step="1" aria-label="下一张">→</button>
+		<button type="button" data-zoom>放大</button>
+		<button type="button" data-close autofocus>关闭</button>
+	</header>
+	<div class="photo-stage"></div>
+	<p></p>
+</dialog>
+
+<script>
+	const article = document.querySelector(".post-article")!;
+	article.querySelectorAll<HTMLElement>(".figure-tabs").forEach((group, groupIndex) => {
+		const figures = [...group.querySelectorAll<HTMLElement>("figure[data-tab]")];
+		if (figures.length < 2) return;
+		const bar = document.createElement("div");
+		bar.setAttribute("role", "tablist");
+		bar.setAttribute("aria-label", "图解步骤");
+		group.prepend(bar);
+
+		function select(index: number) {
+			tabs.forEach((tab, i) => {
+				tab.tabIndex = i === index ? 0 : -1;
+				tab.setAttribute("aria-selected", String(i === index));
+				figures[i].hidden = i !== index;
+			});
+		}
+
+		const tabs = figures.map((figure, index) => {
+			const tab = document.createElement("button");
+			tab.id = `step-${groupIndex}-${index}`;
+			tab.textContent = figure.dataset.tab ?? String(index + 1);
+			tab.type = "button";
+			tab.setAttribute("role", "tab");
+			figure.id ||= `${tab.id}-panel`;
+			figure.setAttribute("role", "tabpanel");
+			figure.setAttribute("aria-labelledby", tab.id);
+			tab.setAttribute("aria-controls", figure.id);
+			tab.addEventListener("click", () => select(index));
+			tab.addEventListener("keydown", (event) => {
+				const count = figures.length;
+				const next = new Map([
+					["ArrowRight", (index + 1) % count], ["ArrowLeft", (index + count - 1) % count],
+					["Home", 0], ["End", count - 1],
+				]).get(event.key);
+				if (next === undefined) return;
+				event.preventDefault();
+				select(next);
+				tabs[next].focus();
+			});
+			bar.append(tab);
+			return tab;
+		});
+		select(Math.max(0, figures.findIndex((figure) => figure.hasAttribute("data-selected"))));
+	});
+
+	const viewer = document.querySelector<HTMLDialogElement>("#photo-viewer")!;
+	const stage = viewer.querySelector<HTMLElement>(".photo-stage")!;
+	const zoom = viewer.querySelector<HTMLButtonElement>("[data-zoom]")!;
+	const images = [...article.querySelectorAll<HTMLImageElement>("img:not(a img)")];
+	const preview = new Image();
+	stage.append(preview);
+	let index = 0;
+	function setZoom(on: boolean) {
+		stage.classList.toggle("magnified", on);
+		zoom.textContent = on ? "适应窗口" : "放大";
+		stage.scrollTo(0, 0);
+	}
+	function show(next: number) {
+		index = (next + images.length) % images.length;
+		const image = images[index];
+		preview.src = image.currentSrc || image.src;
+		preview.alt = image.alt;
+		viewer.querySelector("p")!.textContent = image.closest("figure")?.querySelector("figcaption")?.textContent || image.alt;
+		viewer.querySelector("span")!.textContent = `${index + 1} / ${images.length}`;
+		setZoom(false);
+		if (!viewer.open) viewer.showModal();
+	}
+
+	images.forEach((image, i) => {
+		image.tabIndex = 0;
+		image.setAttribute("role", "button");
+		image.setAttribute("aria-label", `放大图片 · ${image.alt || i + 1}`);
+		image.addEventListener("click", () => show(i));
+		image.addEventListener("keydown", (event) => {
+			if (event.key === "Enter" || event.key === " ") {
+				event.preventDefault();
+				show(i);
+			}
+		});
+	});
+	viewer.querySelectorAll<HTMLButtonElement>("[data-step]").forEach((button) => {
+		button.hidden = images.length < 2;
+		button.addEventListener("click", () => show(index + Number(button.dataset.step)));
+	});
+	viewer.addEventListener("keydown", (event) => {
+		if (event.key === "ArrowLeft") show(index - 1);
+		if (event.key === "ArrowRight") show(index + 1);
+	});
+	viewer.addEventListener("click", (event) => {
+		if (event.target === viewer || event.target === stage) viewer.close();
+	});
+	viewer.querySelector("[data-close]")!.addEventListener("click", () => viewer.close());
+	const toggle = () => setZoom(!stage.classList.contains("magnified"));
+	zoom.addEventListener("click", toggle);
+	preview.addEventListener("click", toggle);
+</script>
+
+<style is:global>
+	.post-article img[role="button"] { cursor: zoom-in; }
+	.post-article .figure-tabs { margin: 2rem 0; }
+	.post-article .figure-tabs figure { margin: 1rem 0; }
+	.post-article .figure-tabs [role="tablist"] {
+		display: flex;
+		overflow-x: auto;
+		border-bottom: 1px solid var(--hairline);
+	}
+	.post-article .figure-tabs button {
+		flex: 1 0 auto;
+		padding: .8em .48em;
+		font: 500 14px var(--font-sans);
+		color: hsl(var(--theme-text-muted));
+		cursor: pointer;
+		border-bottom: 2px solid transparent;
+	}
+	.post-article .figure-tabs [aria-selected="true"] {
+		color: hsl(var(--theme-accent));
+		border-color: currentColor;
+	}
+	.post-article .figure-tabs button:focus-visible { outline-offset: -3px; }
+	html:has(#photo-viewer[open]) { overflow: hidden; }
+	#photo-viewer {
+		margin: auto;
+		background: var(--paper);
+		color: hsl(var(--theme-text));
+		border: 1px solid var(--hairline);
+		width: min(95vw, 1200px);
+		max-height: 95dvh;
+		font: 14px/1.6 var(--font-sans);
+	}
+	#photo-viewer[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+	#photo-viewer::backdrop { background: rgb(17 13 9 / 80%); }
+	#photo-viewer header { display: flex; align-items: center; padding: 6px; }
+	#photo-viewer button { cursor: pointer; min-height: 44px; min-width: 40px; padding: 0 .8em; }
+	#photo-viewer button:hover { color: hsl(var(--theme-accent)); }
+	#photo-viewer [data-zoom] { margin-left: auto; }
+	#photo-viewer p { text-align: center; padding: 12px; max-height: 18dvh; overflow: auto; }
+	.photo-stage { overflow: auto; max-height: 68dvh; }
+	.photo-stage img { display: block; margin: auto; width: 100%; height: 100%; max-height: 68dvh; object-fit: contain; cursor: zoom-in; }
+	.photo-stage.magnified img { width: max(180%, 1050px); max-width: none; height: auto; max-height: none; cursor: zoom-out; }
+	@media print {
+		.figure-tabs [role="tablist"] { display: none !important; }
+		.figure-tabs figure[hidden] { display: block !important; }
+	}
+</style>

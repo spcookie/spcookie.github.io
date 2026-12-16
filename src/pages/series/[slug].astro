@@ -1,0 +1,59 @@
+---
+import PostList from "@/components/blog/PostList.astro";
+import { getSeriesCatalog, type Series } from "@/data/series";
+import PageLayout from "@/layouts/Base.astro";
+import { withBase } from "@/utils/path";
+import type { GetStaticPaths } from "astro";
+
+export const getStaticPaths = (async () => {
+	const { groups } = await getSeriesCatalog();
+	return [...groups.values()].map((series) => ({
+		params: { slug: series.slug },
+		props: { series },
+	}));
+}) satisfies GetStaticPaths;
+
+interface Props {
+	series: Series;
+}
+
+const { title, description, posts } = Astro.props.series;
+---
+
+<PageLayout meta={{ title: `${title} · 专栏`, description: description ?? `「${title}」专栏的全部文章。` }}>
+	<section class="series" aria-labelledby="series-title">
+		<div class="section-label">
+			<a data-astro-prefetch href={withBase("/series/")}>← 全部专栏</a>
+			<span aria-hidden="true">·</span> 共 {posts.length} 篇
+		</div>
+		<h1 id="series-title">{title}</h1>
+		{description && <p>{description}</p>}
+		<div class="timeline">
+			<PostList posts={posts} numbered />
+		</div>
+	</section>
+</PageLayout>
+
+<style>
+	.series { margin-bottom: 56px; overflow-wrap: anywhere; }
+	.section-label { margin-bottom: 20px; }
+	.section-label span { margin-inline: 8px; color: var(--faint); }
+	.section-label a:hover { color: hsl(var(--theme-accent)); }
+	h1 { font-size: clamp(25px, 4vw, 32px); font-weight: 500; line-height: 1.4; }
+	p { margin-top: 12px; font-size: 17px; color: hsl(var(--theme-text-muted)); }
+	.timeline { margin-top: 44px; --rail-width: 76px; }
+	.timeline :global(.post-date) { display: block; }
+	.timeline :global(.post-preview) { display: block; overflow: visible; }
+	@media (min-width: 721px) {
+		.timeline > :global(.post) {
+			display: grid;
+			grid-column: 1 / -1;
+			grid-template-columns: subgrid;
+		}
+		.timeline :global(.post-rail) { --rail-pad-top: 6px; }
+	}
+	@media (max-width: 420px) {
+		.timeline { margin-top: 32px; }
+		p { font-size: 16px; }
+	}
+</style>
