@@ -3,12 +3,14 @@ import { type CollectionEntry, render } from "astro:content";
 import { Image } from "astro:assets";
 
 import ArticleMedia from "@/components/blog/ArticleMedia.astro";
+import SeriesNav from "@/components/blog/SeriesNav.astro";
 import TOC from "@/components/blog/TOC.astro";
 import ShareButtons from "@/components/blog/ShareButtons.astro";
 import Mermaid from "@/components/blog/Mermaid.astro";
 import katexStylesheet from "katex/dist/katex.min.css?url";
 import WebMentions from "@/components/blog/webmentions/index.astro";
 import { getAllPosts, getPostHref, sortMDByDate } from "@/data/post";
+import { getReadingContext } from "@/data/series";
 import { productionStats, siteConfig } from "@/site-config";
 import { formatBylineDate, formatEyebrowDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
@@ -23,9 +25,7 @@ interface Props {
 const { post } = Astro.props;
 
 const sortedAll = sortMDByDate(await getAllPosts());
-const idx = sortedAll.findIndex((p) => p.id === post.id);
-const newerPost = idx > 0 ? sortedAll[idx - 1] : undefined;
-const olderPost = idx >= 0 && idx < sortedAll.length - 1 ? sortedAll[idx + 1] : undefined;
+const { series, index, previous, next } = getReadingContext(sortedAll, post);
 const {
 	data: { coverImage, description, ogImage, publishDate, title, updatedDate, tags, draft },
 	id: slug,
@@ -115,7 +115,7 @@ const giscusThemes = import.meta.env.PROD
 				)}
 			</div>
 
-			{coverImage ? (
+			{coverImage && (
 				<figure class="post-cover">
 					<Image
 						src={coverImage.src}
@@ -127,9 +127,9 @@ const giscusThemes = import.meta.env.PROD
 						sizes="(max-width: 720px) 92vw, (max-width: 1024px) calc(100vw - 64px), 960px"
 					/>
 				</figure>
-			) : (
-				<hr class="rule" />
 			)}
+			{series && <SeriesNav series={series} index={index} />}
+			{!series && !coverImage && <hr class="rule" />}
 
 			<TOC headings={headings} />
 			<article class="post-article">
@@ -142,18 +142,18 @@ const giscusThemes = import.meta.env.PROD
 
 			<hr class="rule rule--footer" />
 
-			{(olderPost || newerPost) && (
-				<nav data-pagefind-ignore class="post-pager" aria-label="更多文章">
-					{olderPost && (
-						<a class="pager-link prev" data-astro-prefetch href={getPostHref(olderPost)}>
-							<span class="pager-eyebrow">上一篇</span>
-							<span class="pager-title">{olderPost.data.title}</span>
+			{(previous || next) && (
+				<nav data-pagefind-ignore class="post-pager" aria-label={series ? "专栏翻页" : "更多文章"}>
+					{previous && (
+						<a class="pager-link prev" data-astro-prefetch href={getPostHref(previous)}>
+							<span class="pager-eyebrow">{series ? "专栏上一篇" : "上一篇"}</span>
+							<span class="pager-title">{previous.data.title}</span>
 						</a>
 					)}
-					{newerPost && (
-						<a class="pager-link next" data-astro-prefetch href={getPostHref(newerPost)}>
-							<span class="pager-eyebrow">下一篇</span>
-							<span class="pager-title">{newerPost.data.title}</span>
+					{next && (
+						<a class="pager-link next" data-astro-prefetch href={getPostHref(next)}>
+							<span class="pager-eyebrow">{series ? "专栏下一篇" : "下一篇"}</span>
+							<span class="pager-title">{next.data.title}</span>
 						</a>
 					)}
 				</nav>

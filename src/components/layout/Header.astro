@@ -17,6 +17,8 @@ const navIcons: Record<string, string> = {
 	"/": '<path d="M2.5 6.5 8 2l5.5 4.5V13a1 1 0 0 1-1 1h-2.5v-4h-4v4H3.5a1 1 0 0 1-1-1Z"/>',
 	"/posts/":
 		'<path d="M3 2.5h7l3 3V13a.5.5 0 0 1-.5.5h-9.5a.5.5 0 0 1-.5-.5V3a.5.5 0 0 1 .5-.5Z"/><path d="M10 2.5V5.5h3"/><path d="M5.5 8.5h5"/><path d="M5.5 11h3.5"/>',
+	"/series/":
+		'<path d="M8 4Q5 1.5 1.5 3v10Q5 11.5 8 14q3-2.5 6.5-1V3Q11 1.5 8 4Zm0 0v10"/>',
 	"/showcase/":
 		'<rect x="2" y="4.5" width="12" height="8.5" rx="1"/><path d="M5.5 4.5V3a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.5"/>',
 	"/about/":
@@ -93,6 +95,7 @@ const navIcons: Record<string, string> = {
 	.nav a {
 		display: inline-flex;
 		align-items: center;
+		white-space: nowrap;
 		gap: 8px;
 		position: relative;
 		padding-block: 3px;
@@ -121,6 +124,10 @@ const navIcons: Record<string, string> = {
 	}
 	.nav a.active::after {
 		background: hsl(var(--theme-accent));
+	}
+
+	@media (min-width: 721px) and (max-width: 780px) {
+		.header-right, .header-actions, .nav { gap: 16px; }
 	}
 
 	@media (max-width: 720px) {

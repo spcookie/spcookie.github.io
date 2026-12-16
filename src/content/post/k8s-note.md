@@ -4,6 +4,8 @@ publishDate: "2024-07-17T09:15:00Z"
 updatedDate: "2024-07-22T14:15:00Z"
 description: "从 Kubernetes 集群的组件和节点讲起，通过 Nginx 的部署、扩缩容和服务暴露，梳理 Deployment、Pod 与 Service 的关系。"
 tags: ["kubernetes"]
+series: server-basics
+seriesOrder: 2
 ---
 
 Kubernetes是一个可以移植、可扩展的开源平台，使用 声明式的配置 并依据配置信息自动地执行容器化应用程序的管理。

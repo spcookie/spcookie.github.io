@@ -4,6 +4,8 @@ publishDate: "2023-09-21T13:15:00Z"
 updatedDate: "2023-09-21T13:15:00Z"
 description: "从 MinIO 的对象、桶和磁盘讲到纠删组，梳理分布式存储如何放置数据，以及磁盘故障时如何通过校验块恢复对象。"
 tags: ["storage"]
+series: server-basics
+seriesOrder: 3
 ---
 
 收藏两篇文档

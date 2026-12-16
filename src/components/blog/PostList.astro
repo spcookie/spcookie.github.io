@@ -7,6 +7,7 @@ import { MAX_PINNED } from "@/utils/pinned";
 
 interface Props {
 	showPinned?: boolean;
+	numbered?: boolean;
 	posts: CollectionEntry<"post">[];
 	/** Seeds the `--i` stagger-animation index (e.g. when rows follow a featured post). */
 	startIndex?: number;
@@ -14,7 +15,7 @@ interface Props {
 	headingLevel?: "h2" | "h3";
 }
 
-const { posts, showPinned = false, startIndex = 0, headingLevel = "h2" } = Astro.props;
+const { posts, showPinned = false, numbered = false, startIndex = 0, headingLevel = "h2" } = Astro.props;
 const Heading = headingLevel;
 ---
 
@@ -27,9 +28,13 @@ const Heading = headingLevel;
 			style={`--i: ${startIndex + idx}`}
 		>
 			<div class="post-rail">
-				<time class="post-date" datetime={getPostSortDate(p).toISOString()}>
-					{formatRailDate(getPostSortDate(p))}
-				</time>
+				{numbered ? (
+					<span class="post-date">第 {String(idx + 1).padStart(2, "0")} 篇</span>
+				) : (
+					<time class="post-date" datetime={getPostSortDate(p).toISOString()}>
+						{formatRailDate(getPostSortDate(p))}
+					</time>
+				)}
 				<span class="post-dot" aria-hidden="true" />
 			</div>
 			<div class="post-body">

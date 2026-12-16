@@ -1,0 +1,94 @@
+---
+import { getPostHref } from "@/data/post";
+import type { Series } from "@/data/series";
+import { getSeriesHref } from "@/utils/path";
+
+interface Props {
+	series: Series;
+	index: number;
+}
+
+const { series, index } = Astro.props;
+---
+
+<details class="series-nav" data-pagefind-ignore>
+	<summary>
+		<span class="title"><span class="prefix">专栏</span>{series.title}</span>
+		<span class="position">第 {index + 1} / {series.posts.length} 篇</span>
+	</summary>
+	<nav aria-label="专栏目录">
+		<ol>
+			{series.posts.map((entry, i) => (
+				<li>
+					<a
+						href={getPostHref(entry)}
+						aria-current={i === index ? "page" : undefined}
+						data-astro-prefetch
+					>
+						<span class="number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+						<span>{entry.data.title}</span>
+						{i === index && <span class="current">正在阅读</span>}
+					</a>
+				</li>
+			))}
+		</ol>
+		<a class="overview" href={getSeriesHref(series.slug)} data-astro-prefetch>查看专栏 →</a>
+	</nav>
+</details>
+
+<style>
+	.series-nav {
+		margin-bottom: 32px;
+		border-block: 1px solid var(--hairline);
+		font: 14px/1.55 var(--font-sans);
+		color: hsl(var(--theme-text-muted));
+		overflow-wrap: anywhere;
+	}
+	summary, li a {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+	summary {
+		padding-block: 14px;
+		list-style: none;
+		cursor: pointer;
+		color: hsl(var(--theme-text));
+	}
+	summary::-webkit-details-marker { display: none; }
+	summary::after {
+		content: "";
+		flex: none;
+		width: 7px;
+		height: 7px;
+		margin-inline: 4px;
+		border: solid currentColor;
+		border-width: 0 1.5px 1.5px 0;
+		transform: rotate(45deg);
+	}
+	details[open] summary::after { transform: rotate(-135deg); }
+	.title { font-weight: 600; }
+	.prefix, .current, .overview { font-size: 12px; color: hsl(var(--theme-accent)); }
+	.prefix { margin-right: 12px; font-weight: 500; }
+	.position, .current { margin-left: auto; white-space: nowrap; }
+	.position, .number { font: 12px var(--font-mono); color: hsl(var(--theme-text) / 0.72); }
+	li a {
+		padding: 9px 12px;
+		border-inline-start: 2px solid transparent;
+	}
+	li a[aria-current] {
+		background: var(--accent-soft);
+		border-color: currentColor;
+		font-weight: 600;
+	}
+	li a[aria-current], li a:hover, summary:hover { color: hsl(var(--theme-accent)); }
+	.overview { display: inline-block; padding-block: 12px; }
+	.overview:hover { text-decoration: underline; text-underline-offset: 3px; }
+	:is(summary, a):focus-visible { outline: 2px solid hsl(var(--theme-accent)); outline-offset: -2px; }
+	@media (max-width: 420px) {
+		summary, li a { gap: 8px; }
+		.prefix { margin-right: 8px; }
+		li a { padding-inline: 8px; }
+		.current { display: none; }
+	}
+</style>

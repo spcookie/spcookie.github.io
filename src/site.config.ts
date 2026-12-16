@@ -21,6 +21,7 @@ export const siteConfig: SiteConfig = {
 export const menuLinks = [
 	{ path: "/", title: "首页" },
 	{ path: "/posts/", title: "文章" },
+	{ path: "/series/", title: "专栏" },
 	{ path: "/showcase/", title: "项目" },
 	{ path: "/about/", title: "关于" },
 ];

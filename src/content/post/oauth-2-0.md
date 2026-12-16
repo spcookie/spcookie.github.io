@@ -4,6 +4,8 @@ publishDate: "2024-07-23T14:35:00Z"
 updatedDate: "2024-07-23T18:15:00Z"
 description: "按请求顺序梳理 OAuth 2.0 的授权流程，对照授权码、简化、密码和客户端四种模式，并说明如何刷新令牌。"
 tags: ["认证", "SSO"]
+series: auth
+seriesOrder: 2
 ---
 
 OAuth是一个关于授权（authorization）的开放网络标准，在全世界得到广泛应用。

@@ -4,6 +4,8 @@ publishDate: "2023-12-18T00:00:00Z"
 updatedDate: "2024-08-02T00:00:00Z"
 description: "按提交用途整理常用的 Git emoji，附表情、英文短代码和中文说明，方便写提交信息时查找。"
 tags: ["git", "emoji"]
+series: git-and-github
+seriesOrder: 1
 ---
 
 GitHub上有一套约定俗成的emoji使用规范，在使用git提交信息的时候，使用它们让提交信息更加明晰和生动。

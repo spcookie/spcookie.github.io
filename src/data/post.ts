@@ -59,7 +59,7 @@ export function getPostsByTag(
 	return posts.filter((post) => post.data.tags.includes(tag));
 }
 
-/** Feature the three most recent pinned articles once. RSS and previous/next stay chronological. */
+/** Pin only on the home page and archive. Series and RSS use their own ordering. */
 export function sortForListing(posts: CollectionEntry<"post">[]) {
 	return prioritizePinned(sortMDByDate([...posts]));
 }

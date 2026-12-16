@@ -1,0 +1,38 @@
+---
+import { getAllPosts, sortMDByDate } from "@/data/post";
+import { groupSeries } from "@/data/series";
+import PageLayout from "@/layouts/Base.astro";
+import { getSeriesHref } from "@/utils/path";
+
+const series = [...groupSeries(sortMDByDate(await getAllPosts())).values()];
+---
+
+<PageLayout meta={{ title: "专栏", description: "按专栏浏览系列文章，跟着章节顺序阅读。" }}>
+	<section class="series-index" aria-labelledby="series-label">
+		<h1 class="section-label" id="series-label">专栏 · {series.length}</h1>
+		{!series.length && <p>还没有发布专栏。</p>}
+		<ul class="work-list">
+			{series.map(({ slug, title, description, posts }) => (
+				<li>
+					<a data-astro-prefetch href={getSeriesHref(slug)}>
+						<div class="head">
+							<h2 class="name">{title}</h2>
+							<span class="stack">{posts.length} 篇 <span aria-hidden="true">→</span></span>
+						</div>
+						{description && <p>{description}</p>}
+					</a>
+				</li>
+			))}
+		</ul>
+	</section>
+</PageLayout>
+
+<style>
+	.series-index { margin-bottom: 88px; }
+	.series-index .head { flex-wrap: nowrap; justify-content: space-between; }
+	.series-index .stack { white-space: nowrap; font-size: 12px; }
+	.stack span { margin-left: 6px; color: hsl(var(--theme-accent)); }
+	@media (max-width: 420px) {
+		.series-index { margin-bottom: 56px; }
+	}
+</style>

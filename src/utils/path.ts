@@ -15,6 +15,10 @@ export function withBase(path = "/"): string {
 	return `${base}${rel}`;
 }
 
+export function getSeriesHref(slug: string): string {
+	return withBase(`/series/${encodeURIComponent(slug)}/`);
+}
+
 /** Absolute URL including the base path (for canonical/OG/schema). */
 export function absoluteUrl(path: string, site: URL | string | undefined): string {
 	if (isAbsolute(path)) return new URL(path).toString();

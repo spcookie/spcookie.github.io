@@ -4,6 +4,8 @@ publishDate: "2023-09-08T13:15:00Z"
 updatedDate: "2023-09-08T13:15:00Z"
 description: "把技术栈、连续提交记录和仓库统计放进 GitHub 个人主页。文中列出常用工具，并展示我的 Profile 如何组合这些图卡。"
 tags: ["github"]
+series: git-and-github
+seriesOrder: 2
 ---
 
 Github主页美化！

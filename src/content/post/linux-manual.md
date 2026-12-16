@@ -4,6 +4,8 @@ publishDate: "2024-08-01T00:00:00Z"
 updatedDate: "2024-08-02T00:00:00Z"
 description: "从 Linux 的目录结构和命令提示符讲起，按使用场景整理文件操作、权限管理、远程传输与文本处理命令，附常用示例。"
 tags: ["Linux", "命令"]
+series: server-basics
+seriesOrder: 1
 ---
 
 Linux是一个开源的类Unix操作系统，广泛用于服务器、桌面、移动设备和嵌入式设备。这是一份简要的Linux操作手册，包括系统目录结构和一些常用命令。

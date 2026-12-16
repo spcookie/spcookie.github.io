@@ -4,6 +4,8 @@ publishDate: "2024-07-29T00:00:00Z"
 updatedDate: "2024-07-29T00:00:00Z"
 description: "跟着用户先后访问两个应用的过程，看 CAS 服务端和客户端如何用 Cookie、会话与票据完成单点登录。"
 tags: ["认证", "SSO"]
+series: auth
+seriesOrder: 1
 ---
 
 CAS（ Central Authentication Service ）是Yale大学发起的一个企业级的、开源的项目，旨在为Web应用系统提供一种可靠的单点登录解决方法（属于Web SSO）。
