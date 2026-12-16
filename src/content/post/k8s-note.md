@@ -104,11 +104,11 @@ Kuboard 是一款基于Kubernetes的微服务管理界面，相较于 Dashboard�
 
 ## k8s Cluster
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/B81KgE6mXuos3d7.png" alt="由一个主节点和六个工作节点组成的 Kubernetes 集群" width="640" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/B81KgE6mXuos3d7.png" alt="由一个主节点和六个工作节点组成的 Kubernetes 集群" width="640" loading="lazy" />
 
 拥有一个Master(主)节点和六个Worker(工作)节点的k8s集群。
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/lvXqATbmWJDzo9d.png" alt="主节点与工作节点的组件及通信关系" width="500" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/lvXqATbmWJDzo9d.png" alt="主节点与工作节点的组件及通信关系" width="500" loading="lazy" />
 
 Master 负责管理集群 负责协调集群中的所有活动，例如调度应用程序，维护应用程序的状态，扩展和更新应用程序。
 
@@ -126,7 +126,7 @@ Kubernetes中节点（node）指的是一个工作机器，曾经叫做 `minion`
 
 下图显示一个 Node（节点）上含有4个 Pod（容器组）
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/yZ6Fh5rY3KUGXLk.png" alt="单个节点上的四个 Pod" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/yZ6Fh5rY3KUGXLk.png" alt="单个节点上的四个 Pod" width="480" loading="lazy" />
 
 Pod（容器组）总是在 **Node（节点）**上运行。Node（节点）是 kubernetes 集群中的计算机，可以是虚拟机或物理机。每个 Node（节点）都由 master 管理。一个 Node（节点）可以有多个Pod（容器组），kubernetes master 会根据每个 Node（节点）上可用资源的情况，自动调度 Pod（容器组）到最佳的 Node（节点）上。
 
@@ -209,7 +209,7 @@ Deployment 译名为 部署。在k8s中，通过发布 Deployment，可以创建
 
 创建应用程序实例后，Kubernetes Deployment Controller 会持续监控这些实例。如果运行实例的 worker 节点关机或被删除，则 Kubernetes Deployment Controller 将在群集中资源最优的另一个 worker 节点上重新创建一个新的实例。这提供了一种自我修复机制来解决机器故障或维护问题。
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/DIfNc16uazjAohs.png" alt="Deployment 将应用实例调度到工作节点" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/DIfNc16uazjAohs.png" alt="Deployment 将应用实例调度到工作节点" width="480" loading="lazy" />
 
 Deployment 处于 master 节点上，通过发布 Deployment，master 节点会选择合适的 worker 节点创建 Container（即图中的正方体），Container 会被包含在 Pod （即蓝色圆圈）里。
 
@@ -253,11 +253,11 @@ kubectl apply -f nginx-deployment.yaml
 
 下图中，Service A 只将访问流量转发到 IP 为 10.0.0.5 的Pod上。
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/EYwgptMb1vfaWJy.png" alt="Service A 转发流量到单个 Pod" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/EYwgptMb1vfaWJy.png" alt="Service A 转发流量到单个 Pod" width="480" loading="lazy" />
 
 修改了 Deployment 的 replicas 为 4 后，Kubernetes 又为该 Deployment 创建了 3 新的 Pod，这 4 个 Pod 有相同的标签。因此Service A通过标签选择器与新的 Pod 建立了对应关系，将访问流量通过负载均衡在 4 个 Pod 之间进行转发。
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/5jm9TXu1wIilRNO.png" alt="扩容后，Service A 在四个 Pod 之间分发流量" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/5jm9TXu1wIilRNO.png" alt="扩容后，Service A 在四个 Pod 之间分发流量" width="480" loading="lazy" />
 
 > 通过更改部署中的 replicas（副本数）来完成扩展
 
@@ -301,7 +301,7 @@ kubectl apply -f nginx-deployment.yaml
 
 ### Pod概述
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/Hn3KRQACqDkYsrw.png" alt="Pod 中共享网络和存储卷的容器" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/Hn3KRQACqDkYsrw.png" alt="Pod 中共享网络和存储卷的容器" width="480" loading="lazy" />
 
 **Pod 容器组** 是一个k8s中一个抽象的概念，用于存放一组 container（可包含一个或多个 container 容器，即图上正方体），以及这些 container （容器）的一些共享资源。这些资源包括：
 
@@ -344,7 +344,7 @@ Kubernetes 中的 **Service** 提供了这样的一个抽象层，它选择具�
 
 下图中有两个服务Service A(黄色虚线)和Service B(蓝色虚线) Service A 将请求转发到 IP 为 10.10.10.1 的Pod上， Service B 将请求转发到 IP 为 10.10.10.2、10.10.10.3、10.10.10.4 的Pod上。
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/D56qn2bWfrakM7V.png" alt="Service A 和 Service B 将请求转发到不同的 Pod" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/D56qn2bWfrakM7V.png" alt="Service A 和 Service B 将请求转发到不同的 Pod" width="480" loading="lazy" />
 
 Service 将外部请求路由到一组 Pod 中，它提供了一个抽象层，使得 Kubernetes 可以在不影响服务调用者的情况下，动态调度容器组<small>（在容器组失效后重新创建容器组，增加或者减少同一个 Deployment 对应容器组的数量等）</small>。
 
@@ -360,7 +360,7 @@ Service使用 Labels、LabelSelector(标签和选择器) 匹配一组 Pod。Labe
 - 通过 Deployment B 创建的 Pod 包含标签为 app=B
 - Service B 通过标签选择器 app=B 选择可以路由的 Pod
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/k8s-note/5tUDCNp9RdhvXWq.png" alt="Deployment 和 Service 通过标签选择器匹配 Pod" width="480" loading="lazy" />
+<img src="https://img.spcookie.top/posts/k8s-note/5tUDCNp9RdhvXWq.png" alt="Deployment 和 Service 通过标签选择器匹配 Pod" width="480" loading="lazy" />
 
 > Labels（标签）可以在创建 Kubernetes 对象时附加上去，也可以在创建之后再附加上去。任何时候都可以修改一个Kubernetes 对象的 Labels（标签）
 

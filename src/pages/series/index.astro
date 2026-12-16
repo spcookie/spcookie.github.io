@@ -1,10 +1,10 @@
 ---
-import { getAllPosts, sortMDByDate } from "@/data/post";
-import { groupSeries } from "@/data/series";
+import { getSeriesCatalog } from "@/data/series";
 import PageLayout from "@/layouts/Base.astro";
 import { getSeriesHref } from "@/utils/path";
 
-const series = [...groupSeries(sortMDByDate(await getAllPosts())).values()];
+const { groups } = await getSeriesCatalog();
+const series = [...groups.values()];
 ---
 
 <PageLayout meta={{ title: "专栏", description: "按专栏浏览系列文章，跟着章节顺序阅读。" }}>

@@ -1,13 +1,12 @@
 ---
 import PostList from "@/components/blog/PostList.astro";
-import { getAllPosts, sortMDByDate } from "@/data/post";
-import { groupSeries, type Series } from "@/data/series";
+import { getSeriesCatalog, type Series } from "@/data/series";
 import PageLayout from "@/layouts/Base.astro";
 import { withBase } from "@/utils/path";
 import type { GetStaticPaths } from "astro";
 
 export const getStaticPaths = (async () => {
-	const groups = groupSeries(sortMDByDate(await getAllPosts()));
+	const { groups } = await getSeriesCatalog();
 	return [...groups.values()].map((series) => ({
 		params: { slug: series.slug },
 		props: { series },

@@ -1,4 +1,4 @@
-import { defineCollection } from "astro:content";
+import { defineCollection, reference } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 
@@ -23,13 +23,10 @@ const post = defineCollection({
 				description: z.string().min(10).max(160),
 				draft: z.boolean().default(false),
 				pinned: z.boolean().default(false),
-				series: z
-					.string()
-					.trim()
-					.regex(
-						/^[\p{L}\p{N}]+(?:[-_][\p{L}\p{N}]+)*$/u,
-						"专栏标识请使用汉字、字母、数字、短横线或下划线",
-					)
+				series: reference("series")
+					.refine(({ id }) => /^[\p{L}\p{N}]+(?:[-_][\p{L}\p{N}]+)*$/u.test(id), {
+						message: "专栏标识请使用汉字、字母、数字、短横线或下划线",
+					})
 					.optional(),
 				seriesOrder: z.number().int().positive().optional(),
 				externalUrl: z.url().optional(),
@@ -59,4 +56,33 @@ const page = defineCollection({
 	}),
 });
 
-export const collections = { post, page };
+function yamlEntries(base: string) {
+	return glob({
+		base,
+		pattern: "*.yaml",
+		generateId: ({ entry }) => entry.slice(0, -".yaml".length),
+	});
+}
+
+const series = defineCollection({
+	loader: yamlEntries("./src/content/series"),
+	schema: z.object({
+		title: z.string().trim().min(1),
+		description: z.string().trim().min(1).optional(),
+	}),
+});
+
+const projects = defineCollection({
+	loader: yamlEntries("./src/content/projects"),
+	schema: z.object({
+		name: z.string().trim().min(1),
+		href: z.url({ protocol: /^https?$/ }),
+		stack: z.string().trim().min(1),
+		desc: z.string().trim().min(1),
+		badge: z.string().trim().min(1).optional(),
+		order: z.number().int().positive(),
+		draft: z.boolean().default(false),
+	}),
+});
+
+export const collections = { post, page, series, projects };

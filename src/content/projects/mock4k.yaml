@@ -1,0 +1,5 @@
+name: Mock4K
+href: https://github.com/spcookie/mock4k
+stack: Kotlin · Java
+desc: 为测试生成模拟数据。可以按语言和地区生成姓名、地址，也可以用模板或正则表达式定义自己的数据格式。
+order: 2

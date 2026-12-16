@@ -1,0 +1,2 @@
+title: 服务端部署与存储
+description: 从 Linux 常用命令入手，用 Kubernetes 部署服务，再看 MinIO 如何存储和恢复数据。

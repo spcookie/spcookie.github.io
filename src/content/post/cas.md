@@ -28,7 +28,7 @@ CAS Server负责完成对用户的认证工作, 需要独立部署, CAS Server�
 
 用户第一次访问app1资源
 
-![cas-app1](https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/cas/cas-app1-2024-07-29.jpg)
+![cas-app1](https://img.spcookie.top/posts/cas/cas-app1-2024-07-29.jpg)
 
 1. 用户访问app1.example.com，经过第一个过滤器（cas提供AuthenticationFilter）。
     - 过滤器全称：org.jasig.cas.client.authentication.AuthenticationFilter
@@ -51,14 +51,14 @@ CAS Server负责完成对用户的认证工作, 需要独立部署, CAS Server�
 
 用户第二次访问app1资源
 
-<img src="https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/cas/cas-app1-2-2024-07-29.jpg" alt="再次访问 app1 时，客户端通过已建立的会话验证用户身份" width="360" loading="lazy" />
+<img src="https://img.spcookie.top/posts/cas/cas-app1-2-2024-07-29.jpg" alt="再次访问 app1 时，客户端通过已建立的会话验证用户身份" width="360" loading="lazy" />
 
 1. 用户发起请求，访问app1.example.com。会经过cas-client，也就是过滤器，因为第一次访问成功之后app1.example.com中会在session中记录用户信息，因此这里直接就通过了，不用验证了。
 2. 用户通过权限验证，浏览器返回正常资源。
 
 用户第一次访问app2资源
 
-![cas-app2](https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/cas/cas-app2-2024-07-29.jpg)
+![cas-app2](https://img.spcookie.top/posts/cas/cas-app2-2024-07-29.jpg)
 
 1. 用户请求app2.example.com，发现第一次访问，于是给他一个重定向的地址，让他去找认证中心（CAS server）登录。
 2. app2.example.com发现用户没有登录（没有Cookie: SESSIONID），则返回浏览器重定向地址并且通过get的方式添加参数service，该参数目的是登录成功之后会要重定向回来。

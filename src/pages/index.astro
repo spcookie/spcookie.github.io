@@ -2,14 +2,14 @@
 import ExternalIcon from "@/components/blog/ExternalIcon.astro";
 import PostList from "@/components/blog/PostList.astro";
 import { getAllPosts, getPostHref, getPostSortDate, sortForListing } from "@/data/post";
-import { showcase } from "@/data/showcase";
+import { getShowcase } from "@/data/showcase";
 import PageLayout from "@/layouts/Base.astro";
 import { siteConfig } from "@/site-config";
 import { formatRailDate, formatStampDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
 import { Schema } from "astro-seo-schema";
 
-const allPosts = await getAllPosts();
+const [allPosts, showcase] = await Promise.all([getAllPosts(), getShowcase()]);
 const allPostsByDate = sortForListing(allPosts);
 const TIMELINE_LIMIT = 5;
 const timelinePosts = allPostsByDate.slice(0, TIMELINE_LIMIT);

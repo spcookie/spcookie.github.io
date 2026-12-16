@@ -16,6 +16,7 @@ import remarkMath from "remark-math";
 import { rehypeBasePath } from "./src/plugins/rehype-base-path";
 import { remarkSectionIds } from "./src/plugins/remark-section-ids";
 import { remarkAdmonitions } from "./src/plugins/remark-admonitions";
+import { remarkArticleImages } from "./src/plugins/remark-article-images";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time";
 import { rehypeTableScroll } from "./src/plugins/rehype-table-scroll";
 import { getExternalPostIds, getPostLastModified } from "./src/utils/sitemap";
@@ -126,6 +127,7 @@ export default defineConfig({
 				remarkMermaid,
 				remarkReadingTime,
 				remarkDirective,
+				remarkArticleImages,
 				remarkAdmonitions,
 				remarkMath,
 				remarkHasMath,

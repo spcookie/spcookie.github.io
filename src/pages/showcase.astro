@@ -1,9 +1,10 @@
 ---
-import { showcase } from "@/data/showcase";
+import { getShowcase } from "@/data/showcase";
 import PageLayout from "@/layouts/Base.astro";
 import { absoluteUrl } from "@/utils/path";
 import { Schema } from "astro-seo-schema";
 
+const showcase = await getShowcase();
 const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 ---
 

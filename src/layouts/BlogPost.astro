@@ -9,8 +9,9 @@ import ShareButtons from "@/components/blog/ShareButtons.astro";
 import Mermaid from "@/components/blog/Mermaid.astro";
 import katexStylesheet from "katex/dist/katex.min.css?url";
 import WebMentions from "@/components/blog/webmentions/index.astro";
-import { getAllPosts, getPostHref, sortMDByDate } from "@/data/post";
-import { getReadingContext } from "@/data/series";
+import { getPostHref } from "@/data/post";
+import { getSeriesCatalog } from "@/data/series";
+import { getReadingContext } from "@/utils/series";
 import { productionStats, siteConfig } from "@/site-config";
 import { formatBylineDate, formatEyebrowDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
@@ -24,8 +25,8 @@ interface Props {
 
 const { post } = Astro.props;
 
-const sortedAll = sortMDByDate(await getAllPosts());
-const { series, index, previous, next } = getReadingContext(sortedAll, post);
+const { newestFirst, groups } = await getSeriesCatalog();
+const { series, index, previous, next } = getReadingContext(newestFirst, post, groups);
 const {
 	data: { coverImage, description, ogImage, publishDate, title, updatedDate, tags, draft },
 	id: slug,
