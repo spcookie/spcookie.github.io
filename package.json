@@ -8,7 +8,7 @@
 	"packageManager": "pnpm@10.34.6",
 	"engines": { "node": ">=22.18.0" },
 	"scripts": {
-		"test": "node --test tests/*.test.mjs test/*.test.js",
+		"test": "node --test tests/*.test.mjs tests/*.test.js",
 		"dev": "astro dev",
 		"start": "astro dev",
 		"build": "astro check && astro build && node scripts/stats-pages.mjs && pagefind --site dist",

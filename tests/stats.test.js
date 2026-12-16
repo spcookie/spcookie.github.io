@@ -11,7 +11,7 @@ import history from "../lib/stats-history.json" with { type: "json" };
 import pages from "../lib/stats-pages.json" with { type: "json" };
 import { buildScopes, canonical } from "../lib/stats-path.js";
 import { makeHandler } from "../lib/stats-server.js";
-import { parseSnapshot } from "../tools/import-stats.js";
+import { parseSnapshot } from "../scripts/import-stats.js";
 
 const oldArticle = "/trading/ict-price-action/";
 const article = "/posts/ict-price-action/";
