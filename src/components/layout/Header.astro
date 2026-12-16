@@ -77,28 +77,25 @@ const navIcons: Record<string, string> = {
 	.wordmark:hover {
 		color: hsl(var(--theme-accent));
 	}
-	.header-right {
-		display: flex;
-		align-items: center;
-		gap: 22px;
-	}
-	.header-actions {
-		display: flex;
-		align-items: center;
-		gap: 12px;
-	}
+	.header-right,
+	.header-actions,
 	.nav {
 		display: flex;
-		align-items: baseline;
+		align-items: center;
 		gap: 22px;
-		font-family: var(--font-sans);
-		font-size: 13.5px;
+	}
+	.header-right {
+		font: 13.5px/1.4 var(--font-sans);
+	}
+	.nav {
 		color: hsl(var(--theme-text) / 0.72);
 	}
 	.nav a {
-		display: inline-block;
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
 		position: relative;
-		padding-bottom: 3px;
+		padding-block: 3px;
 		transition: color 0.2s ease;
 	}
 	/* Indicator overhangs the text slightly so the underline isn't abrupt. */
@@ -112,12 +109,9 @@ const navIcons: Record<string, string> = {
 		background: transparent;
 	}
 	.nav a svg {
-		display: inline-block;
 		width: 14px;
 		height: 14px;
 		stroke: currentColor;
-		vertical-align: -2px;
-		margin-right: 6px;
 	}
 	.nav a:hover {
 		color: hsl(var(--theme-accent));
@@ -146,14 +140,12 @@ const navIcons: Record<string, string> = {
 		.header-actions { grid-area: actions; gap: 4px; }
 		.nav {
 			grid-area: nav;
-			gap: 22px;
 			font-size: 13px;
 			flex-wrap: wrap;
 			justify-content: flex-start;
 		}
 		.nav a {
-			/* Add top tap padding; desktop rule keeps the indicator space below. */
-			padding-top: 6px;
+			padding-block: 6px;
 		}
 		.nav a svg {
 			width: 13px;

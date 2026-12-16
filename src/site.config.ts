@@ -7,7 +7,7 @@ export const productionStats = process.env.VERCEL_ENV === "production";
 export const siteConfig: SiteConfig = {
 	author: "咸小鱼",
 	title: "咸小鱼的猫会发光",
-	description: "记录学习，分享知识。这里有开发笔记、技术手册和交易读图练习。",
+	description: "把今天的「原来如此」，写给明天的「怎么来着」",
 	lang: "zh-CN",
 	ogLocale: "zh_CN",
 	date: {
