@@ -109,6 +109,12 @@
 </script>
 
 <style is:global>
+	@media screen {
+		:root[data-theme="dark"] :is(.post-cover, .post-article, .photo-stage) img {
+			filter: brightness(90%);
+		}
+	}
+
 	.post-article img[role="button"] { cursor: zoom-in; }
 	.post-article .figure-tabs { margin: 2rem 0; }
 	.post-article .figure-tabs figure { margin: 1rem 0; }

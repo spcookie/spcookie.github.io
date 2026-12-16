@@ -87,7 +87,8 @@ const trackVisits = productionStats && !noindex;
 
 			/* Sticky footer: wrap fills viewport, main grows to push footer down */
 			.wrap {
-				max-width: 760px;
+				--site-width: 696px;
+				max-width: calc(var(--site-width) + 64px);
 				margin: 0 auto;
 				padding: 36px max(32px, env(safe-area-inset-right))
 					max(80px, env(safe-area-inset-bottom)) max(32px, env(safe-area-inset-left));
@@ -95,8 +96,12 @@ const trackVisits = productionStats && !noindex;
 				display: flex;
 				flex-direction: column;
 			}
+			.wrap > .site-header {
+				width: min(100%, var(--site-width));
+				margin-inline: auto;
+			}
 			.wrap--post {
-				--post-width: 960px;
+				--post-width: 912px;
 				--reading-width: 100%;
 				max-width: calc(var(--post-width) + 64px);
 			}
