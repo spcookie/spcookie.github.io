@@ -49,7 +49,8 @@ draft: true
 
 正式站为 [blog.spcookie.top](https://blog.spcookie.top/)。规范链接、RSS 和分享链接默认使用该域名，构建时可通过 `SITE_URL` 覆盖。
 
-- GitHub Actions 在迁移分支和 main 上执行 `pnpm run ci`，并核对统计清单。Vercel 的 Git 集成独立从提交构建，项目为 `spcookie-blog`，命令及静态输出目录见 [vercel.json](vercel.json)。构建包含 Astro 检查、静态生成、统计路径清单、Pagefind 索引、自动化测试和产物核验。
-- 分支预览不加载统计。发布迁移分支时，使用核验过的 Git 提交在 Vercel 进行 Production 构建。直接复用预览产物会缺少正式环境的统计脚本。回退可在 Vercel 恢复上一个生产部署。
+- [Vercel 生产环境](https://vercel.com/supercookies-projects/spcookie-blog/settings/environments/production) 跟踪 `codex/sienna-vercel`。推送到该分支会自动触发生产构建，成功后正式域名自动切换到新版本。推送到 `main` 不会发布到该 Vercel 生产环境。
+- Vercel 按 [vercel.json](vercel.json) 运行 `pnpm run ci`，完成 Astro 检查、静态生成、统计路径清单更新、Pagefind 索引、自动化测试和产物核验。GitHub Actions 独立运行同一套检查，并核对统计清单与提交是否一致。
+- 分支预览不加载统计。回退时可在 [Vercel 部署记录](https://vercel.com/supercookies-projects/spcookie-blog/deployments) 恢复上一个生产部署。
 - 旧文章、归档和 Atom 链接在 Vercel 永久跳转。更改文章路径时同步维护 [跳转规则](vercel.json) 和 [历史计数映射](lib/legacy-posts.json)。构建后将更新的 `lib/stats-pages.json` 随文章提交。
 - [访问统计说明](STATS.md) 介绍 Vercel 和 Neon 的接入与核验。未启用评论。
