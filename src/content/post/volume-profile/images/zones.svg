@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="975" viewBox="0 0 512 650" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">回访的顺序决定哪一块区域受到检验</title>
+<desc id="desc">上图为看涨缺口被收破后回到更低的订单块。下图为反弹试探看跌缺口中线后回落，仍未测试上方看跌订单块。每张是独立的十五分钟构造行情。</desc>
+<rect width="512" height="650" fill="#ffffff"/>
+<text x="15" y="29" fill="#183539" text-anchor="start" font-size="16" font-weight="650">向上位移后，先遇缺口再到订单块</text>
+<text x="496" y="29" fill="#506366" text-anchor="end" font-size="13" font-weight="500">15 分钟 · 构造行情</text>
+<rect x="81" y="213" width="261" height="40" rx="1" fill="#f6eada"/>
+<text x="355" y="228" fill="#845220" text-anchor="start" font-size="14" font-weight="650">OB  101–105</text>
+<path d="M43 253 L342 253" stroke="#845220" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="257" fill="#845220" text-anchor="end" font-size="12" font-weight="500">101</text>
+<path d="M43 213 L342 213" stroke="#845220" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="217" fill="#845220" text-anchor="end" font-size="12" font-weight="500">105</text>
+<rect x="174" y="143" width="168" height="40" rx="1" fill="#e4eefc"/>
+<text x="355" y="158" fill="#2f5485" text-anchor="start" font-size="14" font-weight="650">FVG  108–112</text>
+<path d="M43 183 L342 183" stroke="#2f5485" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="187" fill="#2f5485" text-anchor="end" font-size="12" font-weight="500">108</text>
+<path d="M43 143 L342 143" stroke="#2f5485" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="147" fill="#2f5485" text-anchor="end" font-size="12" font-weight="500">112</text>
+<path d="M43 153 L342 153" stroke="#56666f" stroke-width="1.3" stroke-dasharray="6 3"/>
+<text x="355" y="177" fill="#4f6068" text-anchor="start" font-size="13" font-weight="500">旧 POC  111</text>
+<path d="M43 233 L342 233" stroke="#56666f" stroke-width="1.3" stroke-dasharray="6 3"/>
+<text x="355" y="247" fill="#4f6068" text-anchor="start" font-size="13" font-weight="500">旧 VAL  103</text>
+<path d="M58 223 L58 183" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="51" y="193" width="14" height="22" rx="1" fill="#b14b3b"/>
+<text x="58" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">1</text>
+<path d="M84 253 L84 213" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="77" y="215" width="14" height="33" rx="1" fill="#b14b3b"/>
+<text x="84" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">2</text>
+<path d="M110 250.5 L110 183" stroke="#18746a" stroke-width="1.6" />
+<rect x="103" y="193" width="14" height="55" rx="1" fill="#18746a"/>
+<text x="110" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">3</text>
+<path d="M136 213 L136 83" stroke="#18746a" stroke-width="1.6" />
+<rect x="129" y="103" width="14" height="90" rx="1" fill="#18746a"/>
+<text x="136" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">4</text>
+<path d="M162 143 L162 63" stroke="#18746a" stroke-width="1.6" />
+<rect x="155" y="73" width="14" height="30" rx="1" fill="#18746a"/>
+<text x="162" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">5</text>
+<path d="M188 113 L188 53" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="181" y="73" width="14" height="30" rx="1" fill="#b14b3b"/>
+<text x="188" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">6</text>
+<path d="M214 163 L214 93" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="207" y="103" width="14" height="30" rx="1" fill="#b14b3b"/>
+<text x="214" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">7</text>
+<path d="M240 203 L240 123" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="233" y="133" width="14" height="60" rx="1" fill="#b14b3b"/>
+<text x="240" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">8</text>
+<path d="M266 233 L266 183" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="259" y="193" width="14" height="30" rx="1" fill="#b14b3b"/>
+<text x="266" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">9</text>
+<path d="M292 228 L292 193" stroke="#18746a" stroke-width="1.6" />
+<rect x="285" y="203" width="14" height="20" rx="1" fill="#18746a"/>
+<text x="292" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">10</text>
+<path d="M318 213 L318 173" stroke="#18746a" stroke-width="1.6" />
+<rect x="311" y="183" width="14" height="20" rx="1" fill="#18746a"/>
+<text x="318" y="278" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">11</text>
+<path d="M44 261 L340 261" stroke="#d6dee3" stroke-width="1" />
+<text x="355" y="278" fill="#53626b" text-anchor="start" font-size="12" font-weight="500">横轴为柱序号</text>
+<text x="18" y="305" fill="#233e45" text-anchor="start" font-size="13" font-weight="550">第 8 根收在 107，缺口失守。第 9 根低至 103，才测试下方订单块。</text>
+<path d="M16 324 L496 324" stroke="#d6dee3" stroke-width="1.2" />
+<text x="15" y="355" fill="#183539" text-anchor="start" font-size="16" font-weight="650">向下位移后，缺口先挡住反弹</text>
+<text x="496" y="355" fill="#506366" text-anchor="end" font-size="13" font-weight="500">15 分钟 · 构造行情</text>
+<rect x="81" y="389" width="261" height="40" rx="1" fill="#f6eada"/>
+<text x="355" y="404" fill="#845220" text-anchor="start" font-size="14" font-weight="650">OB  214–218</text>
+<path d="M43 429 L342 429" stroke="#845220" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="433" fill="#845220" text-anchor="end" font-size="12" font-weight="500">214</text>
+<path d="M43 389 L342 389" stroke="#845220" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="393" fill="#845220" text-anchor="end" font-size="12" font-weight="500">218</text>
+<rect x="174" y="469" width="168" height="40" rx="1" fill="#e4eefc"/>
+<text x="355" y="484" fill="#2f5485" text-anchor="start" font-size="14" font-weight="650">FVG  206–210</text>
+<path d="M43 509 L342 509" stroke="#2f5485" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="513" fill="#2f5485" text-anchor="end" font-size="12" font-weight="500">206</text>
+<path d="M43 469 L342 469" stroke="#2f5485" stroke-width="0.75" stroke-dasharray="2 4" opacity=".6"/>
+<text x="36" y="473" fill="#2f5485" text-anchor="end" font-size="12" font-weight="500">210</text>
+<path d="M43 489 L342 489" stroke="#56666f" stroke-width="1.3" stroke-dasharray="6 3"/>
+<text x="355" y="503" fill="#4f6068" text-anchor="start" font-size="13" font-weight="500">旧 VAH  208</text>
+<path d="M43 569 L342 569" stroke="#56666f" stroke-width="1.3" stroke-dasharray="6 3"/>
+<text x="355" y="573" fill="#4f6068" text-anchor="start" font-size="13" font-weight="500">旧成交峰  200</text>
+<path d="M58 459 L58 419" stroke="#18746a" stroke-width="1.6" />
+<rect x="51" y="429" width="14" height="20" rx="1" fill="#18746a"/>
+<text x="58" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">1</text>
+<path d="M84 429 L84 389" stroke="#18746a" stroke-width="1.6" />
+<rect x="77" y="394" width="14" height="35" rx="1" fill="#18746a"/>
+<text x="84" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">2</text>
+<path d="M110 469 L110 391.5" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="103" y="394" width="14" height="55" rx="1" fill="#b14b3b"/>
+<text x="110" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">3</text>
+<path d="M136 569 L136 429" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="129" y="449" width="14" height="110" rx="1" fill="#b14b3b"/>
+<text x="136" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">4</text>
+<path d="M162 579 L162 509" stroke="#18746a" stroke-width="1.6" />
+<rect x="155" y="549" width="14" height="10" rx="1" fill="#18746a"/>
+<text x="162" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">5</text>
+<path d="M188 569 L188 519" stroke="#18746a" stroke-width="1.6" />
+<rect x="181" y="529" width="14" height="20" rx="1" fill="#18746a"/>
+<text x="188" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">6</text>
+<path d="M214 539 L214 489" stroke="#18746a" stroke-width="1.6" />
+<rect x="207" y="499" width="14" height="30" rx="1" fill="#18746a"/>
+<text x="214" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">7</text>
+<path d="M240 519 L240 484" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="233" y="499" width="14" height="12" rx="1" fill="#b14b3b"/>
+<text x="240" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">8</text>
+<path d="M266 549 L266 509" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="259" y="511" width="14" height="28" rx="1" fill="#b14b3b"/>
+<text x="266" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">9</text>
+<path d="M292 569 L292 529" stroke="#b14b3b" stroke-width="1.6" />
+<rect x="285" y="539" width="14" height="20" rx="1" fill="#b14b3b"/>
+<text x="292" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">10</text>
+<path d="M318 579 L318 539" stroke="#18746a" stroke-width="1.6" />
+<rect x="311" y="549" width="14" height="10" rx="1" fill="#18746a"/>
+<text x="318" y="604" fill="#53626b" text-anchor="middle" font-size="12" font-weight="500">11</text>
+<path d="M44 587 L340 587" stroke="#d6dee3" stroke-width="1" />
+<text x="355" y="604" fill="#53626b" text-anchor="start" font-size="12" font-weight="500">横轴为柱序号</text>
+<text x="18" y="631" fill="#233e45" text-anchor="start" font-size="13" font-weight="550">第 7 根高至 208，第 8 根收回 206 下方。反弹没有碰到 214。</text>
+</svg>
