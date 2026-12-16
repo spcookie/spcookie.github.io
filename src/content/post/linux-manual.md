@@ -10,7 +10,7 @@ Linux是一个开源的类Unix操作系统，广泛用于服务器、桌面、�
 
 ## Linux系统目录结构
 
-![Linux 系统目录结构](https://spcookie.oss-cn-hangzhou.aliyuncs.com/20240801112700-2024-08-01.png)
+![Linux 系统目录结构](https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/linux-manual/20240801112700-2024-08-01.png)
 
 **系统启动必须**
 
@@ -372,11 +372,11 @@ chmod [-cfvR] [--help] [--version] mode file...
 
 Linux/Unix 的文件调用权限分为三级: 文件所有者（Owner）、用户组（Group）、其它用户（Other Users）。
 
-![文件所有者、用户组和其他用户的访问权限](https://spcookie.oss-cn-hangzhou.aliyuncs.com/20240801144130-2024-08-01.png)
+![文件所有者、用户组和其他用户的访问权限](https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/linux-manual/20240801144130-2024-08-01.png)
 
 只有**文件所有者**和**超级用户**可以修改文件或目录的权限。可以使用绝对模式（八进制数字模式），符号模式指定文件的权限。
 
-![文件权限的读取、写入和执行标记](https://spcookie.oss-cn-hangzhou.aliyuncs.com/20240801144201-2024-08-01.png)
+![文件权限的读取、写入和执行标记](https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/posts/linux-manual/20240801144201-2024-08-01.png)
 
 其中：
 

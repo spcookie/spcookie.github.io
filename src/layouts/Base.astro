@@ -46,7 +46,7 @@ const trackVisits = productionStats && !noindex;
 	</head>
 	<body>
 		<SkipLink />
-		<div class="wrap">
+		<div class:list={["wrap", { "wrap--post": articleDate }]}>
 			<Header />
 			<main id="main">
 				<slot />
@@ -94,6 +94,11 @@ const trackVisits = productionStats && !noindex;
 				min-height: 100vh;
 				display: flex;
 				flex-direction: column;
+			}
+			.wrap--post {
+				--post-width: 960px;
+				--reading-width: 100%;
+				max-width: calc(var(--post-width) + 64px);
 			}
 			@supports (min-height: 100dvh) {
 				body, .wrap { min-height: 100dvh; }
