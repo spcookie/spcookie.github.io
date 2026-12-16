@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="585" viewBox="0 0 512 390" role="img" aria-label="第 9 根足迹图 · 相邻两档    60 ÷ 15 = 4 倍" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>第 9 根足迹图 · 相邻两档    60 ÷ 15 = 4 倍</title>
+<rect width="512" height="390" fill="#ffffff"/>
+<text x="40" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">价格</text>
+<text x="133" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">Bid 主动卖</text>
+<text x="253" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">Ask 主动买</text>
+<text x="362" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">合计</text>
+<text x="459" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">Delta</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="40" y="68" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">100</text>
+<text x="133" y="68" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">0</text>
+<text x="253" y="68" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">15</text>
+<text x="362" y="68" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">15</text>
+<text x="459" y="68" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">+15</text>
+<text x="40" y="100" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">99</text>
+<text x="133" y="100" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">7</text>
+<text x="253" y="100" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">21</text>
+<text x="362" y="100" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">28</text>
+<text x="459" y="100" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">+14</text>
+<text x="40" y="132" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">98</text>
+<text x="133" y="132" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">10</text>
+<text x="253" y="132" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">18</text>
+<text x="362" y="132" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">28</text>
+<text x="459" y="132" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">+8</text>
+<text x="40" y="164" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">97</text>
+<text x="133" y="164" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">12</text>
+<text x="253" y="164" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">32</text>
+<text x="362" y="164" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">44</text>
+<text x="459" y="164" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">+20</text>
+<text x="40" y="196" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">96</text>
+<text x="133" y="196" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">10</text>
+<text x="253" y="196" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">9</text>
+<text x="362" y="196" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">19</text>
+<text x="459" y="196" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">−1</text>
+<rect x="207" y="207" width="92" height="30" rx="2" fill="#057366"/>
+<text x="40" y="228" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">95</text>
+<text x="133" y="228" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">36</text>
+<text x="253" y="228" font-size="17" text-anchor="middle" font-weight="700" fill="white">15</text>
+<text x="362" y="228" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">51</text>
+<text x="459" y="228" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">−21</text>
+<rect x="87" y="239" width="92" height="30" rx="2" fill="#b83d36"/>
+<text x="40" y="260" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">94</text>
+<text x="133" y="260" font-size="17" text-anchor="middle" font-weight="700" fill="white">60</text>
+<text x="253" y="260" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">10</text>
+<text x="362" y="260" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">70</text>
+<text x="459" y="260" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">−50</text>
+<text x="40" y="292" font-size="17" text-anchor="middle" font-weight="500" fill="#506366">93</text>
+<text x="133" y="292" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">45</text>
+<text x="253" y="292" font-size="17" text-anchor="middle" font-weight="500" fill="#057366">0</text>
+<text x="362" y="292" font-size="17" text-anchor="middle" font-weight="500" fill="#183539">45</text>
+<text x="459" y="292" font-size="17" text-anchor="middle" font-weight="500" fill="#b83d36">−45</text>
+<path d="M179 254 L207 222" fill="none" stroke="#183539" stroke-width="2"/>
+<path d="M16 306 L496 306" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="40" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">整柱</text>
+<text x="133" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">180</text>
+<text x="253" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">120</text>
+<text x="362" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">300</text>
+<text x="459" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">−60</text>
+<text x="256" y="371" font-size="17" text-anchor="middle" font-weight="620" fill="#315a9f">相邻两档    60 ÷ 15 = 4 倍</text>
+</svg>

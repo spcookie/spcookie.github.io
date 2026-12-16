@@ -22,7 +22,7 @@ pnpm preview --host 127.0.0.1 --port 4321 --background
 
 ## 写文章
 
-普通文章直接写在 `src/content/post/<文章标识>.md`，包括使用外链图片的文章。例如 [Kubernetes 笔记](src/content/post/k8s-note.md) 的地址是 `/posts/k8s-note/`。只有 [ICT 读图手册](src/content/post/ict-price-action/index.md) 用独立目录存放正文和本地 SVG，地址仍为 `/posts/ict-price-action/`。
+普通文章直接写在 `src/content/post/<文章标识>.md`，包括使用外链图片的文章。例如 [Kubernetes 笔记](src/content/post/k8s-note.md) 的地址是 `/posts/k8s-note/`。带本地 SVG 图解的文章用独立目录存放正文和配图，例如 [ICT 读图手册](src/content/post/ict-price-action/index.md) 的地址仍为 `/posts/ict-price-action/`。
 
 ```text
 src/content/
@@ -99,9 +99,9 @@ pnpm upload cas ~/Downloads/flow.png --alt "CAS 登录流程"
 
 域名转发由 Vercel 项目的 CDN → Routing Rules 管理。现网规则仅匹配 Host 等于 `img.spcookie.top` 的请求，路径用正则 `^/(.*)$`，Rewrite 目标为 `https://ycz6l0oqbpfw6mab.public.blob.vercel-storage.com/$1`。原先的 `/:path*` 写法在此规则中会返回 `Blob not found`。不用在 `vercel.json` 中重复配置。
 
-### ICT 手册的本地配图
+### 交易专栏的本地配图
 
-ICT 手册的 SVG 放在 `ict-price-action/images/`，由 Astro 打包，无需上传。手册中可用本站的 `::image` 简写直接引用文件名。方括号里的图注也用作替代文本，可用 `alt` 单独指定。`width` 只限制正文展示宽度，单位为像素。
+[交易专栏](src/content/series/market-reading.yaml) 的 SVG 放在各篇文章自己的 `images/` 目录中，由 Astro 打包，无需上传。正文可用本站的 `::image` 简写直接引用文件名。方括号里的图注也用作替代文本，可用 `alt` 单独指定。`width` 只限制正文展示宽度，单位为像素。
 
 ```md
 ::image[先标出高低点]{src="walk0.svg" width="640"}

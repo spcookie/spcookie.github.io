@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="636" viewBox="0 0 512 424" role="img" aria-label="2025 年 1 月 1 日 BTCUSDT 永续合约 5 分钟 K 线与成交量差，截至 UTC 00:25" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>2025 年 1 月 1 日 BTCUSDT 永续合约 5 分钟 K 线与成交量差，截至 UTC 00:25</title>
+<rect width="512" height="424" fill="#ffffff"/>
+<text x="16" y="27" font-size="16" text-anchor="start" font-weight="620" fill="#183539">BTCUSDT 永续 · 5 分钟</text>
+<text x="494" y="27" font-size="15" text-anchor="end" font-weight="600" fill="#315a9f">截至 00:25 UTC</text>
+<path d="M62 245 L492 245" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="249" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,400</text>
+<path d="M62 209 L492 209" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="213" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,500</text>
+<path d="M62 173 L492 173" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="177" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,600</text>
+<path d="M62 137 L492 137" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="141" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,700</text>
+<path d="M62 101 L492 101" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="105" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,800</text>
+<path d="M62 65 L492 65" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="54" y="69" font-size="12.5" text-anchor="end" font-weight="450" fill="#506366">93,900</text>
+<rect x="195" y="144.2" width="297" height="15.408000000001067" rx="0" fill="#c2e8df"/>
+<path d="M195 151.9039999999979 L492 151.9039999999979" fill="none" stroke="#057366" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="491" y="177.60800000000106" font-size="14" text-anchor="end" font-weight="680" fill="#057366">FVG 中点 93,658.60</text>
+<path d="M87 203.88800000000106 L492 203.88800000000106" fill="none" stroke="#b83d36" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="404" y="181.88800000000106" width="88" height="20" rx="0" fill="white"/>
+<text x="490" y="197.88800000000106" font-size="14" text-anchor="end" font-weight="650" fill="#b83d36">93,514.20</text>
+<path d="M87 140.60000000000002 L492 140.60000000000002" fill="none" stroke="#315a9f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="424" y="118.60000000000002" width="68" height="20" rx="0" fill="white"/>
+<text x="490" y="134.60000000000002" font-size="14" text-anchor="end" font-weight="650" fill="#315a9f">93,690</text>
+<text x="16" y="270" font-size="14" text-anchor="start" font-weight="550" fill="#183539">每根 Delta（BTC）</text>
+<path d="M62 317 L492 317" fill="none" stroke="#506366" stroke-width="1"/>
+<path d="M87 140.60000000000002 L87 203.88800000000106" fill="none" stroke="#057366" stroke-width="1.8"/>
+<rect x="76" y="155.5760000000021" width="22" height="35.85599999999687" rx="1" fill="#057366"/>
+<rect x="76" y="317" width="22" height="10.792320000000018" rx="0" fill="#b83d36"/>
+<text x="87" y="343.79232" font-size="12.5" text-anchor="middle" font-weight="600" fill="#b83d36">−45</text>
+<text x="87" y="406" font-size="13" text-anchor="middle" font-weight="450" fill="#506366">00:00</text>
+<path d="M141 148.98800000000105 L141 181.3160000000021" fill="none" stroke="#b83d36" stroke-width="1.8"/>
+<rect x="130" y="155.61199999999894" width="22" height="22.464000000003153" rx="1" fill="#b83d36"/>
+<rect x="130" y="317" width="22" height="0.3079200000000242" rx="0" fill="#b83d36"/>
+<text x="141" y="333.30792" font-size="12.5" text-anchor="middle" font-weight="600" fill="#b83d36">−1.3</text>
+<text x="141" y="406" font-size="13" text-anchor="middle" font-weight="450" fill="#506366">00:05</text>
+<path d="M195 159.60800000000106 L195 223.32800000000105" fill="none" stroke="#057366" stroke-width="1.8"/>
+<rect x="184" y="161.76800000000105" width="22" height="16.271999999998968" rx="1" fill="#057366"/>
+<rect x="184" y="317" width="22" height="47.52384000000001" rx="0" fill="#b83d36"/>
+<text x="195" y="380.52384" font-size="12.5" text-anchor="middle" font-weight="600" fill="#b83d36">−198</text>
+<text x="195" y="406" font-size="13" text-anchor="middle" font-weight="450" fill="#506366">00:10</text>
+<path d="M249 90.4160000000021 L249 177.32" fill="none" stroke="#057366" stroke-width="1.8"/>
+<rect x="238" y="107.84" width="22" height="53.92800000000105" rx="1" fill="#057366"/>
+<rect x="238" y="289.35608" width="22" height="27.64391999999998" rx="0" fill="#057366"/>
+<text x="249" y="283.35608" font-size="12.5" text-anchor="middle" font-weight="600" fill="#057366">+115.2</text>
+<text x="249" y="406" font-size="13" text-anchor="middle" font-weight="450" fill="#506366">00:15</text>
+<path d="M303 70.4 L303 144.2" fill="none" stroke="#b83d36" stroke-width="1.8"/>
+<rect x="292" y="107.84" width="22" height="24.840000000000003" rx="1" fill="#b83d36"/>
+<rect x="292" y="312.71456" width="22" height="4.285439999999994" rx="0" fill="#057366"/>
+<text x="303" y="306.71456" font-size="12.5" text-anchor="middle" font-weight="600" fill="#057366">+17.9</text>
+<text x="303" y="406" font-size="13" text-anchor="middle" font-weight="450" fill="#506366">00:20</text>
+<text x="16" y="406" font-size="13" text-anchor="start" font-weight="500" fill="#506366">开盘</text>
+</svg>

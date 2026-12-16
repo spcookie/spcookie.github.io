@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="516" viewBox="0 0 512 344" role="img" aria-label="利率项为正 0.01% 时，平均溢价从负 0.04% 到正 0.06% 之间的 8 小时资金费率相同" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>利率项为正 0.01% 时，平均溢价从负 0.04% 到正 0.06% 之间的 8 小时资金费率相同</title>
+<rect width="512" height="344" fill="#ffffff"/>
+<text x="20" y="26" font-size="16" text-anchor="start" font-weight="630" fill="#183539">8 小时资金费率（%）</text>
+<text x="492" y="26" font-size="14" text-anchor="end" font-weight="500" fill="#506366">利率项 +0.01%</text>
+<rect x="155" y="50" width="186" height="221" rx="0" fill="#ecf7f4"/>
+<path d="M58 261 L488 261" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="50" y="266" font-size="14" text-anchor="end" font-weight="500" fill="#506366">−0.04</text>
+<path d="M58 201 L488 201" fill="none" stroke="#506366" stroke-width="1"/>
+<path d="M58 186 L488 186" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="50" y="191" font-size="14" text-anchor="end" font-weight="500" fill="#506366">+0.01</text>
+<path d="M58 141 L488 141" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="50" y="146" font-size="14" text-anchor="end" font-weight="500" fill="#506366">+0.04</text>
+<path d="M58 81 L488 81" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="50" y="86" font-size="14" text-anchor="end" font-weight="500" fill="#506366">+0.08</text>
+<text x="50" y="207" font-size="13" text-anchor="end" font-weight="500" fill="#506366">0</text>
+<path d="M62 50 L62 274" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="62" y="295" font-size="14" text-anchor="middle" font-weight="530" fill="#506366">−0.09</text>
+<path d="M155 50 L155 274" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="155" y="295" font-size="14" text-anchor="middle" font-weight="530" fill="#506366">−0.04</text>
+<path d="M229.4 50 L229.4 274" fill="none" stroke="#506366" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="229.4" y="295" font-size="14" text-anchor="middle" font-weight="530" fill="#506366">0</text>
+<path d="M341 50 L341 274" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="341" y="295" font-size="14" text-anchor="middle" font-weight="530" fill="#506366">+0.06</text>
+<path d="M471.20000000000005 50 L471.20000000000005 274" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="471.20000000000005" y="295" font-size="14" text-anchor="middle" font-weight="530" fill="#506366">+0.13</text>
+<path d="M62 261 L155 186" fill="none" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M155 186 L341 186" fill="none" stroke="#057366" stroke-width="3.4"/>
+<path d="M341 186 L471.20000000000005 81" fill="none" stroke="#315a9f" stroke-width="2.6"/>
+<circle cx="62" cy="261" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="155" cy="186" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="341" cy="186" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="471.20000000000005" cy="81" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="248" y="128" font-size="16" text-anchor="middle" font-weight="640" fill="#057366">平均溢价在变</text>
+<text x="248" y="153" font-size="16" text-anchor="middle" font-weight="640" fill="#057366">费率维持 +0.01%</text>
+<text x="490" y="326" font-size="15" text-anchor="end" font-weight="550" fill="#183539">平均溢价指数 P（%）</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="534" viewBox="0 0 512 356" role="img" aria-label="从第 8 根收盘起的 CVD，第 10 根到第 12 根回落 50 手" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>从第 8 根收盘起的 CVD，第 10 根到第 12 根回落 50 手</title>
+<rect width="512" height="356" fill="#ffffff"/>
+<text x="19" y="27" font-size="16" text-anchor="start" font-weight="600" fill="#183539">收盘 CVD（手）</text>
+<text x="493" y="27" font-size="14" text-anchor="end" font-weight="450" fill="#506366">第 8 根收盘清零</text>
+<rect x="274" y="50" width="188" height="185" rx="0" fill="#edf7f4"/>
+<path d="M48 205.6 L493 205.6" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="42" y="210.6" font-size="14" text-anchor="end" font-weight="500" fill="#506366">−60</text>
+<path d="M48 151 L493 151" fill="none" stroke="#506366" stroke-width="1"/>
+<text x="42" y="156" font-size="14" text-anchor="end" font-weight="500" fill="#506366">0</text>
+<path d="M48 114.6 L493 114.6" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="42" y="119.6" font-size="14" text-anchor="end" font-weight="500" fill="#506366">+40</text>
+<path d="M48 78.2 L493 78.2" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="42" y="83.2" font-size="14" text-anchor="end" font-weight="500" fill="#506366">+80</text>
+<path d="M86 151 L180 205.6" fill="none" stroke="#315a9f" stroke-width="2.4"/>
+<path d="M180 205.6 L274 78.2" fill="none" stroke="#315a9f" stroke-width="2.4"/>
+<path d="M274 78.2 L368 87.3" fill="none" stroke="#315a9f" stroke-width="2.4"/>
+<path d="M368 87.3 L462 123.7" fill="none" stroke="#315a9f" stroke-width="2.4"/>
+<circle cx="86" cy="151" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="86" y="138" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">0</text>
+<circle cx="180" cy="205.6" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="180" y="228.6" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">−60</text>
+<circle cx="274" cy="78.2" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="274" y="65.2" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+80</text>
+<circle cx="368" cy="87.3" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="368" y="74.3" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+70</text>
+<circle cx="462" cy="123.7" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="462" y="110.7" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+30</text>
+<text x="368" y="204" font-size="15" text-anchor="middle" font-weight="650" fill="#057366">两根合计 −50 手</text>
+<path d="M16 248 L496 248" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="30" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">柱序</text>
+<text x="30" y="306" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">收盘</text>
+<text x="30" y="337" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">差值</text>
+<text x="86" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 8 根</text>
+<text x="86" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">99</text>
+<text x="86" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#506366">—</text>
+<text x="180" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 9 根</text>
+<text x="180" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">97</text>
+<text x="180" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">−60</text>
+<text x="274" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 10 根</text>
+<text x="274" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">107</text>
+<text x="274" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+140</text>
+<text x="368" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 11 根</text>
+<text x="368" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">108</text>
+<text x="368" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">−10</text>
+<text x="462" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 12 根</text>
+<text x="462" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">104</text>
+<text x="462" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">−40</text>
+</svg>

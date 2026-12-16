@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="516" viewBox="0 0 512 344" role="img" aria-label="94 买档可见余量从 80 手降到零，累计主动卖出只成交了 60 手" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>94 买档可见余量从 80 手降到零，累计主动卖出只成交了 60 手</title>
+<rect width="512" height="344" fill="#ffffff"/>
+<text x="20" y="30" font-size="16" text-anchor="start" font-weight="650" fill="#183539">94 买档 · 每段结束时的手数</text>
+<rect x="31" y="55" width="15" height="15" rx="2" fill="#315a9f"/>
+<text x="56" y="68" font-size="15" text-anchor="start" font-weight="600" fill="#315a9f">可见买单余量</text>
+<rect x="274" y="55" width="15" height="15" rx="2" fill="#b83d36"/>
+<text x="299" y="68" font-size="15" text-anchor="start" font-weight="600" fill="#b83d36">累计主动卖成交</text>
+<path d="M40 250 L492 250" fill="none" stroke="#506366" stroke-width="1"/>
+<text x="31" y="255" font-size="13" text-anchor="end" font-weight="500" fill="#506366">0</text>
+<path d="M40 216 L492 216" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="31" y="221" font-size="13" text-anchor="end" font-weight="500" fill="#506366">20</text>
+<path d="M40 182 L492 182" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="31" y="187" font-size="13" text-anchor="end" font-weight="500" fill="#506366">40</text>
+<path d="M40 148 L492 148" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="31" y="153" font-size="13" text-anchor="end" font-weight="500" fill="#506366">60</text>
+<path d="M40 114 L492 114" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="31" y="119" font-size="13" text-anchor="end" font-weight="500" fill="#506366">80</text>
+<rect x="61" y="114" width="32" height="136" rx="1" fill="#315a9f"/>
+<text x="77" y="105" font-size="16" text-anchor="middle" font-weight="650" fill="#315a9f">80</text>
+<text x="115" y="241" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">0</text>
+<text x="96" y="280" font-size="15" text-anchor="middle" font-weight="550" fill="#183539">起点</text>
+<rect x="173" y="148" width="32" height="102" rx="1" fill="#315a9f"/>
+<text x="189" y="139" font-size="16" text-anchor="middle" font-weight="650" fill="#315a9f">60</text>
+<rect x="211" y="216" width="32" height="34" rx="1" fill="#b83d36"/>
+<text x="227" y="207" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">20</text>
+<text x="208" y="280" font-size="15" text-anchor="middle" font-weight="550" fill="#183539">第一段</text>
+<rect x="285" y="148" width="32" height="102" rx="1" fill="#315a9f"/>
+<text x="301" y="139" font-size="16" text-anchor="middle" font-weight="650" fill="#315a9f">60</text>
+<rect x="323" y="165" width="32" height="85" rx="1" fill="#b83d36"/>
+<text x="339" y="156" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">50</text>
+<text x="320" y="280" font-size="15" text-anchor="middle" font-weight="550" fill="#183539">第二段</text>
+<text x="413" y="241" font-size="16" text-anchor="middle" font-weight="650" fill="#315a9f">0</text>
+<rect x="435" y="148" width="32" height="102" rx="1" fill="#b83d36"/>
+<text x="451" y="139" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">60</text>
+<text x="432" y="280" font-size="15" text-anchor="middle" font-weight="550" fill="#183539">第三段</text>
+<text x="256" y="322" font-size="14" text-anchor="middle" font-weight="550" fill="#506366">初始 80 手 + 新增 30 手 − 撤减 50 手 − 成交 60 手 = 0 手</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="522" viewBox="0 0 512 348" role="img" aria-label="同一批大户，多头账户占四分之三，多仓却只占仓位的八分之三" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>同一批大户，多头账户占四分之三，多仓却只占仓位的八分之三</title>
+<rect width="512" height="348" fill="#ffffff"/>
+<text x="20" y="31" font-size="16" text-anchor="start" font-weight="650" fill="#183539">同一批大户 · 按账户数</text>
+<text x="492" y="31" font-size="17" text-anchor="end" font-weight="650" fill="#315a9f">3 ÷ 1 = 3</text>
+<rect x="20" y="54" width="115" height="52" rx="2" fill="#057366"/>
+<text x="77" y="86" font-size="17" text-anchor="middle" font-weight="650" fill="white">甲 · 多</text>
+<rect x="139" y="54" width="115" height="52" rx="2" fill="#057366"/>
+<text x="196" y="86" font-size="17" text-anchor="middle" font-weight="650" fill="white">乙 · 多</text>
+<rect x="258" y="54" width="115" height="52" rx="2" fill="#057366"/>
+<text x="315" y="86" font-size="17" text-anchor="middle" font-weight="650" fill="white">丙 · 多</text>
+<rect x="377" y="54" width="115" height="52" rx="2" fill="#b83d36"/>
+<text x="434" y="86" font-size="17" text-anchor="middle" font-weight="650" fill="white">丁 · 空</text>
+<text x="20" y="133" font-size="15" text-anchor="start" font-weight="550" fill="#057366">多头占 75%</text>
+<text x="492" y="133" font-size="15" text-anchor="end" font-weight="550" fill="#b83d36">空头占 25%</text>
+<path d="M20 159 L492 159" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="20" y="194" font-size="16" text-anchor="start" font-weight="650" fill="#183539">同一批大户 · 按持仓量</text>
+<text x="492" y="194" font-size="17" text-anchor="end" font-weight="650" fill="#315a9f">6 ÷ 10 = 0.6</text>
+<rect x="20" y="215" width="25.75" height="52" rx="2" fill="#057366"/>
+<text x="32.875" y="247" font-size="17" text-anchor="middle" font-weight="650" fill="white">甲</text>
+<text x="32.875" y="290" font-size="14" text-anchor="middle" font-weight="550" fill="#183539">1 手</text>
+<rect x="49.75" y="215" width="55.5" height="52" rx="2" fill="#057366"/>
+<text x="77.5" y="247" font-size="17" text-anchor="middle" font-weight="650" fill="white">乙</text>
+<text x="77.5" y="290" font-size="14" text-anchor="middle" font-weight="550" fill="#183539">2 手</text>
+<rect x="109.25" y="215" width="85.25" height="52" rx="2" fill="#057366"/>
+<text x="151.875" y="247" font-size="17" text-anchor="middle" font-weight="650" fill="white">丙</text>
+<text x="151.875" y="290" font-size="14" text-anchor="middle" font-weight="550" fill="#183539">3 手</text>
+<rect x="198.5" y="215" width="293.5" height="52" rx="2" fill="#b83d36"/>
+<text x="345.25" y="247" font-size="17" text-anchor="middle" font-weight="650" fill="white">丁</text>
+<text x="345.25" y="290" font-size="14" text-anchor="middle" font-weight="550" fill="#183539">10 手</text>
+<text x="20" y="326" font-size="15" text-anchor="start" font-weight="550" fill="#057366">多仓占 37.5%</text>
+<text x="492" y="326" font-size="15" text-anchor="end" font-weight="550" fill="#b83d36">空仓占 62.5%</text>
+</svg>
