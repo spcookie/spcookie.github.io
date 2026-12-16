@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="影线端点决定有没有跳空，前收和后开决定蓝框画多宽。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="假设事件引发跳空，影线之间留出 108–114，蓝框则量前收到后开。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>真空块 · K 线图</title>
-<desc>影线端点决定有没有跳空，前收和后开决定蓝框画多宽。</desc>
+<desc>假设事件引发跳空，影线之间留出 108–114，蓝框则量前收到后开。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,165.87 L297,165.87" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="169.87" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">102</text>

@@ -22,7 +22,7 @@ pnpm preview --host 127.0.0.1 --port 4321 --background
 
 ## 写文章
 
-普通文章直接写在 `src/content/post/<文章标识>.md`，包括使用外链图片的文章。例如 [Kubernetes 笔记](src/content/post/k8s-note.md) 的地址是 `/posts/k8s-note/`。带本地 SVG 图解的文章用独立目录存放正文和配图，例如 [ICT 读图手册](src/content/post/ict-price-action/index.md) 的地址仍为 `/posts/ict-price-action/`。
+普通文章直接写在 `src/content/post/<文章标识>.md`，包括使用外链图片的文章。例如 [Kubernetes 笔记](src/content/post/k8s-note.md) 的地址是 `/posts/k8s-note/`。带本地 SVG 图解的文章用独立目录存放正文和配图，例如 [ICT 概念](src/content/post/ict-price-action/index.md) 的地址仍为 `/posts/ict-price-action/`。
 
 ```text
 src/content/
@@ -107,7 +107,7 @@ pnpm upload cas ~/Downloads/flow.png --alt "CAS 登录流程"
 ::image[先标出高低点]{src="walk0.svg" width="640"}
 ```
 
-分步图解用 `:::figure-tabs` 包裹，每幅图用 `tab` 命名，`selected` 指定默认步骤。可参考 [ICT 读图手册](src/content/post/ict-price-action/index.md)。
+分步图解用 `:::figure-tabs` 包裹，每幅图用 `tab` 命名，`selected` 指定默认步骤。可参考 [ICT 概念](src/content/post/ict-price-action/index.md)。
 
 ```md
 :::figure-tabs
@@ -150,7 +150,7 @@ order: 1
 
 ## 迁移范围
 
-保留原文、标题、标签、日期、参考资料与配图。旧 Hexo 模板标签已转换为上面的写法。文章时间与原站 Atom 记录对齐，缺失的摘要已补写。5 篇文章的 21 张图片改用 `img.spcookie.top`，Blob 文件和路径保持不变。ICT 手册的 70 张 SVG 跟随正文管理，仍兼容旧的 `/trading/ict-price-action/figures/` 链接。GitHub 动态徽章和统计卡片保留外链。Kubernetes 文章中两处指向空锚点 `/k8s-note/#` 的链接保留文字。
+保留原文、标题、标签、日期、参考资料与配图。旧 Hexo 模板标签已转换为上面的写法。文章时间与原站 Atom 记录对齐，缺失的摘要已补写。5 篇文章的 21 张图片改用 `img.spcookie.top`，Blob 文件和路径保持不变。[ICT 概念](src/content/post/ict-price-action/index.md)和[ICT 交易模型](src/content/post/ict-trading-models/index.md)的 70 张 SVG 分别跟随各自的正文管理，仍兼容旧的 `/trading/ict-price-action/figures/` 链接。GitHub 动态徽章和统计卡片保留外链。Kubernetes 文章中两处指向空锚点 `/k8s-note/#` 的链接保留文字。
 
 站点资料在 `src/site.config.ts`，文章预览图由 Satori 生成。中文字体为 [霞鹜文楷](https://github.com/lxgw/LxgwWenKai) 的常用字子集 [Blog Card SC](src/assets/fonts/OFL-WenKai.txt)，仅在构建时使用。如需自定义分享图，可设置 `ogImage`。
 

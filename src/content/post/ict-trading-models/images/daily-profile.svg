@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="前三根代表亚洲时段，第 4 根代表伦敦早段，第 5 根才出现延迟下探。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="前三根代表亚洲区间，第 4 根代表纽约午夜至凌晨两点，第 5 根才出现延迟下探。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>伦敦时段的正常与延迟摆动 · K 线图</title>
-<desc>前三根代表亚洲时段，第 4 根代表伦敦早段，第 5 根才出现延迟下探。</desc>
+<desc>前三根代表亚洲区间，第 4 根代表纽约午夜至凌晨两点，第 5 根才出现延迟下探。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,155.27 L297,155.27" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="159.27" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">99</text>

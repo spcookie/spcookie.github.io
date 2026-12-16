@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="蓝色标出两段实体间隙。金色框标出中间那根的实体范围，这就是悬浮块。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="蓝色标出两道 VI。金色框从下方 VI 的底部 99 画到上方 VI 的顶部 112。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>悬浮块 · K 线图</title>
-<desc>蓝色标出两段实体间隙。金色框标出中间那根的实体范围，这就是悬浮块。</desc>
+<desc>蓝色标出两道 VI。金色框从下方 VI 的底部 99 画到上方 VI 的顶部 112。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,194 L297,194" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="198" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
@@ -12,11 +12,11 @@
 <text x="36" y="30" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">120</text>
 <rect x="47.52" y="159" width="146.16" height="14" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
 <rect x="97.92" y="82" width="95.76" height="21" fill="#315a9f" fill-opacity=".115" stroke="#315a9f" stroke-opacity=".65" stroke-width="1.15"/>
-<rect x="97.92" y="103" width="196.56" height="56" fill="#975922" fill-opacity=".115" stroke="#975922" stroke-opacity=".65" stroke-width="1.15"/>
+<rect x="97.92" y="82" width="196.56" height="91" fill="#975922" fill-opacity=".115" stroke="#975922" stroke-opacity=".65" stroke-width="1.15"/>
 <path d="M193.68,92.5 L300,92.5" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
 <path d="M300,92.5 L308,92.5" stroke="#315a9f" stroke-width="1" />
-<path d="M294.48,131 L300,131" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
-<path d="M300,131 L308,131" stroke="#975922" stroke-width="1" />
+<path d="M294.48,127.5 L300,127.5" stroke="#975922" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
+<path d="M300,127.5 L308,127.5" stroke="#975922" stroke-width="1" />
 <path d="M193.68,166 L300,166" stroke="#315a9f" stroke-width="1" stroke-dasharray="2 4" opacity=".68"/>
 <path d="M300,166 L308,166" stroke="#315a9f" stroke-width="1" />
 <g>
@@ -50,6 +50,6 @@
 </g>
 <text x="271.8" y="241" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">5</text>
 <text x="312" y="97.2" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">上方 VI</text>
-<text x="312" y="135.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">悬浮块</text>
+<text x="312" y="132.2" text-anchor="start" font-size="13.5" font-weight="600" fill="#975922">SB 99–112</text>
 <text x="312" y="170.7" text-anchor="start" font-size="13.5" font-weight="600" fill="#315a9f">下方 VI</text>
 </svg>

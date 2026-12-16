@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="窄带只为突出上沿、中点和下沿。整个 100 至 110 的下半段都在折价一侧，106 也包括在内。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="窄带只为突出上沿、中点和下沿。区间内低于 110 的部分在折价一侧，106 也包括在内。110 恰好是均衡价。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>溢价、折价与均衡线 · K 线图</title>
-<desc>窄带只为突出上沿、中点和下沿。整个 100 至 110 的下半段都在折价一侧，106 也包括在内。</desc>
+<desc>窄带只为突出上沿、中点和下沿。区间内低于 110 的部分在折价一侧，106 也包括在内。110 恰好是均衡价。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,184 L297,184" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="188" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">100</text>

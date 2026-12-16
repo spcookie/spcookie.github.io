@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="交叠深色部分为 103 至 105。第 6 根收破中间低点，下一根才知道缺口上沿。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="交叠深色部分为 103 至 105。第 6 根收破中间低点，第 7 根收完才确认缺口下沿 101。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>独角兽，两个区域的交集 · K 线图</title>
-<desc>交叠深色部分为 103 至 105。第 6 根收破中间低点，下一根才知道缺口上沿。</desc>
+<desc>交叠深色部分为 103 至 105。第 6 根收破中间低点，第 7 根收完才确认缺口下沿 101。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,198.94 L297,198.94" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="202.94" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">95</text>

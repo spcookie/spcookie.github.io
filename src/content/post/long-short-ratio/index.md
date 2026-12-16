@@ -4,7 +4,7 @@ publishDate: "2026-12-16T08:07:00Z"
 description: "从四个账户手算人数比和持仓量比，用 BTC 永续合约的真实数据核对主动买卖量，再回到 ICT 的旧低，判断哪些变化值得跟踪。"
 tags: ["ICT", "市场情绪", "多空比"]
 series: market-reading
-seriesOrder: 8
+seriesOrder: 9
 ---
 
 同一个交易所，同一个永续合约，同一批大户。一个面板显示多空比 **3**，另一个显示 **0.6**。前者说做多的账户占多数，后者说空头持仓量更大。两张图能同时成立吗？
@@ -60,7 +60,7 @@ seriesOrder: 8
 
 ## 复算真实的 15 分钟
 
-取 2025 年 1 月 1 日 UTC 00:00 至 00:15。第 3 篇看的是[现货成交](/posts/volume-delta/)，这里换成 Binance BTCUSDT U 本位永续合约。下载当天的[合约指标归档](https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2025-01-01.zip)和[合约 1 分钟 K 线](https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)。本次按[官方说明](https://github.com/binance/binance-public-data)核对了两个 ZIP 的 SHA-256。
+取 2025 年 1 月 1 日 UTC 00:00 至 00:15。[《成交量差 Delta》](/posts/volume-delta/#把一根真实的阳线拆成两段)看的是现货成交，这里换成 Binance BTCUSDT U 本位永续合约。下载当天的[合约指标归档](https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2025-01-01.zip)和[合约 1 分钟 K 线](https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)。本次按[官方说明](https://github.com/binance/binance-public-data)核对了两个 ZIP 的 SHA-256。
 
 指标文件的行没有按时间排好。先按 `create_time` 升序排列，取前四条。下面的“全体账户”“大户账户”“大户仓位”依次对应 `count_long_short_ratio`、`count_toptrader_long_short_ratio` 和 `sum_toptrader_long_short_ratio`。比值保留四位小数。
 

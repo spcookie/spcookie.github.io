@@ -35,6 +35,14 @@ const socialImage = ogImage ?? `/og-image/${slug}.png`;
 const articleDate = publishDate.toISOString();
 const articleModified = updatedDate?.toISOString();
 const { headings, remarkPluginFrontmatter } = await render(post);
+// Fragments from the original handbook never reach the server. Forward only
+// headings that moved into the second article, leaving concept bookmarks intact.
+const models = slug === "ict-price-action" && series?.posts.find(({ id }) => id === "ict-trading-models");
+const movedSections = models && {
+	href: getPostHref(models),
+	// Model 4 also retains this legacy anchor above its revised heading.
+	ids: [...(await render(models)).headings.map(({ slug }) => slug), "04-跨季度持仓"],
+};
 const { hasMath, hasMermaid } = remarkPluginFrontmatter as { hasMath?: boolean; hasMermaid?: boolean };
 
 const authorName = siteConfig.profile?.name ?? siteConfig.author;
@@ -62,6 +70,25 @@ const giscusThemes = import.meta.env.PROD
 ---
 
 <BaseLayout meta={{ articleDate, articleModified, description, ogImage: socialImage, title }}>
+	{movedSections && (
+		<script slot="head" is:inline define:vars={{ movedSections }}>
+			function followModelBookmark() {
+				const hash = location.hash;
+				if (!hash) return;
+				let id;
+				try {
+					id = decodeURIComponent(hash.slice(1));
+				} catch {
+					return;
+				}
+				if (movedSections.ids.includes(id)) {
+					location.replace(movedSections.href + location.search + hash);
+				}
+			}
+			followModelBookmark();
+			window.addEventListener("hashchange", followModelBookmark);
+		</script>
+	)}
 	{hasMath && <link rel="stylesheet" href={katexStylesheet} slot="head" />}
 	{hasMermaid && <Mermaid slot="head" />}
 	<Schema

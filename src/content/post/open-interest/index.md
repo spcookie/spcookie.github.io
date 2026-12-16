@@ -4,7 +4,7 @@ publishDate: "2026-12-16T08:05:00Z"
 description: "从双开、双平和换手开始，给 ICT 的扫低行情配上两套持仓记录。再用 BTC 永续合约的真实数据，拆解持仓数量减少、名义价值却上升的十分钟。"
 tags: ["ICT", "市场情绪", "未平仓量"]
 series: market-reading
-seriesOrder: 6
+seriesOrder: 7
 ---
 
 [上一课的足迹图](/posts/footprint-chart/)里，第 9 根有 180 手主动卖出，其中 60 手打在旧低 94。假设这张图来自永续合约。现在有人指着那 60 手说，空头在这里加仓。你能从图上找到证据吗？
@@ -35,7 +35,7 @@ seriesOrder: 6
 
 ## 给同一根扫低 K 线配两本账
 
-回到 [ICT 手册的开场图](/posts/ict-price-action/#同一处旧低，两种走法)。第 8 根收在 99，已知旧低 94、内部高点 105。第 9 根跌到 93 又收回 97，主动买 120 手、主动卖 180 手，Delta 为 −60 手。下面额外构造两套开平记录，期初 OI 都是 1,000 手。
+回到[《ICT 概念》的开场图](/posts/ict-price-action/#同一处旧低，两种走法)。第 8 根收在 99，已知旧低 94、内部高点 105。第 9 根跌到 93 又收回 97，主动买 120 手、主动卖 180 手，Delta 为 −60 手。下面额外构造两套开平记录，期初 OI 都是 1,000 手。
 
 | 情境 | 双开 | 双平 | 换手 | 成交量 | 收盘 OI |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -76,7 +76,7 @@ seriesOrder: 6
 
 ## 真实复盘，数量减少，金额却增加
 
-沿用[第 3 篇的时间窗口](/posts/volume-delta/)，取 2025 年 1 月 1 日 UTC 00:00 至 00:15。这里切换到**币安 BTCUSDT U 本位永续合约**，成交和持仓都从这份合约取。之前的 BTC 现货可以作为价格对照，现货成交没有这份永续合约的开平属性。
+沿用[《成交量差 Delta》里的时间窗口](/posts/volume-delta/#把一根真实的阳线拆成两段)，取 2025 年 1 月 1 日 UTC 00:00 至 00:15。这里切换到**币安 BTCUSDT U 本位永续合约**，成交和持仓都从这份合约取。之前的 BTC 现货可以作为价格对照，现货成交没有这份永续合约的开平属性。
 
 下载当天的 [持仓统计](https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2025-01-01.zip)、[标记价格分钟线](https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)和[成交分钟线](https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)。后两份同名，请分开保存。字段可对照[币安合约行情接口](https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data)里的 Open Interest Statistics 和 Kline/Candlestick Data。
 

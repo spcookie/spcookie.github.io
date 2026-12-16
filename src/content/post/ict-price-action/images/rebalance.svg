@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 3 根低点给出标记位置。等它收盘高于第 2 根，才知道此次推进符合条件。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 3 根下探 99，已回到首根上影内。再要求收盘抬高是本例的附加条件。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>即时再平衡 · K 线图</title>
-<desc>第 3 根低点给出标记位置。等它收盘高于第 2 根，才知道此次推进符合条件。</desc>
+<desc>第 3 根下探 99，已回到首根上影内。再要求收盘抬高是本例的附加条件。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,184 L297,184" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="188" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">90</text>

@@ -1,9 +1,9 @@
 import { basename } from "node:path";
 import type { APIRoute, GetStaticPaths } from "astro";
 
-// Preserve previously published diagram URLs from the same source as the post.
+// Both articles originally shared one set of published diagram URLs.
 export const getStaticPaths = (() => {
-	const figures = import.meta.glob<string>("/src/content/post/ict-price-action/images/*.svg", {
+	const figures = import.meta.glob<string>("/src/content/post/{ict-price-action,ict-trading-models}/images/*.svg", {
 		eager: true,
 		import: "default",
 		query: "?raw",

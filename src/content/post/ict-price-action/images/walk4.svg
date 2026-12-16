@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 12 根最低 101，已经进入缺口并越过中点 102。第 14 根才触及 118。图中能确认一次回访，无法仅凭最低价证明某张限价单已成交。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 12 根最低 101，已经进入缺口并越过中点 102。第 14 根最高 119，越过前高 118，收在 117。图中能确认一次回访，无法仅凭最低价证明某张限价单已成交。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>同一处旧低，两种走法 · 回访 · K 线图</title>
-<desc>第 12 根最低 101，已经进入缺口并越过中点 102。第 14 根才触及 118。图中能确认一次回访，无法仅凭最低价证明某张限价单已成交。</desc>
+<desc>第 12 根最低 101，已经进入缺口并越过中点 102。第 14 根最高 119，越过前高 118，收在 117。图中能确认一次回访，无法仅凭最低价证明某张限价单已成交。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,170.06 L297,170.06" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="174.06" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">90</text>

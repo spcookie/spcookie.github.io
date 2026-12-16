@@ -4,7 +4,7 @@ publishDate: "2026-12-16T08:06:00Z"
 description: "从负溢价、正费率的反例出发，手算资金费，核对 BTC 永续合约 93 次结算，再把费率放回 ICT 扫低、结构转移和缺口回访的时间线。"
 tags: ["ICT", "市场情绪", "资金费率"]
 series: market-reading
-seriesOrder: 7
+seriesOrder: 8
 ---
 
 永续合约的平均溢价指数是 −0.03%，结算费率却是 +0.01%。你持有价值 10,000 USDT 的多仓。到结算时，你收钱，还是付钱？
@@ -99,7 +99,7 @@ seriesOrder: 7
 
 ## 在 ICT 图上，什么时候能用哪一个数
 
-回到 [ICT 读图手册的旧低 94](/posts/ict-price-action/#同一处旧低，两种走法)。下面给这段构造行情加一只时钟，假设每 8 小时结算，下一次是 UTC 08:00。上一次已结算费率为 +0.01%。把行情软件里显示的下一期预估值另记一列。[Bybit 的费率说明](https://www.bybit.com/en/help-center/article/Introduction-to-Funding-Rate)展示了预估值随分钟样本更新的过程。
+回到[《ICT 概念》中的旧低 94](/posts/ict-price-action/#同一处旧低，两种走法)。下面给这段构造行情加一只时钟，假设每 8 小时结算，下一次是 UTC 08:00。上一次已结算费率为 +0.01%。把行情软件里显示的下一期预估值另记一列。[Bybit 的费率说明](https://www.bybit.com/en/help-center/article/Introduction-to-Funding-Rate)展示了预估值随分钟样本更新的过程。
 
 | 记录时刻 | 已知价格结构 | 当时能看到的费率 |
 | --- | --- | --- |

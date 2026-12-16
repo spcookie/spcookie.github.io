@@ -4,10 +4,10 @@ publishDate: "2026-12-16T08:04:00Z"
 description: "从一张 Bid × Ask 足迹图学会横读、斜读与识别堆叠失衡，再用 19,788 笔真实成交，检查扫低、吸收和收回能否同时成立。"
 tags: ["ICT", "Order Flow", "足迹图"]
 series: market-reading
-seriesOrder: 5
+seriesOrder: 6
 ---
 
-在[第 1 篇的开场图](/posts/ict-price-action/#同一处旧低，两种走法)里，第 9 根跌穿旧低 94，最低到 93，最后收在 97。现在多给你一个数字，整根的成交量差是 −60 手。主动卖出量最多的地方，是开盘价 99 附近，还是旧低 94 附近？
+在[《ICT 概念》的开场图](/posts/ict-price-action/#同一处旧低，两种走法)里，第 9 根跌穿旧低 94，最低到 93，最后收在 97。现在多给你一个数字，整根的成交量差是 −60 手。主动卖出量最多的地方，是开盘价 99 附近，还是旧低 94 附近？
 
 即使知道开、高、低、收和总成交量，这道题仍缺一张表。**足迹图（Footprint）把每根 K 线的成交按价格分行，再按主动方向分列。** 它能帮我们定位卖量集中在哪儿。至于先卖后买还是先买后卖，还得把时间放回来。
 
@@ -72,7 +72,7 @@ seriesOrder: 5
 
 假设 94 的 60 手卖量有两种时间分布。第一种是连续三次各卖 20 手，期间买价反复恢复到 94，第三次仍未明显走低。第二种是一次卖出 60 手，价格立即穿过 94 到了 93，几分钟后才反弹。足迹上都可以写着 60。前者更值得检查是否有补单，后者要先解释价格为何曾经顺利下移。把图切到逐笔回放，记录每一轮卖出后价位能维持多久。要确认可见深度有没有恢复，还需当时的订单簿更新。
 
-回到第 1 篇，只按当时已经发生的事作判断。
+回到[扫低收回的例子](/posts/ict-price-action/#同一处旧低，两种走法)，只按当时已经发生的事作判断。
 
 | 停在这里 | 眼下能记录的事实 | 接下来如何检验 |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ seriesOrder: 5
 
 ## 实盘数据练习，负差最大的地方是最低点吗
 
-接着第 3 篇的历史样本。取 Binance 的 [BTCUSDT 现货逐笔档案](https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2025-01-01.zip)和 [1 分钟 K 线](https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)，只看 2025 年 1 月 1 日 UTC 00:00 至 00:15，不含右端。15 分钟共 19,788 笔，开 93,576，低 93,489.03，收 93,656.18。总 Delta 为 −49.44345 BTC。
+继续分析[《成交量差 Delta》里那根真实的阳线](/posts/volume-delta/#把一根真实的阳线拆成两段)。取 Binance 的 [BTCUSDT 现货逐笔档案](https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2025-01-01.zip)和 [1 分钟 K 线](https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01-01.zip)，只看 2025 年 1 月 1 日 UTC 00:00 至 00:15，不含右端。15 分钟共 19,788 笔，开 93,576，低 93,489.03，收 93,656.18。总 Delta 为 −49.44345 BTC。
 
 按[公开档案的字段顺序](https://github.com/binance/binance-public-data#spot)读取。这一天的现货时间戳用微秒。筛出前 15 分钟后，按第 2 列成交价分组，每 25 USDT 一行，下界取成交价除以 25 向下取整后再乘 25。恰好 93,600 的成交落入 93,600 这一行。再看第 6 列 `isBuyerMaker`，True 表示买方挂单，把第 3 列数量记到主动卖，False 则记到主动买。十行中摘出四行，数量单位为 BTC。
 

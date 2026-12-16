@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 5 根完成翻转，第 6 根才可以计算交集。金色部分只取 100–104。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="621" height="396" viewBox="-10 -6 414 264" role="img" aria-label="第 5 根收破原缺口，第 6 根才可以计算交集。金色部分只取 100–104。" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" fill="#183539">
 <title>平衡价格区间 · K 线图</title>
-<desc>第 5 根完成翻转，第 6 根才可以计算交集。金色部分只取 100–104。</desc>
+<desc>第 5 根收破原缺口，第 6 根才可以计算交集。金色部分只取 100–104。</desc>
 <rect x="-10" y="-6" width="414" height="264" fill="#ffffff"/>
 <path d="M45,196.63 L297,196.63" stroke="#e1e9e9" stroke-width="1" />
 <text x="36" y="200.63" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#506366">96</text>
