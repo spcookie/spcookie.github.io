@@ -1,0 +1,238 @@
+<button
+	id="open-search"
+	type="button"
+	aria-label="搜索文章"
+	aria-haspopup="dialog"
+	aria-controls="site-search"
+	aria-keyshortcuts="Control+K Meta+K /"
+	title="搜索文章（⌘ K、Ctrl K 或 /）"
+	hidden
+>
+	<svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17">
+		<circle cx="8.5" cy="8.5" r="6" />
+		<path d="m13 13 4.5 4.5" />
+	</svg>
+	<span>搜索</span>
+</button>
+
+<dialog id="site-search" aria-label="搜索文章" data-pagefind-ignore>
+	<div class="sheet">
+		<div class="query">
+			<svg aria-hidden="true" viewBox="0 0 20 20" width="21" height="21">
+				<circle cx="8.5" cy="8.5" r="6" />
+				<path d="m13 13 4.5 4.5" />
+			</svg>
+			<input
+				id="search-query"
+				type="search"
+				aria-label="搜索标题和正文"
+				aria-controls="search-results"
+				placeholder="搜索标题和正文…"
+				autocomplete="off"
+				autocapitalize="off"
+				spellcheck="false"
+				enterkeyhint="search"
+			/>
+			<button id="close-search" type="button" aria-label="关闭搜索">
+				<kbd>Esc</kbd>
+				<svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+					<path d="m4.5 4.5 11 11m0-11-11 11" />
+				</svg>
+			</button>
+		</div>
+		<div class="summary">
+			<p id="search-status" role="status" aria-atomic="true"></p>
+			<select id="search-tag" aria-label="按标签筛选" hidden>
+				<option value="">全部标签</option>
+			</select>
+		</div>
+		<div id="search-suggestions"></div>
+		<ul id="search-results" aria-label="搜索结果"></ul>
+		<p class="key-hints" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> 选择 <kbd>Enter</kbd> 打开</p>
+	</div>
+</dialog>
+
+<script>
+	import "../../scripts/search";
+</script>
+
+<style>
+	svg {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.65;
+		stroke-linecap: round;
+		flex-shrink: 0;
+	}
+	button, select {
+		cursor: pointer;
+	}
+	#open-search:not([hidden]) {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 6px;
+		min-height: 36px;
+		padding-inline: 4px;
+		color: hsl(var(--theme-text) / 0.75);
+		font: 13.5px var(--font-sans);
+	}
+	#open-search:hover, #close-search:hover {
+		color: hsl(var(--theme-accent));
+	}
+	#open-search:focus-visible, .sheet :global(:focus-visible:not(input)) {
+		outline: 2px solid hsl(var(--theme-accent));
+		outline-offset: 2px;
+	}
+	:global(html:has(#site-search[open])) {
+		overflow: hidden;
+	}
+	dialog {
+		--pad: 24px;
+		position: fixed;
+		margin: min(13dvh, 104px) auto auto;
+		width: min(620px, 94vw);
+		max-width: 100vw;
+		max-height: 82dvh;
+		padding: 0;
+		color: hsl(var(--theme-text));
+		background: var(--paper);
+		border: 1px solid var(--hairline);
+		border-radius: 12px;
+		box-shadow: 0 24px 90px #10090038;
+		font: 14px/1.55 var(--font-sans);
+	}
+	dialog::backdrop {
+		background: rgb(23 16 9 / 45%);
+		backdrop-filter: blur(3px);
+	}
+	.sheet {
+		display: flex;
+		flex-direction: column;
+		max-height: inherit;
+	}
+	.query, .summary {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		padding-inline: var(--pad);
+	}
+	.query {
+		color: hsl(var(--theme-accent));
+		padding-block: 12px;
+		border-bottom: 1px solid var(--hairline);
+	}
+	.query:focus-within {
+		border-color: hsl(var(--theme-accent) / 0.65);
+	}
+	input {
+		flex: 1;
+		min-width: 0;
+		height: 42px;
+		color: hsl(var(--theme-text));
+		font: 18px var(--font-serif);
+		outline: none;
+	}
+	input::placeholder {
+		color: hsl(var(--theme-text) / 0.58);
+	}
+	#close-search {
+		display: grid;
+		place-items: center;
+		width: 42px;
+		height: 42px;
+		color: hsl(var(--theme-text-muted));
+		margin-right: -6px;
+	}
+	#close-search svg {
+		display: none;
+	}
+	.summary {
+		justify-content: space-between;
+		min-height: 54px;
+		color: hsl(var(--theme-text-muted));
+		font-size: 13px;
+	}
+	select {
+		max-width: 48%;
+		padding: 6px 4px;
+		background: var(--paper);
+		color: hsl(var(--theme-accent));
+	}
+	#search-suggestions:not(:empty) {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+		padding: 0 var(--pad) var(--pad);
+		overflow-y: auto;
+	}
+	#search-suggestions :global(button) {
+		font-size: 13px;
+		padding: 7px 12px;
+		border-radius: 5px;
+		background: var(--accent-soft);
+		color: hsl(var(--theme-accent));
+		cursor: pointer;
+	}
+	#search-suggestions :global(button:hover) {
+		background: var(--accent-soft-strong);
+	}
+	#search-results {
+		scrollbar-width: thin;
+		overflow-y: auto;
+		overscroll-behavior: contain;
+	}
+	#search-results :global(a) {
+		display: block;
+		padding: 16px var(--pad);
+		overflow-wrap: anywhere;
+		border-top: 1px solid var(--hairline);
+	}
+	#search-results :global(a:is(:hover, :focus)) {
+		background: var(--accent-soft);
+		color: hsl(var(--theme-accent));
+		outline-offset: -2px;
+	}
+	#search-results :global(strong) {
+		font: 550 18px/1.5 var(--font-serif);
+	}
+	#search-results :global(p) {
+		color: hsl(var(--theme-text) / 0.76);
+		margin-top: 5px;
+		font-size: 14px;
+		line-height: 1.7;
+	}
+	#search-results :global(mark) {
+		background: var(--accent-soft-strong);
+		color: hsl(var(--theme-accent));
+		font-weight: 600;
+	}
+	.key-hints {
+		border-top: 1px solid var(--hairline);
+		font-size: 12px;
+		color: hsl(var(--theme-text-muted));
+		padding: 12px var(--pad);
+		text-align: right;
+	}
+	kbd {
+		font: 11px var(--font-mono);
+		padding: 2px 5px;
+		border: 1px solid var(--hairline);
+		border-radius: 4px;
+	}
+	kbd + kbd { margin-left: 3px; }
+	kbd:last-of-type:not(:first-child) { margin-left: 12px; }
+	#search-results:empty + .key-hints { display: none; }
+	@media (max-width: 720px) {
+		#open-search { width: 42px; min-height: 42px; }
+		#open-search span, .key-hints, #close-search kbd { display: none; }
+		#close-search svg { display: block; }
+		dialog {
+			--pad: 16px;
+			margin-top: max(12px, env(safe-area-inset-top));
+			max-height: calc(100dvh - 32px - env(safe-area-inset-top));
+		}
+		.query { gap: 10px; padding-block: 8px; }
+		input { font-size: 17px; }
+	}
+</style>

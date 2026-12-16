@@ -1,0 +1,82 @@
+---
+import { showcase } from "@/data/showcase";
+import PageLayout from "@/layouts/Base.astro";
+import { absoluteUrl } from "@/utils/path";
+import { Schema } from "astro-seo-schema";
+
+const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
+---
+
+<PageLayout meta={{ title: "项目", description: "个人开发的项目与作品，可在 GitHub 上查看源码和使用说明。" }}>
+	<Schema
+		slot="head"
+		item={{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			itemListElement: [
+				{
+					"@type": "ListItem",
+					position: 1,
+					name: "首页",
+					item: siteUrl("/"),
+				},
+				{
+					"@type": "ListItem",
+					position: 2,
+					name: "项目",
+					item: siteUrl("/showcase/"),
+				},
+			],
+		}}
+	/>
+	<section class="work" aria-labelledby="work-label">
+		<h1 class="section-label" id="work-label">项目与作品</h1>
+		{!showcase.length && <p class="intro">还没有公开展示的项目。</p>}
+		<ul class="work-list">
+			{
+				showcase.map((item) => (
+					<li>
+						<a href={item.href} rel="noreferrer" target="_blank">
+							<div class="head">
+								<span class="name">{item.name}</span>
+								<span class="stack">{item.stack}</span>
+								{item.badge && <span class="badge">{item.badge}</span>}
+							</div>
+							<p>{item.desc}</p>
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+</PageLayout>
+
+<style>
+	.work {
+		margin-bottom: 88px;
+	}
+	.intro {
+		font-family: var(--font-serif);
+		font-size: 17.5px;
+		line-height: 1.7;
+		color: hsl(var(--theme-text));
+		margin: 0 0 36px;
+		max-width: 60ch;
+		text-wrap: pretty;
+	}
+
+	@media (max-width: 720px) {
+		.intro {
+			font-size: 17px;
+			margin-bottom: 28px;
+		}
+	}
+	@media (max-width: 420px) {
+		.work {
+			margin-bottom: 56px;
+		}
+		.intro {
+			font-size: 16.5px;
+		}
+	}
+</style>

@@ -1,6 +1,4 @@
-'use strict';
+import pages from "../lib/stats-pages.json" with { type: "json" };
+import { makeHandler } from "../lib/stats-server.js";
 
-const { makeHandler } = require('../lib/stats-server');
-const pages = require('../lib/stats-pages.json');
-
-module.exports = makeHandler({ pages });
+export default makeHandler({ pages });
