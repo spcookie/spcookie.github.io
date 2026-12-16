@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="585" viewBox="0 0 512 390" role="img" aria-label="94 行的主动卖为 60 手，主动买为 10 手，合计 70 手，Delta 为负 50 手。" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
-<title>第 9 根足迹图 · 94 同价差值　10 − 60 = −50 手</title>
+<title>逐价足迹图 · 94 同价差值　10 − 60 = −50 手</title>
 <desc>94 行的主动卖为 60 手，主动买为 10 手，合计 70 手，Delta 为负 50 手。</desc>
 <rect width="512" height="390" fill="#ffffff"/>
 <text x="40" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">价格</text>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="585" viewBox="0 0 512 390" role="img" aria-label="93 至 95 连续三档卖方失衡，97 单档买方失衡。红绿底色标记较大一侧，忽略零值。" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
-<title>第 9 根足迹图 · 卖方 93–95　·　买方 97　·　超过 3 倍且超过 20 手</title>
+<title>逐价足迹图 · 卖方 93–95　·　买方 97　·　超过 3 倍且超过 20 手</title>
 <desc>93 至 95 连续三档卖方失衡，97 单档买方失衡。红绿底色标记较大一侧，忽略零值。</desc>
 <rect width="512" height="390" fill="#ffffff"/>
 <text x="40" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">价格</text>
