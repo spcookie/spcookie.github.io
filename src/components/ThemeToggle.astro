@@ -1,5 +1,10 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
 <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换明暗主题">
-	<span class="icon" aria-hidden="true"></span>
+	<Icon name="mdi:weather-night" class="theme-moon" size={16} aria-hidden="true" />
+	<Icon name="mdi:weather-sunny" class="theme-sun" size={16} aria-hidden="true" />
 	<span class="label"></span>
 </button>
 
@@ -29,14 +34,9 @@
 		outline-offset: 3px;
 	}
 
-	.theme-toggle .icon {
-		width: 1em;
-		font-size: 13px;
-		line-height: 1;
-		text-align: center;
-	}
-	.theme-toggle .icon::before { content: "☾"; }
-	[data-theme="dark"] .theme-toggle .icon::before { content: "☀"; }
+	.theme-toggle .theme-sun,
+	[data-theme="dark"] .theme-toggle .theme-moon { display: none; }
+	[data-theme="dark"] .theme-toggle .theme-sun { display: block; }
 
 	.theme-toggle .label::before { content: "深色"; }
 	[data-theme="dark"] .theme-toggle .label::before { content: "浅色"; }
