@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="528" viewBox="0 0 512 352" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">看涨订单块内的两次卖压</title>
+<desc id="desc">第二次卖量增至 120 手，低点却只再低 0.2。第三根收在 246，越过 245，Delta 占比也转正。</desc>
+<rect x="0" y="0" width="512" height="352" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">看涨订单块内的两次卖压</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<rect x="91" y="111" width="398" height="60" fill="#e1f3ed"/>
+<path d="M91 111L489 111" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="116" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">244</text>
+<path d="M91 171L489 171" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="176" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">240</text>
+<path d="M91 96L489 96" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="101" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">245</text>
+<path d="M146 141L146 126" stroke="#506366" stroke-width="2"/>
+<circle cx="146" cy="126" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<path d="M140 141L152 141" stroke="#506366" stroke-width="2"/>
+<text x="146" y="117" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 243</text>
+<text x="146" y="158" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">低 242</text>
+<path d="M273 144L273 118.5" stroke="#506366" stroke-width="2"/>
+<circle cx="273" cy="118.5" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<path d="M267 144L279 144" stroke="#506366" stroke-width="2"/>
+<text x="273" y="109.5" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 243.5</text>
+<text x="273" y="161" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">低 241.8</text>
+<path d="M412 126L412 81" stroke="#506366" stroke-width="2"/>
+<circle cx="412" cy="81" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<path d="M406 126L418 126" stroke="#506366" stroke-width="2"/>
+<text x="412" y="72" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 246</text>
+<text x="412" y="143" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">低 243</text>
+<text x="19" y="60" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">价格</text>
+<path d="M18 184L494 184" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="205" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 占比</text>
+<rect x="129.5" y="224" width="33" height="36" fill="#bc493c" rx="2"/>
+<text x="146" y="276" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">−40%</text>
+<rect x="256.5" y="224" width="33" height="45" fill="#bc493c" rx="2"/>
+<text x="273" y="285" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">−50%</text>
+<rect x="395.5" y="206" width="33" height="18" fill="#087f75" rx="2"/>
+<text x="412" y="200" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">+20%</text>
+<path d="M92 224L489 224" stroke="#d7e2e3" stroke-width="1"/>
+<text x="146" y="303" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">入块</text>
+<text x="273" y="303" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">再试</text>
+<text x="412" y="303" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">离开</text>
+<path d="M18 313L494 313" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="337" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">第二根仍在块内，继续等。若收在 239，本轮取消。</text>
+</svg>

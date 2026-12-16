@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="474" viewBox="0 0 512 316" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">四个阶段，从哪一根开始算？</title>
+<desc id="desc">第 6 至 8 根重叠，第 9 根扫低，第 10 根上破，第 12 根回调。到第 13 根才见再创新高。</desc>
+<rect x="0" y="0" width="512" height="316" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">四个阶段，从哪一根开始算？</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">开场图 · 15 分钟</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="40.0" y="79" width="136.0" height="166" rx="0" fill="#f2f6f6"/>
+<text x="108.0" y="67" text-anchor="middle" font-size="13" font-weight="650" fill="#506366">盘整</text>
+<rect x="178.0" y="79" width="44.0" height="166" rx="0" fill="#fbe9e5"/>
+<text x="200.0" y="67" text-anchor="middle" font-size="13" font-weight="650" fill="#b44336">扫低</text>
+<rect x="224.0" y="79" width="90.0" height="166" rx="0" fill="#dff3ec"/>
+<text x="269.0" y="67" text-anchor="middle" font-size="13" font-weight="650" fill="#08796e">扩张</text>
+<rect x="316.0" y="79" width="44.0" height="166" rx="0" fill="#e6eefb"/>
+<text x="338.0" y="67" text-anchor="middle" font-size="13" font-weight="650" fill="#315a9f">回撤</text>
+<rect x="362.0" y="79" width="90.0" height="166" rx="0" fill="#dff3ec"/>
+<text x="407.0" y="67" text-anchor="middle" font-size="13" font-weight="650" fill="#08796e">再破前高</text>
+<path d="M39 223.39 L453 223.39" fill="none" stroke="#94a9ac" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="461" y="227.39" text-anchor="start" font-size="13" font-weight="500" fill="#506366">94</text>
+<path d="M39 169.45 L453 169.45" fill="none" stroke="#94a9ac" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="461" y="173.45" text-anchor="start" font-size="13" font-weight="500" fill="#506366">105</text>
+<path d="M39 140.03 L453 140.03" fill="none" stroke="#94a9ac" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="461" y="144.03" text-anchor="start" font-size="13" font-weight="500" fill="#506366">111</text>
+<path d="M39 105.71 L453 105.71" fill="none" stroke="#94a9ac" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="461" y="109.71" text-anchor="start" font-size="13" font-weight="500" fill="#506366">118</text>
+<path d="M62 169.45 L62 198.87" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="54.0" y="184.16" width="16" height="4.9" rx="1" fill="#08796e"/>
+<text x="62" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">6</text>
+<path d="M108 179.26 L108 203.77" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="100.0" y="184.16" width="16" height="9.81" rx="1" fill="#b44336"/>
+<text x="108" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">7</text>
+<path d="M154 184.16 L154 208.68" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="146.0" y="193.97" width="16" height="4.9" rx="1" fill="#b44336"/>
+<text x="154" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">8</text>
+<path d="M200 193.97 L200 228.29" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="192.0" y="198.87" width="16" height="9.81" rx="1" fill="#b44336"/>
+<text x="200" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">9</text>
+<path d="M246 154.74 L246 213.58" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="238.0" y="159.65" width="16" height="49.03" rx="1" fill="#08796e"/>
+<text x="246" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">10</text>
+<path d="M292 140.03 L292 174.35" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="284.0" y="154.74" width="16" height="4.9" rx="1" fill="#08796e"/>
+<text x="292" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">11</text>
+<path d="M338 149.84 L338 189.06" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="330.0" y="154.74" width="16" height="19.61" rx="1" fill="#b44336"/>
+<text x="338" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">12</text>
+<path d="M384 115.52 L384 179.26" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="376.0" y="130.23" width="16" height="44.13" rx="1" fill="#08796e"/>
+<text x="384" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">13</text>
+<path d="M430 100.81 L430 149.84" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="422.0" y="110.61" width="16" height="19.61" rx="1" fill="#08796e"/>
+<text x="430" y="261" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">14</text>
+<path d="M16 276 L496 276" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="301" text-anchor="start" font-size="13" font-weight="600" fill="#183539">第 9 根最低 93，只能确认扫低收回。第 10 根收过 105，第 13 根再破 111。</text>
+</svg>

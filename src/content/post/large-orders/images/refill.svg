@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="522" viewBox="0 0 512 348" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">400 的买墙，接住 125 手后还剩多少？</title>
+<desc id="desc">两轮卖出分别打掉 65、60 手，新增 65、70 手。第二次补到 110 手仍要等，直至 401 的卖单被买完、报价上移。</desc>
+<rect x="0" y="0" width="512" height="348" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">400 的买墙，接住 125 手后还剩多少？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="60" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">可见买量 · 手</text>
+<path d="M19 111L491 111" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M19 181L465 181" stroke="#506366" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="481" y="185" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">50</text>
+<rect x="54" y="111" width="40" height="140" fill="#2963a5" rx="2"/>
+<text x="74" y="105" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">100</text>
+<rect x="142" y="202" width="40" height="49" fill="#bc493c" rx="2"/>
+<text x="162" y="196" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">35</text>
+<rect x="230" y="111" width="40" height="140" fill="#087f75" rx="2"/>
+<text x="250" y="105" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">100</text>
+<rect x="318" y="195" width="40" height="56" fill="#bc493c" rx="2"/>
+<text x="338" y="189" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">40</text>
+<rect x="406" y="97" width="40" height="154" fill="#087f75" rx="2"/>
+<text x="426" y="91" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">110</text>
+<text x="74" y="272" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">初始</text>
+<text x="162" y="272" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">卖 65</text>
+<text x="250" y="272" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">补 65</text>
+<text x="338" y="272" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">卖 60</text>
+<text x="426" y="272" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">补 70</text>
+<text x="74" y="294" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">起点</text>
+<text x="206" y="294" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">0.3–0.6 秒</text>
+<text x="382" y="294" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">0.9–1.3 秒</text>
+<text x="485" y="106" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">100</text>
+<path d="M18 251L494 251" stroke="#d7e2e3" stroke-width="1"/>
+<path d="M18 309L494 309" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="333" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">1.6 秒时，买一升到 401，才检查卖一 402 的可成交量。</text>
+</svg>

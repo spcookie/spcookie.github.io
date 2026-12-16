@@ -35,5 +35,5 @@
 <rect x="435" y="148" width="32" height="102" rx="1" fill="#b83d36"/>
 <text x="451" y="139" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">60</text>
 <text x="432" y="280" font-size="15" text-anchor="middle" font-weight="550" fill="#183539">第三段末</text>
-<text x="256" y="322" font-size="14" text-anchor="middle" font-weight="550" fill="#506366">初始 80 手 + 新增 30 手 − 撤减 50 手 − 成交 60 手 = 0 手</text>
+<text x="256" y="322" font-size="14" text-anchor="middle" font-weight="550" fill="#506366">原有 80 手，补了 30 手，撤掉 50 手，成交 60 手后清空。</text>
 </svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="528" viewBox="0 0 512 352" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">溢价消失时，永续也跌破区间了吗？</title>
+<desc id="desc">构造练习。08:00 永续高于指数，08:15 仍在区间内。08:30 永续收 99,700，低于指数 99,720 和区间下沿 99,800。价格仍在下沿以下时才模拟卖空。</desc>
+<rect x="0" y="0" width="512" height="352" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">溢价消失时，永续也跌破区间了吗？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 15 分钟 · UTC</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="65" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续成交价与指数（USDT）</text>
+<text x="496" y="65" text-anchor="end" font-size="13" font-weight="500" fill="#506366">本次 +0.12%，此前 90 次有 88 次更低</text>
+<rect x="80" y="95" width="412" height="125" rx="0" fill="#eaf1fb"/>
+<path d="M80 95L492 95" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="99" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">100,300</text>
+<path d="M80 220L492 220" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="224" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">99,800</text>
+<circle cx="130" cy="132.5" r="5" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="130" y="122.5" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">永续 100,150</text>
+<circle cx="404" cy="245" r="5" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="404" y="266" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">永续 99,700</text>
+<circle cx="130" cy="170" r="5" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="130" y="190" text-anchor="middle" font-size="13" font-weight="600" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">指数 100,000</text>
+<circle cx="429" cy="240" r="5" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="429" y="217" text-anchor="middle" font-size="13" font-weight="600" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">指数 99,720</text>
+<rect x="258" y="99" width="18" height="117" rx="2" fill="#bacde9"/>
+<text x="267" y="151" text-anchor="middle" font-size="13" font-weight="600" fill="#315a9f" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">仍在区间内</text>
+<text x="267" y="171" text-anchor="middle" font-size="13" font-weight="600" fill="#315a9f" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">继续等</text>
+<text x="130" y="300" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">08:00</text>
+<text x="267" y="300" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">08:15</text>
+<text x="416" y="300" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">08:30</text>
+<path d="M16 314L496 314" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="338" text-anchor="start" font-size="13" font-weight="600" fill="#183539">08:30 同时过两道门槛。下一根卖价若回到 99,800 或更高，取消。</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="447" viewBox="0 0 512 298" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">两种回调，分别还剩多少空间？</title>
+<desc id="desc">同一目标 111。浅回调确认时已经越过目标，深回调确认时收益距离小于保护距离。</desc>
+<rect x="0" y="0" width="512" height="298" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">两种回调，分别还剩多少空间？</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">看涨 · 构造行情</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="72" y="88.57" width="414" height="45.14" rx="0" fill="#dff3ec"/>
+<rect x="72" y="167.57" width="414" height="45.14" rx="0" fill="#e6eefb"/>
+<text x="60" y="92.57" text-anchor="end" font-size="13" font-weight="500" fill="#506366">112</text>
+<path d="M68 88.57 L486 88.57" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="60" y="137.71" text-anchor="end" font-size="13" font-weight="500" fill="#506366">108</text>
+<path d="M68 133.71 L486 133.71" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="60" y="171.57" text-anchor="end" font-size="13" font-weight="500" fill="#506366">105</text>
+<path d="M68 167.57 L486 167.57" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="60" y="216.71" text-anchor="end" font-size="13" font-weight="500" fill="#506366">101</text>
+<path d="M68 212.71 L486 212.71" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<path d="M72 99.86 L482 99.86" fill="none" stroke="#9d581d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="347" y="94.86" text-anchor="start" font-size="13" font-weight="500" fill="#9d581d">旧 POC 111</text>
+<text x="87" y="127.71" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">FVG</text>
+<text x="87" y="186.57" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">OB</text>
+<path d="M145 88.57 L180 111.14 L215 77.29" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<circle cx="215" cy="77.29" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="227" y="80.29" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">收回 112 上方</text>
+<path d="M260 145.0 L302 190.14 L350 156.29" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<circle cx="350" cy="156.29" r="4.5" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="364" y="160.29" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">报价 106</text>
+<path d="M295 218.36 L475 218.36" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="477" y="212.36" text-anchor="end" font-size="13" font-weight="500" fill="#b44336">保护 100.5</text>
+<text x="175" y="243" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">浅回调 · 目标已过</text>
+<text x="372" y="243" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">深回调 · 上 5 下 5.5</text>
+<path d="M16 258 L496 258" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="283" text-anchor="start" font-size="13" font-weight="600" fill="#183539">两种走法都跳过。看到反弹后才改成追旧高，已是另一套规则。</text>
+</svg>

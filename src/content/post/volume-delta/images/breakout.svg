@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="489" viewBox="0 0 512 326" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同样收过上沿，哪根量够？</title>
+<desc id="desc">两根都从 99,900 收到 100,200。右边的 Delta 占比更低，成交量却正好达到 90 BTC。</desc>
+<rect x="0" y="0" width="512" height="326" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">同样收过上沿，哪根量够？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="180" y="60" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">买 8 / 卖 2</text>
+<text x="385" y="60" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">买 60 / 卖 30</text>
+<path d="M91 123L489 123" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="128" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,000</text>
+<text x="19" y="83" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">开收价</text>
+<text x="19" y="100" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">USDT</text>
+<rect x="167" y="83" width="26" height="60" fill="#087f75" rx="2"/>
+<text x="200" y="86" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,200</text>
+<text x="200" y="148" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,900</text>
+<rect x="372" y="83" width="26" height="60" fill="#087f75" rx="2"/>
+<text x="405" y="86" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,200</text>
+<text x="405" y="148" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,900</text>
+<path d="M18 163L494 163" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="183" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">成交量 · BTC</text>
+<path d="M91 202L489 202" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="207" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">门槛 90</text>
+<rect x="152.5" y="252.667" width="55" height="6.33333" fill="#2963a5" rx="2"/>
+<text x="180" y="246.667" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">10</text>
+<text x="180" y="280" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 占比 +60%</text>
+<rect x="357.5" y="202" width="55" height="57" fill="#2963a5" rx="2"/>
+<text x="385" y="196" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">90</text>
+<text x="385" y="280" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 占比 +33.33%</text>
+<path d="M91 259L489 259" stroke="#d7e2e3" stroke-width="1"/>
+<path d="M18 287L494 287" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="311" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">左侧仅 10 BTC，跳过。右侧还要查下一开盘和成本。</text>
+</svg>

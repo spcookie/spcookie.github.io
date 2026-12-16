@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="555" viewBox="0 0 512 370" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">收回半程后，反弹还剩多少空间？</title>
+<desc id="desc">09:26 大额主动卖出约 26.86 BTC，收盘低于中线 0.315。09:27 收复，下一开盘距目标只剩 40.31 USDT。</desc>
+<rect x="0" y="0" width="512" height="370" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">收回半程后，反弹还剩多少空间？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">2025-01-01 · UTC</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="58" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:26 大额成交（BTC，约）</text>
+<text x="95" y="88" font-size="13" text-anchor="end" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">卖出 11 笔</text>
+<rect x="111" y="76" width="287.434" height="16" fill="#bc493c" rx="2"/>
+<text x="405.434" y="89" font-size="13" text-anchor="start" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">26.86</text>
+<text x="95" y="117" font-size="13" text-anchor="end" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">买入 2 笔</text>
+<rect x="111" y="105" width="22.2281" height="16" fill="#087f75" rx="2"/>
+<text x="140.228" y="118" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">2.08</text>
+<path d="M18 137L494 137" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="159" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">成交价 · USDT</text>
+<path d="M120 185L490 185" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="112" y="190" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">93,101.13</text>
+<path d="M120 238.282L490 238.282" stroke="#506366" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="112" y="243.282" font-size="13" text-anchor="end" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">92,994.565</text>
+<path d="M120 291.565L490 291.565" stroke="#bc493c" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="112" y="296.565" font-size="13" text-anchor="end" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">92,888</text>
+<path d="M193 238.44L193 291.56" stroke="#506366" stroke-width="2"/>
+<circle cx="193" cy="238.44" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="329" cy="205.15" r="4" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="449" cy="205.155" r="4" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="195" y="225" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 92,994.25</text>
+<text x="329" y="225" font-size="13" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 93,060.83</text>
+<text x="449" y="225" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">开 93,060.82</text>
+<text x="193" y="315" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:26</text>
+<text x="329" y="315" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:27</text>
+<text x="449" y="315" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:28</text>
+<text x="490" y="178" font-size="13" text-anchor="end" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">目标</text>
+<path d="M18 331L494 331" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="355" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">剩余 40.31 低于双边成本 204.78 USDT / BTC，放弃。</text>
+</svg>

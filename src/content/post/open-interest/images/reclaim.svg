@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="558" viewBox="0 0 512 372" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">急跌后重新站上区间下沿，减仓停了吗？</title>
+<desc id="desc">构造练习。前收 100,400，急跌收 99,750，回到 100,120。OI 由 90,000 降到 88,800 后回到 88,850 才可继续检查，若降到 88,600 则跳过。</desc>
+<rect x="0" y="0" width="512" height="372" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">急跌后重新站上区间下沿，减仓停了吗？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 5 分钟</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="63" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续收盘价（USDT）</text>
+<text x="496" y="63" text-anchor="end" font-size="13" font-weight="500" fill="#506366">保护价 99,500，目标为原中点 101,300</text>
+<path d="M83 127L489 127" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="131" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">100,000</text>
+<path d="M119 87L263 152" stroke="#183539" stroke-width="2.4"/>
+<path d="M263 152L408 115" stroke="#183539" stroke-width="2.4"/>
+<circle cx="119" cy="87" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="263" cy="152" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="408" cy="115" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="119" y="107" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,400</text>
+<text x="263" y="172" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">99,750</text>
+<text x="408" y="105" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,120</text>
+<path d="M16 183L496 183" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="204" text-anchor="start" font-size="14" font-weight="650" fill="#183539">未平仓量（BTC）</text>
+<text x="496" y="204" text-anchor="end" font-size="13" font-weight="500" fill="#506366">以急跌结束时的 OI 为下限</text>
+<path d="M83 275L489 275" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="279" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">88,800</text>
+<path d="M263 275L408 283" stroke="#bc493c" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="263" cy="275" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="408" cy="283" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="408" y="303" text-anchor="middle" font-size="13" font-weight="620" fill="#bc493c">88,600 跳过</text>
+<path d="M119 227L263 275" stroke="#087f75" stroke-width="2.4"/>
+<path d="M263 275L408 273" stroke="#087f75" stroke-width="2.4"/>
+<circle cx="119" cy="227" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="263" cy="275" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="408" cy="273" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="119" y="248" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">90,000</text>
+<text x="263" y="295" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">88,800</text>
+<text x="408" y="262" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">88,850 通过</text>
+<text x="119" y="329" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">前收</text>
+<text x="263" y="329" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">急跌</text>
+<text x="408" y="329" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">首次收复</text>
+<path d="M16 334L496 334" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="358" text-anchor="start" font-size="13" font-weight="600" fill="#183539">收复后按卖一 100,150 估算。毛空间 11.50，风险加两份成本为 8.90。</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="510" viewBox="0 0 512 340" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同收 425，买量分别回吐多少？</title>
+<desc id="desc">两条路径的原始推动都是净买入 200 手。甲回吐 40 手，乙回吐 180 手，只有甲保留了一半以上。</desc>
+<rect x="0" y="0" width="512" height="340" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">同收 425，买量分别回吐多少？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="57" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">15 分钟收盘</text>
+<rect x="91" y="101" width="398" height="20" fill="#e1f3ed"/>
+<path d="M91 101L489 101" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="106" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">428</text>
+<path d="M91 121L489 121" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="126" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">420</text>
+<path d="M91 111L489 111" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M144 146L281 71" stroke="#183539" stroke-width="2"/>
+<path d="M281 71L416 108.5" stroke="#183539" stroke-width="2"/>
+<circle cx="144" cy="146" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="144" y="134" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">A   410</text>
+<circle cx="281" cy="71" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="281" y="59" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">B   440</text>
+<circle cx="416" cy="108.5" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="416" y="94.5" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">C   425</text>
+<text x="414" y="148" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">回访低点 423</text>
+<path d="M18 164L494 164" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="185" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">推动的 200 手净买入中</text>
+<text x="341" y="185" font-size="13" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">保留</text>
+<text x="431" y="185" font-size="13" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">回吐</text>
+<text x="35" y="220" font-size="15" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">甲</text>
+<rect x="63" y="205" width="248" height="20" fill="#087f75" rx="2"/>
+<rect x="311" y="205" width="62" height="20" fill="#bc493c" rx="2"/>
+<text x="184" y="220" font-size="13" text-anchor="middle" fill="#fff">160</text>
+<text x="342" y="220" font-size="13" text-anchor="middle" fill="#fff">40</text>
+<text x="433" y="220" font-size="14" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">回吐 20%</text>
+<text x="35" y="261" font-size="15" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">乙</text>
+<rect x="63" y="246" width="31" height="20" fill="#087f75" rx="2"/>
+<rect x="94" y="246" width="279" height="20" fill="#bc493c" rx="2"/>
+<text x="75.5" y="261" font-size="13" text-anchor="middle" fill="#fff">20</text>
+<text x="233.5" y="261" font-size="13" text-anchor="middle" fill="#fff">180</text>
+<text x="433" y="261" font-size="14" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">回吐 90%</text>
+<path d="M218 196L218 277" stroke="#183539" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="218" y="292" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">一半</text>
+<path d="M18 301L494 301" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="325" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">甲还需两根 5 分钟内收过 428，且 CVD 高于 −340。</text>
+</svg>

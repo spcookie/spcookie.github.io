@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="540" viewBox="0 0 512 360" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">买量先过前峰，价格何时出箱？</title>
+<desc id="desc">观察三的 CVD 已过 +60，价格仍在箱内。突破时 CVD 到 +90，入场柱却收回到 99,900。</desc>
+<rect x="0" y="0" width="512" height="360" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">买量先过前峰，价格何时出箱？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="56" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">收盘价 · USDT</text>
+<path d="M81 92L492 92" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="73" y="97" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,000</text>
+<path d="M110 156L197 111.2" stroke="#183539" stroke-width="2"/>
+<path d="M197 111.2L284 124" stroke="#183539" stroke-width="2"/>
+<path d="M284 124L371 79.2" stroke="#183539" stroke-width="2"/>
+<path d="M371 79.2L458 108" stroke="#183539" stroke-width="2"/>
+<circle cx="110" cy="156" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="110" y="146" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,600</text>
+<circle cx="197" cy="111.2" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="197" y="129.2" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,880</text>
+<circle cx="284" cy="124" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="284" y="142" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,800</text>
+<circle cx="371" cy="79.2" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="371" y="67.2" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,080</text>
+<circle cx="458" cy="108" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="458" y="127" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,900</text>
+<path d="M18 170L494 170" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="191" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">CVD · BTC</text>
+<path d="M84 237L413 237" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="76" y="242" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">旧峰 +60</text>
+<path d="M110 285L197 257" stroke="#087f75" stroke-width="2"/>
+<path d="M197 257L284 222" stroke="#087f75" stroke-width="2"/>
+<path d="M284 222L371 207" stroke="#087f75" stroke-width="2"/>
+<circle cx="110" cy="285" r="4.6" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="110" y="275" font-size="13" text-anchor="middle" fill="#087f75" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">+12</text>
+<circle cx="197" cy="257" r="4.6" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="197" y="247" font-size="13" text-anchor="middle" fill="#087f75" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">+40</text>
+<circle cx="284" cy="222" r="4.6" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="284" y="212" font-size="13" text-anchor="middle" fill="#087f75" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">+75</text>
+<circle cx="371" cy="207" r="4.6" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="371" y="197" font-size="13" text-anchor="middle" fill="#087f75" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">+90</text>
+<path d="M417 184L417 290" stroke="#d7e2e3" stroke-width="1"/>
+<text x="455" y="229" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">回箱</text>
+<text x="455" y="251" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">下根退</text>
+<text x="110" y="310" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">观察一</text>
+<text x="197" y="310" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">观察二</text>
+<text x="284" y="310" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">观察三</text>
+<text x="371" y="310" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">突破</text>
+<text x="458" y="310" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">入场柱</text>
+<path d="M18 321L494 321" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="345" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">突破要收过 100,000，CVD 还得高于观察三的 +75。</text>
+</svg>

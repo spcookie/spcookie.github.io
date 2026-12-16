@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="528" viewBox="0 0 512 352" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">双峰穿越，第一分钟就要看速度</title>
+<desc id="desc">左边为上小时逐价成交量，右边为本次回放的成交与收盘。100.50 没到中点 101。</desc>
+<rect x="0" y="0" width="512" height="352" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">双峰穿越，第一分钟就要看速度</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">1 分钟 · 构造行情</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="130" y="65" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">上小时成交量（币）</text>
+<text x="370" y="65" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">进入低量区后</text>
+<rect x="60" y="116.0" width="425" height="128.0" rx="0" fill="#f2f6f6"/>
+<text x="51" y="120.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">102</text>
+<path d="M60 116.0 L485 116.0" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="51" y="184.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">101</text>
+<path d="M60 180.0 L485 180.0" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="51" y="248.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">100</text>
+<path d="M60 244.0 L485 244.0" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="60" y="262.0" width="32.4" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="246.0" width="144.0" height="12" rx="1" fill="#08796e"/>
+<text x="210.0" y="257.0" text-anchor="start" font-size="13" font-weight="650" fill="#08796e">80</text>
+<rect x="60" y="230.0" width="14.4" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="214.0" width="10.8" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="198.0" width="7.2" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="182.0" width="12.6" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="166.0" width="16.2" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="150.0" width="5.4" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="134.0" width="9.0" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="118.0" width="14.4" height="12" rx="1" fill="#88a5aa"/>
+<rect x="60" y="102.0" width="108.0" height="12" rx="1" fill="#08796e"/>
+<text x="174.0" y="113.0" text-anchor="start" font-size="13" font-weight="650" fill="#08796e">60</text>
+<rect x="60" y="86.0" width="37.8" height="12" rx="1" fill="#88a5aa"/>
+<path d="M239 80 L239 282" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="262" y="110.0" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">目标 102</text>
+<text x="262" y="173.0" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">首分钟门槛 101</text>
+<path d="M279 221.6 L369 212.0 L456 213.28" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="279" cy="221.6" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="279" y="240.6" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">100.35</text>
+<text x="279" y="283" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">买入</text>
+<circle cx="369" cy="212.0" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="369" y="202.0" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">100.50</text>
+<text x="369" y="283" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">收盘</text>
+<circle cx="456" cy="213.28" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="456" y="232.28" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">100.48</text>
+<text x="456" y="283" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">退出</text>
+<text x="22" y="301" text-anchor="start" font-size="13" font-weight="500" fill="#506366">档宽 0.25 · 两峰之间共 8 档</text>
+<path d="M16 312 L496 312" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="337" text-anchor="start" font-size="13" font-weight="600" fill="#183539">第一分钟没到中点，下一根开盘退出。毛赚 0.13，扣费后净亏约 0.09。</text>
+</svg>

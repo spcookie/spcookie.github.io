@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="453" viewBox="0 0 512 302" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">反弹到 208 后，先等收回缺口下方</title>
+<desc id="desc">空头演练。208 是旧 VAH，205.8 是确认后假设的报价。扣费后只多出约 0.19 的空间。</desc>
+<rect x="0" y="0" width="512" height="302" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">反弹到 208 后，先等收回缺口下方</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">看跌 · 构造行情</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="26" y="80.09" width="295" height="60.36" rx="0" fill="#fbe9e5"/>
+<path d="M26 72.55 L321 72.55" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="331" y="76.55" text-anchor="start" font-size="13" font-weight="500" fill="#b44336">保护 210.5</text>
+<path d="M26 110.27 L321 110.27" fill="none" stroke="#9d581d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="331" y="114.27" text-anchor="start" font-size="13" font-weight="500" fill="#9d581d">旧 VAH 208</text>
+<path d="M26 140.45 L321 140.45" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="331" y="144.45" text-anchor="start" font-size="13" font-weight="500" fill="#b44336">缺口下沿 206</text>
+<path d="M26 231.0 L321 231.0" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="331" y="235.0" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">目标 200</text>
+<path d="M53 185.73 L121 110.27 L190 143.47" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="121" cy="110.27" r="4.5" fill="#9d581d" stroke="white" stroke-width="1.4"/>
+<circle cx="190" cy="143.47" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="121" y="100.27" text-anchor="middle" font-size="13" font-weight="500" fill="#9d581d">触及</text>
+<text x="187" y="163.47" text-anchor="middle" font-size="13" font-weight="500" fill="#183539">报价 205.8</text>
+<path d="M273 143.47 L273 72.55" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M273 143.47 L273 231.0" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M267 231.0 L279 231.0" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M267 143.47 L279 143.47" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4"/>
+<path d="M267 72.55 L279 72.55" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4"/>
+<text x="262" y="95" text-anchor="end" font-size="13" font-weight="500" fill="#b44336">风险 4.7</text>
+<text x="262" y="202" text-anchor="end" font-size="13" font-weight="500" fill="#08796e">空间 5.8</text>
+<path d="M16 262 L496 262" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="287" text-anchor="start" font-size="13" font-weight="600" fill="#183539">每边成本按 0.11% 估算，目标净得约 5.35，止损预计亏 5.16。</text>
+</svg>

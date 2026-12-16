@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="423" viewBox="0 0 512 282" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">先量起点到缺口中点，再向上投射</title>
+<desc id="desc">从 90 到 100 走了 10 点。以 100 为假定半程，虚线投到 110，尚未实际走到。</desc>
+<rect x="0" y="0" width="512" height="282" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">先量起点到缺口中点，再向上投射</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造示例</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="38" y="136.26" width="304" height="14.96" rx="0" fill="#dff3ec"/>
+<path d="M38 68.96 L342 68.96" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="352" y="72.96" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">推算位置 110</text>
+<path d="M38 143.74 L342 143.74" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="352" y="147.74" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">缺口中点 100</text>
+<path d="M38 218.52 L342 218.52" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="352" y="222.52" text-anchor="start" font-size="13" font-weight="500" fill="#183539">起点 90</text>
+<path d="M79 218.52 L203 143.74" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M203 143.74 L327 68.96" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="6 5"/>
+<circle cx="79" cy="218.52" r="4.5" fill="#183539" stroke="white" stroke-width="1.4"/>
+<circle cx="203" cy="143.74" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<circle cx="327" cy="68.96" r="4.5" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="105" y="164" text-anchor="middle" font-size="14" font-weight="600" fill="#183539">已走 10</text>
+<text x="203" y="98" text-anchor="middle" font-size="14" font-weight="600" fill="#315a9f">再量 10</text>
+<text x="352" y="169.74" text-anchor="start" font-size="13" font-weight="500" fill="#506366">区间 99–101</text>
+<path d="M16 242 L496 242" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="267" text-anchor="start" font-size="13" font-weight="600" fill="#183539">虚线是估算。若价格很快反穿缺口，保留原尺，记一次失败。</text>
+</svg>

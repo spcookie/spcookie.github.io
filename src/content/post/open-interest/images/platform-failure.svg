@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="570" viewBox="0 0 512 380" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">带着增仓跌破，又收回了平台</title>
+<desc id="desc">构造练习。增仓平台为 100,400 到 101,000。下破时 OI 为 90,750，仍高于保留一半增量所需的 90,450。下一根价格收回平台，检查时退出。</desc>
+<rect x="0" y="0" width="512" height="380" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">带着增仓跌破，又收回了平台</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 15 分钟</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续价格（USDT）</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">下破后卖空，收回下沿退出</text>
+<rect x="80" y="85" width="412" height="72" rx="0" fill="#eaf1fb"/>
+<path d="M80 85L492 85" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="89" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">101,000</text>
+<path d="M80 157L492 157" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="161" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">100,400</text>
+<path d="M102 121L220 117.4" stroke="#183539" stroke-width="2.4"/>
+<path d="M220 117.4L340 166.6" stroke="#183539" stroke-width="2.4"/>
+<path d="M340 166.6L446 145" stroke="#183539" stroke-width="2.4"/>
+<circle cx="102" cy="121" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220" cy="117.4" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="340" cy="166.6" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="446" cy="145" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="102" y="109" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,700</text>
+<text x="220" y="105.4" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,730</text>
+<text x="340" y="187.6" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,320</text>
+<text x="446" y="134" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,500</text>
+<path d="M16 196L496 196" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="218" text-anchor="start" font-size="14" font-weight="650" fill="#183539">未平仓量（BTC）</text>
+<text x="496" y="218" text-anchor="end" font-size="13" font-weight="500" fill="#506366">入场后不再用 OI 决定退出</text>
+<path d="M83 268L489 268" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="272" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">90,450</text>
+<path d="M102 303L220 233" stroke="#087f75" stroke-width="2.4"/>
+<path d="M220 233L340 244.7" stroke="#087f75" stroke-width="2.4"/>
+<circle cx="102" cy="303" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220" cy="233" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="340" cy="244.7" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="102" y="291" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">90,000</text>
+<text x="220" y="252" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">90,900</text>
+<text x="340" y="234.7" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">90,750</text>
+<path d="M220 233L340 287.4" stroke="#bc493c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="220" cy="233" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="340" cy="287.4" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="340" y="308" text-anchor="middle" font-size="13" font-weight="600" fill="#bc493c">90,200 跳过</text>
+<text x="102" y="332" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">平台起点</text>
+<text x="220" y="332" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">平台末端</text>
+<text x="340" y="332" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">下破</text>
+<text x="446" y="332" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">收回</text>
+<path d="M16 342L496 342" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="366" text-anchor="start" font-size="13" font-weight="600" fill="#183539">100,300 卖空，收回 100,500 后按 100,540 买回。含费亏约 3.40 USDT。</text>
+</svg>

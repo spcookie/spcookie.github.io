@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="10　扫过上沿，目标在下沿之外。旧区间为 95 至 110。价格先涨到 112，再回落到 100。只有跌破 95 才穿到另一侧。图中最低 97，尚未达到。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>10　扫过上沿，目标在下沿之外</title>
+<desc>旧区间为 95 至 110。价格先涨到 112，再回落到 100。只有跌破 95 才穿到另一侧。图中最低 97，尚未达到。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">10　扫过上沿，目标在下沿之外</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">周内分段 · 看跌练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,225 L382,225" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="229.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">90</text>
+<path d="M45,192.88 L382,192.88" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="197.38" fill="#506366" font-size="13" font-weight="450" text-anchor="end">95</text>
+<path d="M45,160.77 L382,160.77" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="165.27" fill="#506366" font-size="13" font-weight="450" text-anchor="end">100</text>
+<path d="M45,128.65 L382,128.65" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="133.15" fill="#506366" font-size="13" font-weight="450" text-anchor="end">105</text>
+<path d="M45,96.54 L382,96.54" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="101.04" fill="#506366" font-size="13" font-weight="450" text-anchor="end">110</text>
+<path d="M45,64.42 L382,64.42" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="68.92" fill="#506366" font-size="13" font-weight="450" text-anchor="end">115</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="69.07" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">1</text>
+<text x="117.21" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">2</text>
+<text x="165.36" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">3</text>
+<text x="213.5" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">4</text>
+<text x="261.64" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">5</text>
+<text x="309.79" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">6</text>
+<text x="357.93" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">7</text>
+<rect x="45" y="96.54" width="337" height="96.35" fill="#315a9f" fill-opacity="0.07" stroke="none" rx="0"/>
+<path d="M45,96.54 L382,96.54" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M45,192.88 L382,192.88" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M382,96.54 L392,96.54" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="101.04" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">旧高 110</text>
+<path d="M382,192.88 L392,192.88" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="197.38" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">旧低 95</text>
+<path d="M382,212.15 L392,212.15" stroke="#087f75" stroke-width="1.2"/>
+<text x="397" y="216.65" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">下方目标区</text>
+<rect x="45" y="192.88" width="337" height="32.12" fill="#087f75" fill-opacity="0.08" stroke="none" rx="0"/>
+<path d="M69.07,135.08 L117.21,109.38 L165.36,83.69 L213.5,128.65 L261.64,160.77 L309.79,141.5 L357.93,180.04" stroke="#183539" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="69.07" cy="135.08" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="117.21" cy="109.38" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="165.36" cy="83.69" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="213.5" cy="128.65" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="261.64" cy="160.77" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="309.79" cy="141.5" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="357.93" cy="180.04" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<path d="M165.36,83.69 L143.36,73.69" stroke="#bc493c" stroke-width="1.25"/>
+<circle cx="165.36" cy="83.69" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="143.36" cy="73.69" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="143.36" y="78.29" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M261.64,160.77 L261.64,184.77" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="261.64" cy="160.77" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="261.64" cy="184.77" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="261.64" y="189.37" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M357.93,180.04 L333.93,177.04" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="357.93" cy="180.04" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="333.93" cy="177.04" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="333.93" y="181.64" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">先到上沿外</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">回到区间内</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">尚未跌破 95</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="纽约上午银弹窗口换算到北京。纽约夏令时北京时间为 22:00 至 23:00，冬令时则为 23:00 到次日零点。" viewBox="0 0 512 262" width="768" height="393" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>纽约上午银弹窗口换算到北京</title>
+<desc>纽约夏令时北京时间为 22:00 至 23:00，冬令时则为 23:00 到次日零点。</desc>
+<rect x="0" y="0" width="512" height="262" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">纽约上午银弹窗口换算到北京</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">纽约 10:00 至 11:00</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<text x="15" y="87" fill="#315a9f" font-size="14" font-weight="600" text-anchor="start">纽约</text>
+<path d="M139,82 L455,82" stroke="#dce7e6" stroke-width="3"/>
+<rect x="244" y="75" width="106" height="14" fill="#315a9f" fill-opacity="0.96" stroke="none" rx="2"/>
+<path d="M139,74 L139,90" stroke="#506366" stroke-width="1.5"/>
+<text x="139" y="109" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">09:00</text>
+<path d="M244,74 L244,90" stroke="#315a9f" stroke-width="1.5"/>
+<text x="244" y="109" fill="#315a9f" font-size="13" font-weight="600" text-anchor="middle">10:00</text>
+<path d="M350,74 L350,90" stroke="#315a9f" stroke-width="1.5"/>
+<text x="350" y="109" fill="#315a9f" font-size="13" font-weight="600" text-anchor="middle">11:00</text>
+<path d="M455,74 L455,90" stroke="#506366" stroke-width="1.5"/>
+<text x="455" y="109" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">12:00</text>
+<text x="15" y="153" fill="#087f75" font-size="14" font-weight="600" text-anchor="start">北京 · 夏令时</text>
+<path d="M139,148 L455,148" stroke="#dce7e6" stroke-width="3"/>
+<rect x="244" y="141" width="106" height="14" fill="#087f75" fill-opacity="0.96" stroke="none" rx="2"/>
+<path d="M139,140 L139,156" stroke="#506366" stroke-width="1.5"/>
+<text x="139" y="175" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">21:00</text>
+<path d="M244,140 L244,156" stroke="#087f75" stroke-width="1.5"/>
+<text x="244" y="175" fill="#087f75" font-size="13" font-weight="600" text-anchor="middle">22:00</text>
+<path d="M350,140 L350,156" stroke="#087f75" stroke-width="1.5"/>
+<text x="350" y="175" fill="#087f75" font-size="13" font-weight="600" text-anchor="middle">23:00</text>
+<path d="M455,140 L455,156" stroke="#506366" stroke-width="1.5"/>
+<text x="455" y="175" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">次日 00:00</text>
+<text x="15" y="219" fill="#945820" font-size="14" font-weight="600" text-anchor="start">北京 · 冬令时</text>
+<path d="M139,214 L455,214" stroke="#dce7e6" stroke-width="3"/>
+<rect x="244" y="207" width="106" height="14" fill="#945820" fill-opacity="0.96" stroke="none" rx="2"/>
+<path d="M139,206 L139,222" stroke="#506366" stroke-width="1.5"/>
+<text x="139" y="241" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">22:00</text>
+<path d="M244,206 L244,222" stroke="#945820" stroke-width="1.5"/>
+<text x="244" y="241" fill="#945820" font-size="13" font-weight="600" text-anchor="middle">23:00</text>
+<path d="M350,206 L350,222" stroke="#945820" stroke-width="1.5"/>
+<text x="350" y="241" fill="#945820" font-size="13" font-weight="600" text-anchor="middle">次日 00:00</text>
+<path d="M455,206 L455,222" stroke="#506366" stroke-width="1.5"/>
+<text x="455" y="241" fill="#506366" font-size="13" font-weight="400" text-anchor="middle">次日 01:00</text>
+</svg>

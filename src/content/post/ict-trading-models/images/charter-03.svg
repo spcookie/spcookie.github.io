@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="03　高于净持仓中点，仍然净空。近 12 个月每月抽取一个已公布的数值示意，假定全期极值为负 8 和负 2 万手。最新负 3 高于中点负 5，但仍在零线下方。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>03　高于净持仓中点，仍然净空</title>
+<desc>近 12 个月每月抽取一个已公布的数值示意，假定全期极值为负 8 和负 2 万手。最新负 3 高于中点负 5，但仍在零线下方。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">03　高于净持仓中点，仍然净空</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">商业类净持仓练习 · 万手</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,206.44 L382,206.44" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="210.94" fill="#506366" font-size="13" font-weight="450" text-anchor="end">-8</text>
+<path d="M45,169.33 L382,169.33" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="173.83" fill="#506366" font-size="13" font-weight="450" text-anchor="end">-6</text>
+<path d="M45,132.22 L382,132.22" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="136.72" fill="#506366" font-size="13" font-weight="450" text-anchor="end">-4</text>
+<path d="M45,95.11 L382,95.11" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="99.61" fill="#506366" font-size="13" font-weight="450" text-anchor="end">-2</text>
+<path d="M45,58 L382,58" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="62.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">0</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="59.04" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">首月</text>
+<text x="143.29" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 4 月</text>
+<text x="227.54" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 7 月</text>
+<text x="311.79" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 10 月</text>
+<text x="367.96" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">本月</text>
+<rect x="45" y="95.11" width="337" height="111.33" fill="#315a9f" fill-opacity="0.04" stroke="none" rx="0"/>
+<path d="M45,95.11 L382,95.11" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M45,206.44 L382,206.44" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M45,58 L382,58" stroke="#506366" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,58 L392,58" stroke="#506366" stroke-width="1.2"/>
+<text x="397" y="62.5" fill="#506366" font-size="13.5" font-weight="580" text-anchor="start">多空分界 0</text>
+<path d="M382,95.11 L392,95.11" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="99.61" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">最高 −2</text>
+<path d="M45,150.78 L382,150.78" stroke="#945820" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,150.78 L392,150.78" stroke="#945820" stroke-width="1.2"/>
+<text x="397" y="155.28" fill="#945820" font-size="13.5" font-weight="580" text-anchor="start">中点 −5</text>
+<path d="M382,206.44 L392,206.44" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="210.94" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">最低 −8</text>
+<path d="M382,113.67 L392,116.67" stroke="#087f75" stroke-width="1.2"/>
+<text x="397" y="121.17" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">最新 −3</text>
+<path d="M59.04,169.33 L87.12,187.89 L115.21,206.44 L143.29,169.33 L171.38,132.22 L199.46,95.11 L227.54,113.67 L255.62,150.78 L283.71,169.33 L311.79,132.22 L339.88,132.22 L367.96,113.67" stroke="#183539" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="59.04" cy="169.33" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="87.12" cy="187.89" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="115.21" cy="206.44" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="143.29" cy="169.33" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="171.38" cy="132.22" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="199.46" cy="95.11" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="227.54" cy="113.67" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="255.62" cy="150.78" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="283.71" cy="169.33" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="311.79" cy="132.22" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="339.88" cy="132.22" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="367.96" cy="113.67" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<path d="M115.21,206.44 L112.21,172.44" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="115.21" cy="206.44" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="112.21" cy="172.44" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="112.21" y="177.04" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M199.46,95.11 L199.46,71.11" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="199.46" cy="95.11" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="199.46" cy="71.11" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="199.46" y="75.71" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M367.96,113.67 L359.96,73.67" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="367.96" cy="113.67" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="359.96" cy="73.67" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="359.96" y="78.27" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">先定区间下限</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">再定上限</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">仍低于零</text>
+</svg>

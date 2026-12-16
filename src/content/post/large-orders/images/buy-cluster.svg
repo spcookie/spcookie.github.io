@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="537" viewBox="0 0 512 358" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">三笔大额主动买入，同一时刻成交</title>
+<desc id="desc">00:53 的三笔大额买入均价约 94,196.29。到 00:55 即使价格确认，目标距离仍小于估计成本。</desc>
+<rect x="0" y="0" width="512" height="358" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">三笔大额主动买入，同一时刻成交</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">2025-01-01 · UTC</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="59" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">00:53:51 的聚合成交（BTC，约）</text>
+<text x="100" y="90" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">94,170.01</text>
+<rect x="116" y="77" width="51.3324" height="16" fill="#087f75" rx="2"/>
+<text x="174.332" y="90" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">1.833</text>
+<text x="100" y="118" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">94,199.99</text>
+<rect x="116" y="105" width="90.2602" height="16" fill="#087f75" rx="2"/>
+<text x="213.26" y="118" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">3.224</text>
+<text x="100" y="146" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">94,200.00</text>
+<rect x="116" y="133" width="274.059" height="16" fill="#087f75" rx="2"/>
+<text x="397.059" y="146" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">9.788</text>
+<path d="M18 165L494 165" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="185" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">00:54 收在 94,260，已过前一分钟高点 94,200</text>
+<text x="19" y="211" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">00:55 按 94,260 试算 · USDT / BTC</text>
+<text x="97" y="248" font-size="13" text-anchor="end" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">目标距离</text>
+<rect x="116" y="235" width="173.291" height="16" fill="#2963a5" rx="2"/>
+<text x="296.291" y="248" font-size="13" text-anchor="start" fill="#2963a5" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">127.42</text>
+<text x="97" y="282" font-size="13" text-anchor="end" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">双边成本</text>
+<rect x="116" y="269" width="282.214" height="16" fill="#bc493c" rx="2"/>
+<text x="405.214" y="282" font-size="13" text-anchor="start" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">207.51</text>
+<path d="M18 319L494 319" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="343" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">成本高出 80.09 USDT / BTC，放弃。</text>
+</svg>

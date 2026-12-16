@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="495" viewBox="0 0 512 330" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">停在第 12 根收盘，先遮住右边</title>
+<desc id="desc">以影线 93 到 111 量回撤。101 进入缺口并穿过 102，但没到 99.84。</desc>
+<rect x="0" y="0" width="512" height="330" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">停在第 12 根收盘，先遮住右边</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">开场图 · 15 分钟</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="32" y="135.8" width="287" height="38.4" rx="0" fill="#dff3ec"/>
+<rect x="32" y="175.74" width="287" height="29.38" rx="0" fill="#e6eefb"/>
+<path d="M32 68.6 L319 68.6" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="329" y="72.6" text-anchor="start" font-size="13" font-weight="500" fill="#183539">推进高点 111</text>
+<path d="M32 135.8 L319 135.8" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="329" y="139.8" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">缺口上沿 104</text>
+<path d="M32 155.0 L319 155.0" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="329" y="159.0" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">中线 102</text>
+<path d="M32 174.2 L319 174.2" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="329" y="178.2" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">缺口下沿 100</text>
+<path d="M32 241.4 L319 241.4" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="329" y="245.4" text-anchor="start" font-size="13" font-weight="500" fill="#183539">起点 93</text>
+<text x="329" y="196.0" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">OTE 96.78–99.84</text>
+<path d="M65 174.2 L65 241.4" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="54.5" y="183.8" width="21" height="19.2" rx="1" fill="#b44336"/>
+<text x="65" y="275" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">9</text>
+<path d="M135 97.4 L135 212.6" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="124.5" y="107.0" width="21" height="96.0" rx="1" fill="#08796e"/>
+<text x="135" y="275" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">10</text>
+<path d="M205 68.6 L205 135.8" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="194.5" y="97.4" width="21" height="9.6" rx="1" fill="#08796e"/>
+<text x="205" y="275" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">11</text>
+<path d="M275 87.8 L275 164.6" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<rect x="264.5" y="97.4" width="21" height="38.4" rx="1" fill="#b44336"/>
+<text x="275" y="275" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">12</text>
+<circle cx="275" cy="164.6" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<path d="M275 168.6 L275 224 L297 224" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="261" y="229" text-anchor="end" font-size="13" font-weight="650" fill="#315a9f">最低 101</text>
+<path d="M16 290 L496 290" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="315" text-anchor="start" font-size="13" font-weight="600" fill="#183539">同一次回撤，缺口中点已到，影线口径的 OTE 未到。</text>
+</svg>

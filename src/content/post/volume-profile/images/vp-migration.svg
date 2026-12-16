@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="534" viewBox="0 0 512 356" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">成交区上移，保护线晚一小时生效</title>
+<desc id="desc">每个方框是已结束的一小时价值区。红色阶梯只从下一小时起生效，22:08 首次触及 94,725。</desc>
+<rect x="0" y="0" width="512" height="356" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">成交区上移，保护线晚一小时生效</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">BTCUSDT · 2025-01-01 UTC</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="17" y="56" width="17" height="12" rx="0" fill="#e6eefb"/>
+<text x="40" y="67" text-anchor="start" font-size="13" font-weight="500" fill="#506366">价值区</text>
+<path d="M121 62 L145 62" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="151" y="67" text-anchor="start" font-size="13" font-weight="500" fill="#506366">POC 档下沿</text>
+<path d="M291 62 L317 62" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="324" y="67" text-anchor="start" font-size="13" font-weight="500" fill="#506366">当时有效的保护线</text>
+<text x="66" y="242.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">94,000</text>
+<path d="M76 238.0 L490 238.0" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="66" y="167.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">94,500</text>
+<path d="M76 163.0 L490 163.0" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="66" y="92.0" text-anchor="end" font-size="13" font-weight="500" fill="#506366">95,000</text>
+<path d="M76 88.0 L490 88.0" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="80" y="223.0" width="42" height="33.75" rx="0" fill="#e6eefb"/>
+<path d="M80 249.25 L122 249.25" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="101" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">17 时</text>
+<rect x="148" y="181.75" width="42" height="30.0" rx="0" fill="#e6eefb"/>
+<path d="M148 196.75 L190 196.75" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="169" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">18 时</text>
+<rect x="216" y="114.25" width="42" height="75.0" rx="0" fill="#e6eefb"/>
+<path d="M216 155.5 L258 155.5" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="237" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">19 时</text>
+<rect x="284" y="110.5" width="42" height="26.25" rx="0" fill="#e6eefb"/>
+<path d="M284 129.25 L326 129.25" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="305" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">20 时</text>
+<rect x="352" y="88.0" width="42" height="37.5" rx="0" fill="#e6eefb"/>
+<path d="M352 103.0 L394 103.0" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<text x="373" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">21 时</text>
+<path d="M271 193.0 L339 193.0" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="305" y="212.0" text-anchor="middle" font-size="13" font-weight="650" fill="#b44336">94,300</text>
+<path d="M339 140.5 L407 140.5" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M339 193.0 L339 140.5" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="373" y="159.5" text-anchor="middle" font-size="13" font-weight="650" fill="#b44336">94,650</text>
+<path d="M407 129.25 L416.07 129.25" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M407 140.5 L407 129.25" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="441" y="148.25" text-anchor="middle" font-size="13" font-weight="650" fill="#b44336">94,725</text>
+<circle cx="416.07" cy="129.25" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="427" y="110" text-anchor="middle" font-size="13" font-weight="650" fill="#b44336">22:08</text>
+<text x="441" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">22 时</text>
+<path d="M16 316 L496 316" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="341" text-anchor="start" font-size="13" font-weight="600" fill="#183539">21 时的最低价 94,687.87 守住了 94,650。到 22 时才改用 94,725。</text>
+</svg>

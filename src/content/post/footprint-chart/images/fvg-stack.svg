@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="522" viewBox="0 0 512 348" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">看跌缺口内，三档卖压怎样连起来？</title>
+<desc id="desc">一根 1 分钟柱中，沿斜线由 Bid 读到高一档的 Ask。三对都超过 3 倍，卖方失衡只画在 81–83。</desc>
+<rect x="0" y="0" width="512" height="348" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">看跌缺口内，三档卖压怎样连起来？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<rect x="18" y="70" width="475" height="182" fill="#fae9e6" rx="2"/>
+<text x="58" y="59" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">价位</text>
+<text x="157" y="59" font-size="13" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">Bid 卖</text>
+<text x="286" y="59" font-size="13" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">Ask 买</text>
+<text x="411" y="59" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">卖方倍数</text>
+<path d="M18 83L492 83" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="36" y="73" width="45" height="20" fill="#fae9e6"/>
+<text x="58" y="88" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">86</text>
+<text x="58" y="114" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">85</text>
+<text x="58" y="140" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">84</text>
+<path d="M18 161L492 161" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="19" y="151" width="473" height="20" fill="#f6d7d3"/>
+<text x="58" y="166" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">83</text>
+<text x="157" y="166" font-size="14" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">60</text>
+<text x="286" y="140" font-size="14" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">15</text>
+<path d="M176 161L267 135" stroke="#506366" stroke-width="1.5"/>
+<text x="411" y="166" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">4 倍</text>
+<text x="58" y="192" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">82</text>
+<text x="157" y="192" font-size="14" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">48</text>
+<text x="286" y="166" font-size="14" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">12</text>
+<path d="M176 187L267 161" stroke="#506366" stroke-width="1.5"/>
+<text x="411" y="192" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">4 倍</text>
+<text x="58" y="218" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">81</text>
+<text x="157" y="218" font-size="14" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">36</text>
+<text x="286" y="192" font-size="14" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">10</text>
+<path d="M176 213L267 187" stroke="#506366" stroke-width="1.5"/>
+<text x="411" y="218" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">3.6 倍</text>
+<path d="M18 239L492 239" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="36" y="229" width="45" height="20" fill="#fae9e6"/>
+<text x="58" y="244" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">80</text>
+<text x="20" y="280" font-size="14" text-anchor="start" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">15 分钟缺口 80–86</text>
+<text x="488" y="280" font-size="14" text-anchor="end" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">1 分钟卖方堆叠 81–83</text>
+<path d="M18 309L494 309" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="333" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">收在 85 仍在缺口内。收破 80 后，再看反抽是否受阻。</text>
+</svg>

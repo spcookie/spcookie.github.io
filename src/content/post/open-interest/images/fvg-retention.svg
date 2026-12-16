@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="552" viewBox="0 0 512 368" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同一次缺口回访，增仓留下了多少？</title>
+<desc id="desc">构造练习。缺口中线 1,015，回访收 1,018。甲剩 450 手增量，保留 75%，乙已低于起点。甲仍需等 5 分钟收过 1,020。</desc>
+<rect x="0" y="0" width="512" height="368" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">同一次缺口回访，增仓留下了多少？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 15 分钟</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">首次回到看涨 FVG</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">收盘 1,018 仍在缺口内</text>
+<rect x="80" y="97" width="412" height="66" rx="0" fill="#eaf1fb"/>
+<path d="M80 97L492 97" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="101" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">1,020</text>
+<path d="M80 163L492 163" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="167" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">1,010</text>
+<path d="M80 130L492 130" stroke="#506366" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="134" text-anchor="end" font-size="13" font-weight="550" fill="#506366">1,015</text>
+<path d="M116 76L211 130" stroke="#183539" stroke-width="2.5"/>
+<path d="M211 130L307 110" stroke="#183539" stroke-width="2.5"/>
+<path d="M307 110L300.27 115.97" stroke="#183539" stroke-width="2.5"/>
+<path d="M307 110L298.44 107.22" stroke="#183539" stroke-width="2.5"/>
+<circle cx="211" cy="130" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="307" cy="110" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="210" y="151" text-anchor="middle" font-size="13" font-weight="500" fill="#183539">回到中线</text>
+<text x="308" y="132" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">收 1,018</text>
+<path d="M308 110L389 79" stroke="#315a9f" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M389 79L383.3 85.97" stroke="#315a9f" stroke-width="2.5"/>
+<path d="M389 79L380.11 77.62" stroke="#315a9f" stroke-width="2.5"/>
+<text x="402" y="82" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">等收过上沿</text>
+<path d="M16 182L496 182" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="204" text-anchor="start" font-size="14" font-weight="650" fill="#183539">相对位移前的 OI 增量（手）</text>
+<text x="496" y="204" text-anchor="end" font-size="13" font-weight="500" fill="#506366">确认时增加 600 手</text>
+<text x="17" y="229" text-anchor="start" font-size="13" font-weight="500" fill="#506366">确认</text>
+<rect x="149" y="216" width="270" height="18" rx="2" fill="#183539"/>
+<text x="427" y="229" text-anchor="start" font-size="13" font-weight="600" fill="#183539">+600</text>
+<text x="17" y="265" text-anchor="start" font-size="13" font-weight="500" fill="#506366">回访甲</text>
+<rect x="149" y="252" width="202.5" height="18" rx="2" fill="#087f75"/>
+<text x="359.5" y="265" text-anchor="start" font-size="13" font-weight="600" fill="#087f75">+450 · 75%</text>
+<text x="17" y="300" text-anchor="start" font-size="13" font-weight="500" fill="#506366">回访乙</text>
+<rect x="104" y="287" width="45" height="18" rx="2" fill="#bc493c"/>
+<text x="157" y="300" text-anchor="start" font-size="13" font-weight="600" fill="#bc493c">−100 · 约 −16.7%</text>
+<path d="M149 211L149 307" stroke="#506366" stroke-width="1"/>
+<path d="M284 210L284 305" stroke="#315a9f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="284" y="321" text-anchor="middle" font-size="13" font-weight="500" fill="#315a9f">保留一半</text>
+<path d="M16 330L496 330" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="354" text-anchor="start" font-size="13" font-weight="600" fill="#183539">甲通过持仓筛选，乙跳过。若 15 分钟收破 1,010，两种情形都取消。</text>
+</svg>

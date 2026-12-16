@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="519" viewBox="0 0 512 346" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">看涨订单块守住了，这笔费用付得起吗？</title>
+<desc id="desc">构造练习。计划以 100,000 买入，保护价 99,500，旧高 101,000。07:55 按 0.16% 估算要付 1.60，超过 1.30 上限。</desc>
+<rect x="0" y="0" width="512" height="346" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">看涨订单块守住了，这笔费用付得起吗？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · USDT</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">回访后 5 分钟收回块顶</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">07:55 信号，08:00 结算</text>
+<text x="78" y="91" text-anchor="end" font-size="13" font-weight="500" fill="#087f75">101,000</text>
+<path d="M86 87L354 87" stroke="#087f75" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="367" y="91" text-anchor="start" font-size="13" font-weight="600" fill="#087f75">目标 · 旧高</text>
+<text x="78" y="171" text-anchor="end" font-size="13" font-weight="500" fill="#183539">100,000</text>
+<path d="M86 167L354 167" stroke="#183539" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="367" y="171" text-anchor="start" font-size="13" font-weight="600" fill="#183539">下一可买价</text>
+<text x="78" y="211" text-anchor="end" font-size="13" font-weight="500" fill="#bc493c">99,500</text>
+<path d="M86 207L354 207" stroke="#bc493c" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="367" y="211" text-anchor="start" font-size="13" font-weight="600" fill="#bc493c">保护价</text>
+<rect x="86" y="175" width="268" height="24" rx="0" fill="#eaf1fb"/>
+<text x="220" y="192" text-anchor="middle" font-size="13" font-weight="600" fill="#315a9f">看涨 OB  99,600–99,900</text>
+<path d="M16 227L496 227" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="249" text-anchor="start" font-size="14" font-weight="650" fill="#183539">若跨过一次结算</text>
+<text x="496" y="249" text-anchor="end" font-size="13" font-weight="500" fill="#506366">目标净得 7.20，预计亏损 7.80</text>
+<text x="16" y="288" text-anchor="start" font-size="13" font-weight="500" fill="#506366">预计支出</text>
+<rect x="104" y="274" width="320" height="18" rx="2" fill="#bc493c"/>
+<text x="432" y="288" text-anchor="start" font-size="13" font-weight="650" fill="#bc493c">1.60</text>
+<path d="M364 258L364 300" stroke="#315a9f" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="356" y="270" text-anchor="end" font-size="13" font-weight="600" fill="#315a9f">上限 1.30</text>
+<path d="M16 308L496 308" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="332" text-anchor="start" font-size="13" font-weight="600" fill="#183539">费率预估 +0.16%，超过预算上限 +0.13%。这次跳过，结算后重新估价。</text>
+</svg>

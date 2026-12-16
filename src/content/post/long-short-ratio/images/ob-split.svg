@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="534" viewBox="0 0 512 356" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">账户筛选和订单块失守，分开判断</title>
+<desc id="desc">构造练习。净多账户占比由 47.37% 降至 42.86%，账户比由 0.90 变成 0.75。价格仍须收复块顶且 5 分钟收过回调小高点。15 分钟收破 49,600 取消。</desc>
+<rect x="0" y="0" width="512" height="356" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">账户筛选和订单块失守，分开判断</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 首次回访</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">回访前已收到的全体账户统计</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">左侧净多，右侧净空</text>
+<text x="76" y="92" text-anchor="end" font-size="14" font-weight="620" fill="#183539">0.90</text>
+<rect x="88" y="76" width="189.48" height="22" rx="0" fill="#087f75"/>
+<rect x="277.48" y="76" width="210.52" height="22" rx="0" fill="#183539"/>
+<text x="182.74" y="92" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">47.37%</text>
+<text x="388" y="92" text-anchor="middle" font-size="13" font-weight="500" fill="#ffffff">净空占多数</text>
+<text x="76" y="128" text-anchor="end" font-size="14" font-weight="620" fill="#183539">0.75</text>
+<rect x="88" y="112" width="171.44" height="22" rx="0" fill="#087f75"/>
+<rect x="259.44" y="112" width="228.56" height="22" rx="0" fill="#183539"/>
+<text x="173.72" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">42.86%</text>
+<text x="388" y="128" text-anchor="middle" font-size="13" font-weight="500" fill="#ffffff">净空占多数</text>
+<path d="M288 71L288 141" stroke="#315a9f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M16 151L496 151" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="174" text-anchor="start" font-size="14" font-weight="650" fill="#183539">看涨订单块（OB）</text>
+<text x="496" y="174" text-anchor="end" font-size="13" font-weight="500" fill="#506366">虚线为后续确认或失效条件</text>
+<rect x="80" y="214" width="412" height="53" rx="0" fill="#e7f5f1"/>
+<path d="M80 214L492 214" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="218" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">49,900</text>
+<path d="M80 267L492 267" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="271" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">49,600</text>
+<path d="M108 187L198 242" stroke="#183539" stroke-width="2.5"/>
+<path d="M198 242L189 241.74" stroke="#183539" stroke-width="2.5"/>
+<path d="M198 242L193.67 234.11" stroke="#183539" stroke-width="2.5"/>
+<circle cx="198" cy="242" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<path d="M198 242L295 193" stroke="#087f75" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M295 193L290.04 200.51" stroke="#087f75" stroke-width="2.5"/>
+<path d="M295 193L286.01 192.53" stroke="#087f75" stroke-width="2.5"/>
+<text x="310" y="198" text-anchor="start" font-size="13" font-weight="600" fill="#087f75">收复块顶，再看小高点</text>
+<path d="M198 242L295 291" stroke="#bc493c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M295 291L286.01 291.47" stroke="#bc493c" stroke-width="2.5"/>
+<path d="M295 291L290.04 283.49" stroke="#bc493c" stroke-width="2.5"/>
+<text x="310" y="295" text-anchor="start" font-size="13" font-weight="600" fill="#bc493c">15 分钟收破，取消</text>
+<path d="M16 318L496 318" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="342" text-anchor="start" font-size="13" font-weight="600" fill="#183539">0.90 升至 1.10 属于筛选未过。即使比值降至 0.75，收破块底也要取消。</text>
+</svg>

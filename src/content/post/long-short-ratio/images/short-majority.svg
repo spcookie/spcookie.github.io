@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="579" viewBox="0 0 512 386" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">收盘价逐次抬高，账户比却逐次降低</title>
+<desc id="desc">构造练习。05:00 至 07:00 收盘从 99,250 升至 100,400，全体账户比从 0.95 降到 0.78。07:01 买入。10:00 比值为 1.03，10:01 卖出。</desc>
+<rect x="0" y="0" width="512" height="386" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">收盘价逐次抬高，账户比却逐次降低</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 小时线 · UTC</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续收盘价（USDT）</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">07:01 卖一 100,420</text>
+<path d="M83 117L489 117" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="121" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">100,000</text>
+<path d="M94 169.5L168 131" stroke="#183539" stroke-width="2.4"/>
+<path d="M168 131L242 89" stroke="#183539" stroke-width="2.4"/>
+<circle cx="94" cy="169.5" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="168" cy="131" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="242" cy="89" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="94" y="157.5" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">99,250</text>
+<text x="168" y="152" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">99,800</text>
+<text x="242" y="79" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,400</text>
+<text x="301" y="150" text-anchor="start" font-size="13" font-weight="500" fill="#506366">持仓期间价格仍高于前高</text>
+<path d="M16 185L496 185" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="207" text-anchor="start" font-size="14" font-weight="650" fill="#183539">全体持仓账户多空比</text>
+<text x="496" y="207" text-anchor="end" font-size="13" font-weight="500" fill="#506366">0.80 筛选入场，回到 1 退出</text>
+<path d="M83 245L489 245" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="249" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">1.00</text>
+<path d="M83 295L489 295" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="299" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">0.80</text>
+<path d="M94 257.5L168 275" stroke="#087f75" stroke-width="2.4"/>
+<path d="M168 275L242 300" stroke="#087f75" stroke-width="2.4"/>
+<path d="M242 300L316 280" stroke="#087f75" stroke-width="2.4"/>
+<path d="M316 280L390 255" stroke="#087f75" stroke-width="2.4"/>
+<path d="M390 255L464 237.5" stroke="#087f75" stroke-width="2.4"/>
+<circle cx="94" cy="257.5" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="168" cy="275" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="242" cy="300" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="316" cy="280" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="390" cy="255" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="464" cy="237.5" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="94" y="277.5" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0.95</text>
+<text x="168" y="265" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0.88</text>
+<text x="242" y="319" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0.78</text>
+<text x="316" y="269" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0.86</text>
+<text x="390" y="274" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">0.96</text>
+<text x="464" y="226.5" text-anchor="middle" font-size="13" font-weight="620" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1.03</text>
+<text x="94" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">05:00</text>
+<text x="168" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">06:00</text>
+<text x="242" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">07:00</text>
+<text x="316" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">08:00</text>
+<text x="390" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">09:00</text>
+<text x="464" y="341" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">10:00</text>
+<path d="M16 348L496 348" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="372" text-anchor="start" font-size="13" font-weight="600" fill="#183539">收盘过 100,000 且账户比降至 0.78 才参与。10:01 按 101,220 卖出。</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="531" viewBox="0 0 512 354" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">看跌订单块，反弹买回了几成？</title>
+<desc id="desc">从 +80 降至 −120，净主动卖出 200 手。回访读数 −60 代表抵消 30%，若到 +100 则抵消 110%。</desc>
+<rect x="0" y="0" width="512" height="354" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">看跌订单块，反弹买回了几成？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<rect x="80" y="74" width="140" height="33" fill="#fae9e6"/>
+<path d="M80 74L220 74" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="72" y="79" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">636</text>
+<path d="M80 107L220 107" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="72" y="112" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">630</text>
+<text x="19" y="57" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">价格</text>
+<text x="151" y="96" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">看跌 OB</text>
+<circle cx="150" cy="217" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<path d="M150 212L150 152" stroke="#506366" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M150 152L145 159" stroke="#506366" stroke-width="1.5"/>
+<path d="M150 152L155 159" stroke="#506366" stroke-width="1.5"/>
+<text x="150" y="238" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">推动到 610</text>
+<text x="150" y="131" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">离块后反弹回访</text>
+<path d="M236 54L236 256" stroke="#d7e2e3" stroke-width="1"/>
+<text x="338" y="57" font-size="13" text-anchor="start" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">CVD · 手</text>
+<path d="M352 219L446 178" stroke="#087f75" stroke-width="2"/>
+<path d="M352 219L446 66" stroke="#bc493c" stroke-width="1.8" stroke-dasharray="5 4"/>
+<path d="M275 80L352 219" stroke="#183539" stroke-width="2"/>
+<circle cx="275" cy="80" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="275" y="70" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">+80</text>
+<circle cx="352" cy="219" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="334" y="240" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">−120</text>
+<circle cx="446" cy="66" r="4" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="446" y="56" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">+100</text>
+<circle cx="446" cy="178" r="4" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="446" y="168" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">−60</text>
+<text x="275" y="261" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">A</text>
+<text x="352" y="261" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">B</text>
+<text x="446" y="261" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">回访 C</text>
+<path d="M18 271L494 271" stroke="#d7e2e3" stroke-width="1"/>
+<text x="20" y="296" font-size="14" text-anchor="start" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">回到 −60　抵消 30%</text>
+<text x="276" y="296" font-size="14" text-anchor="start" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">回到 +100　抵消 110%，跳过</text>
+<path d="M18 315L494 315" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="339" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">前者还需收回 630 以下，且 CVD 再低于 −60。</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="04　季度交界后，谁跌破了旧低？。两市场各自的日线低点减去各自旧低，横轴按同一交易日对齐。甲跌破旧低，乙未破。季节性和近六个月持仓还需另查。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>04　季度交界后，谁跌破了旧低？</title>
+<desc>两市场各自的日线低点减去各自旧低，横轴按同一交易日对齐。甲跌破旧低，乙未破。季节性和近六个月持仓还需另查。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">04　季度交界后，谁跌破了旧低？</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">日低减各自旧低 · 练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,225 L382,225" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="229.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">-4</text>
+<path d="M45,173.62 L382,173.62" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="178.12" fill="#506366" font-size="13" font-weight="450" text-anchor="end">0</text>
+<path d="M45,122.23 L382,122.23" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="126.73" fill="#506366" font-size="13" font-weight="450" text-anchor="end">4</text>
+<path d="M45,70.85 L382,70.85" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="75.35" fill="#506366" font-size="13" font-weight="450" text-anchor="end">8</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="73.08" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">前 2 日</text>
+<text x="129.25" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">前 1 日</text>
+<text x="185.42" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">季末</text>
+<text x="241.58" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">季初</text>
+<text x="297.75" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 2 日</text>
+<text x="353.92" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 3 日</text>
+<path d="M45,173.62 L382,173.62" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,173.62 L392,173.62" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="178.12" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">各自旧低</text>
+<path d="M213.5,50 L213.5,230" stroke="#506366" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="220.5" y="63" fill="#506366" font-size="13" font-weight="550" text-anchor="start">新季度</text>
+<path d="M73.08,96.54 L129.25,122.23 L185.42,135.08 L241.58,160.77 L297.75,199.31 L353.92,147.92" stroke="#bc493c" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="73.08" cy="96.54" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="129.25" cy="122.23" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="185.42" cy="135.08" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="241.58" cy="160.77" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="297.75" cy="199.31" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="353.92" cy="147.92" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<path d="M73.08,70.85 L129.25,109.38 L185.42,122.23 L241.58,135.08 L297.75,160.77 L353.92,109.38" stroke="#087f75" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="73.08" cy="70.85" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="129.25" cy="109.38" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="185.42" cy="122.23" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="241.58" cy="135.08" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="297.75" cy="160.77" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="353.92" cy="109.38" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<path d="M382,147.92 L392,147.92" stroke="#bc493c" stroke-width="1.2"/>
+<text x="397" y="152.42" fill="#bc493c" font-size="13.5" font-weight="580" text-anchor="start">甲  +2 点</text>
+<path d="M382,109.38 L392,109.38" stroke="#087f75" stroke-width="1.2"/>
+<text x="397" y="113.88" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">乙  +5 点</text>
+<path d="M297.75,199.31 L272.75,211.31" stroke="#bc493c" stroke-width="1.25"/>
+<circle cx="297.75" cy="199.31" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="272.75" cy="211.31" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="272.75" y="215.91" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M297.75,160.77 L297.75,128.77" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="297.75" cy="160.77" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="297.75" cy="128.77" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="297.75" y="133.37" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M353.92,147.92 L362.92,191.92" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="353.92" cy="147.92" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="362.92" cy="191.92" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="362.92" y="196.52" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">甲跌破 2 点</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">乙仍高 1 点</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">甲回到旧低上方</text>
+</svg>

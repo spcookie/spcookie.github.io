@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="519" viewBox="0 0 512 346" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">买量继续增加，涨幅缩到原来的六分之一</title>
+<desc id="desc">第二根每 BTC 正差只推高 2 USDT。等下一根 Delta 转负并收破 100,550，才检查卖空条件。</desc>
+<rect x="0" y="0" width="512" height="346" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">买量继续增加，涨幅缩到原来的六分之一</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="59" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">收盘价 · USDT</text>
+<path d="M91 108L489 108" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="113" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,550</text>
+<path d="M216 56L483 56" stroke="#bc493c" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="208" y="61" font-size="13" text-anchor="end" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,810</text>
+<path d="M131 98L272 78" stroke="#183539" stroke-width="2"/>
+<path d="M272 78L412 120" stroke="#183539" stroke-width="2"/>
+<circle cx="131" cy="98" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="131" y="86" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,600</text>
+<circle cx="272" cy="78" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="272" y="99" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,700</text>
+<circle cx="412" cy="120" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="412" y="140" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,490</text>
+<text x="478" y="50" font-size="13" text-anchor="end" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">第二根高点</text>
+<path d="M18 154L494 154" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="176" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta · BTC</text>
+<rect x="114.5" y="190" width="33" height="44" fill="#087f75" rx="2"/>
+<text x="131" y="184" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">+40</text>
+<rect x="255.5" y="179" width="33" height="55" fill="#087f75" rx="2"/>
+<text x="272" y="173" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">+50</text>
+<rect x="395.5" y="234" width="33" height="19.8" fill="#bc493c" rx="2"/>
+<text x="412" y="269.8" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">−18</text>
+<path d="M90 234L480 234" stroke="#d7e2e3" stroke-width="1"/>
+<text x="131" y="295" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">涨 600</text>
+<text x="272" y="295" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">涨 100</text>
+<text x="412" y="295" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">跌破前低</text>
+<path d="M18 307L494 307" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="331" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">只看第三根。若收在 100,620，即使转负也不通过。</text>
+</svg>

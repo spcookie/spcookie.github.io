@@ -33,8 +33,8 @@
 <circle cx="471.2" cy="81" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
 <path d="M173.6 186 V219 L185 231 H196" fill="none" stroke="#9c481d" stroke-width="1.5"/>
 <circle cx="173.6" cy="186" r="5" fill="#b44d15" stroke="white" stroke-width="1.5"/>
-<text x="201" y="236" font-size="14" font-weight="600" fill="#9c481d">P = −0.03%</text>
+<text x="201" y="236" font-size="14" font-weight="600" fill="#9c481d">平均溢价 −0.03%</text>
 <text x="248" y="128" font-size="16" text-anchor="middle" font-weight="640" fill="#057366">平均溢价在变</text>
 <text x="248" y="153" font-size="16" text-anchor="middle" font-weight="640" fill="#057366">费率维持 +0.01%</text>
-<text x="490" y="326" font-size="15" text-anchor="end" font-weight="550" fill="#183539">平均溢价指数 P（%）</text>
+<text x="490" y="326" font-size="15" text-anchor="end" font-weight="550" fill="#183539">平均溢价指数（%）</text>
 </svg>

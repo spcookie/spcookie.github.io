@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="702" viewBox="0 0 512 468" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
 <title id="title">回落后，价格和买量是否同步？</title>
-<desc id="desc">15 分钟 · UTC 开盘时刻。指标为日内 CVD（BTC）。06:15 收 93654.5，指标 137.01740。06:30 收 93720，指标 195.94698。06:45 收 93757.58，指标 210.54720。07:00 收 93685.25，指标 206.04319。07:15 收 93786.03，指标 214.71333。07:30 收 93741.15，指标 208.22728。07:45 收 93684.1，指标 153.39152。08:00 收 93746.39，指标 162.29354。同步 07:15 柱两项同时收过前峰，07:30 开盘买。。分歧 07:45 柱仅买量跌破中线，08:00 开盘退出。</desc>
+<desc id="desc">15 分钟 · UTC 开盘时刻。指标为日内 CVD（BTC）。06:15 收 93654.5，CVD 137.02。06:30 收 93720，CVD 195.95。06:45 收 93757.58，CVD 210.55。07:00 收 93685.25，CVD 206.04。07:15 收 93786.03，CVD 214.71。07:30 收 93741.15，CVD 208.23。07:45 收 93684.1，CVD 153.39。08:00 收 93746.39，CVD 162.29。同步 07:15 柱两项同时收过前峰，07:30 开盘买。分歧 07:45 柱仅买量跌破中线，08:00 开盘退出。</desc>
 <rect width="512" height="468" fill="#ffffff"/>
 <text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">回落后，价格和买量是否同步？</text>
 <text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">15 分钟 · UTC 开盘时刻</text>
 <path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
 <text x="15" y="65" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">收盘价（USDT）</text>
-<text x="496" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">价格中线 93,680.395</text>
+<text x="496" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">价格中线约 93,680.40</text>
 <rect x="284.243" y="82" width="41.229" height="103" rx="3" fill="#e6f5f0"/>
 <rect x="395.671" y="82" width="41.229" height="103" rx="3" fill="#fff3e2"/>
 <path d="M64 185L494 185" stroke="#dde7e7" stroke-width="1"/>
@@ -32,7 +32,7 @@
 <circle cx="416.286" cy="156.611" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
 <circle cx="472" cy="116.511" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
 <text x="15" y="224" font-size="14" fill="#057366" font-weight="640" text-anchor="start">日内 CVD（BTC）</text>
-<text x="496" y="224" font-size="13" fill="#506366" font-weight="500" text-anchor="end">买量中线 171.13724</text>
+<text x="496" y="224" font-size="13" fill="#506366" font-weight="500" text-anchor="end">买量中线约 171.14</text>
 <rect x="284.243" y="241" width="41.229" height="105" rx="3" fill="#e6f5f0"/>
 <rect x="395.671" y="241" width="41.229" height="105" rx="3" fill="#fff3e2"/>
 <path d="M64 346L494 346" stroke="#dde7e7" stroke-width="1"/>

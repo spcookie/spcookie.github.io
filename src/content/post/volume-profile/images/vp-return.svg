@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="462" viewBox="0 0 512 308" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">两次收回之后，比较两种报价</title>
+<desc id="desc">确认线相同。下一根报价 102 时有空间，跳到 107 时目标已太近。</desc>
+<rect x="0" y="0" width="512" height="308" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">两次收回之后，比较两种报价</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">5 分钟 · 构造行情</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="28" y="65.0" width="310" height="133.33" rx="0" fill="#dff3ec"/>
+<path d="M28 65.0 L338 65.0" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="348" y="69.0" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">目标 110 · POC</text>
+<path d="M28 198.33 L338 198.33" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="348" y="202.33" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">下沿 100</text>
+<path d="M28 211.67 L338 211.67" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M338 211.67 L350 226 L357 226" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="363" y="230" text-anchor="start" font-size="13" font-weight="500" fill="#b44336">保护 99</text>
+<path d="M54 225.0 L137 185.0 L213 171.67" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="54" y="254" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">开盘</text>
+<circle cx="54" cy="225.0" r="4.5" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="137" y="254" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">收回 ①</text>
+<circle cx="137" cy="185.0" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="137" y="171.0" text-anchor="middle" font-size="13" font-weight="650" fill="#08796e">101</text>
+<text x="213" y="254" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">收回 ②</text>
+<circle cx="213" cy="171.67" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="213" y="157.67" text-anchor="middle" font-size="13" font-weight="650" fill="#08796e">102</text>
+<text x="310" y="254" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">下根报价</text>
+<circle cx="310" cy="171.67" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="310" y="160.67" text-anchor="middle" font-size="13" font-weight="650" fill="#08796e">102</text>
+<text x="67" y="230.0" text-anchor="start" font-size="14" font-weight="500" fill="#183539">98</text>
+<path d="M213 171.67 L310 171.67" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M213 171.67 L310 105.0" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="310" cy="105.0" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="310" y="95.0" text-anchor="middle" font-size="14" font-weight="500" fill="#b44336">107</text>
+<text x="356" y="109.0" text-anchor="start" font-size="13" font-weight="500" fill="#b44336">跳过 · 上 3 下 8</text>
+<text x="356" y="175.67" text-anchor="start" font-size="13" font-weight="500" fill="#08796e">通过 · 上 8 下 3</text>
+<path d="M16 268 L496 268" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="293" text-anchor="start" font-size="13" font-weight="600" fill="#183539">先比目标与保护线的距离，再扣两边成本。两条虚线代表两种报价。</text>
+</svg>

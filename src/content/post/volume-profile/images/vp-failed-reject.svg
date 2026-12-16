@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="432" viewBox="0 0 512 288" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">三根都留在 206 上方，撤销反弹做空计划</title>
+<desc id="desc">触及 208 之后，三根收盘都没回到 206 下方。示意成交峰在缺口上半部。</desc>
+<rect x="0" y="0" width="512" height="288" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">三根都留在 206 上方，撤销反弹做空计划</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">5 分钟 · 构造反例</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="60" y="87.0" width="430" height="108.0" rx="0" fill="#fbe9e5"/>
+<text x="50" y="200.0" text-anchor="end" font-size="14" font-weight="500" fill="#506366">206</text>
+<path d="M60 195.0 L490 195.0" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="50" y="146.0" text-anchor="end" font-size="14" font-weight="500" fill="#506366">208</text>
+<path d="M60 141.0 L490 141.0" fill="none" stroke="#cba49b" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="50" y="92.0" text-anchor="end" font-size="14" font-weight="500" fill="#506366">210</text>
+<path d="M60 87.0 L490 87.0" fill="none" stroke="#cba49b" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="98" cy="146.4" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="98" y="136.4" text-anchor="middle" font-size="13" font-weight="500" fill="#b44336">收</text>
+<text x="98" y="229" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第 1 根</text>
+<circle cx="165" cy="124.8" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="165" y="114.8" text-anchor="middle" font-size="13" font-weight="500" fill="#b44336">收</text>
+<text x="165" y="229" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第 2 根</text>
+<circle cx="232" cy="111.3" r="4.5" fill="#b44336" stroke="white" stroke-width="1.4"/>
+<text x="232" y="101.3" text-anchor="middle" font-size="13" font-weight="500" fill="#b44336">收</text>
+<text x="232" y="229" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第 3 根</text>
+<path d="M288 61 L288 224" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="301" y="183.25" width="14" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="169.75" width="28" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="156.25" width="44" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="142.75" width="35" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="129.25" width="80" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="115.75" width="145" height="10" rx="1" fill="#9d581d"/>
+<rect x="301" y="102.25" width="64" height="10" rx="1" fill="#bba79e"/>
+<rect x="301" y="88.75" width="20" height="10" rx="1" fill="#bba79e"/>
+<text x="309" y="72" text-anchor="start" font-size="13" font-weight="500" fill="#506366">三根合并成交量</text>
+<text x="451" y="124.75" text-anchor="start" font-size="13" font-weight="500" fill="#9d581d">峰</text>
+<path d="M16 248 L496 248" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="273" text-anchor="start" font-size="13" font-weight="600" fill="#183539">即使旧 VAH 仍在 208，三个收盘都没确认卖压。柱长仅示相对大小。</text>
+</svg>

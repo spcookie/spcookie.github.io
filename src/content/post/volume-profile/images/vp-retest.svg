@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="504" viewBox="0 0 512 336" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">旧上沿 100，第一次回踩守住了吗？</title>
+<desc id="desc">先用三根收完的柱固定成交峰，再检查第四根低点和收盘，最后看第五根报价。</desc>
+<rect x="0" y="0" width="512" height="336" rx="0" fill="#ffffff"/>
+<text x="16" y="28" text-anchor="start" font-size="16" font-weight="650" fill="#183539">旧上沿 100，第一次回踩守住了吗？</text>
+<text x="496" y="28" text-anchor="end" font-size="13" font-weight="500" fill="#506366">5 分钟 · 构造行情</text>
+<path d="M16 42 L496 42" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<rect x="22" y="76.55" width="325" height="43.86" rx="0" fill="#e6eefb"/>
+<rect x="22" y="208.14" width="325" height="43.86" rx="0" fill="#f2f6f6"/>
+<path d="M22 76.55 L347 76.55" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="357" y="80.55" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">100.75</text>
+<path d="M22 120.41 L347 120.41" fill="none" stroke="#315a9f" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="357" y="124.41" text-anchor="start" font-size="13" font-weight="500" fill="#315a9f">100.50</text>
+<text x="357" y="102.48" text-anchor="start" font-size="13" font-weight="650" fill="#315a9f">新 POC 档</text>
+<path d="M22 164.27 L347 164.27" fill="none" stroke="#9d581d" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="357" y="168.27" text-anchor="start" font-size="13" font-weight="500" fill="#9d581d">门槛 100.25</text>
+<path d="M22 208.14 L347 208.14" fill="none" stroke="#183539" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="357" y="212.14" text-anchor="start" font-size="13" font-weight="500" fill="#183539">旧上沿 100</text>
+<path d="M22 252.0 L347 252.0" fill="none" stroke="#b44336" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="357" y="256.0" text-anchor="start" font-size="13" font-weight="500" fill="#b44336">保护 99.75</text>
+<path d="M196 55 L196 255" fill="none" stroke="#506366" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" stroke-dasharray="2 5"/>
+<circle cx="46" cy="243.23" r="4.5" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="46" y="224.23" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">99.80</text>
+<text x="46" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">开盘</text>
+<circle cx="106" cy="141.46" r="4.5" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="106" y="132.46" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">100.38</text>
+<text x="106" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">② 收</text>
+<circle cx="170" cy="97.6" r="4.5" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="170" y="114.6" text-anchor="middle" font-size="13" font-weight="600" fill="#183539">100.63</text>
+<text x="170" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">③ 收</text>
+<circle cx="237" cy="192.35" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="223" y="181.35" text-anchor="middle" font-size="13" font-weight="600" fill="#08796e">100.09</text>
+<text x="237" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">④ 低</text>
+<circle cx="279" cy="162.52" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="279" y="149.52" text-anchor="middle" font-size="13" font-weight="600" fill="#08796e">100.26</text>
+<text x="279" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">④ 收</text>
+<circle cx="334" cy="155.5" r="4.5" fill="#08796e" stroke="white" stroke-width="1.4"/>
+<text x="334" y="145.5" text-anchor="middle" font-size="13" font-weight="600" fill="#08796e">100.30</text>
+<text x="334" y="279" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">⑤ 开</text>
+<path d="M243 189.35 L273 165.52" fill="none" stroke="#08796e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M16 296 L496 296" fill="none" stroke="#dce7e8" stroke-linejoin="round" stroke-linecap="round" stroke-width="1"/>
+<text x="16" y="321" text-anchor="start" font-size="13" font-weight="600" fill="#183539">④ 低点没破 100，收盘重回 100.25 上方。⑤ 才能按报价算成本。</text>
+</svg>

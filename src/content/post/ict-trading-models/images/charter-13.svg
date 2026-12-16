@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="13　到达缺口上沿，还要到中点吗？。同一组第 9 至 11 根 K 线确认 100 到 104 的缺口。回放甲假设第 12 根最低 103，乙沿用原图最低 101。两条竖线只示意从开盘到最低的距离。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>13　到达缺口上沿，还要到中点吗？</title>
+<desc>同一组第 9 至 11 根 K 线确认 100 到 104 的缺口。回放甲假设第 12 根最低 103，乙沿用原图最低 101。两条竖线只示意从开盘到最低的距离。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">13　到达缺口上沿，还要到中点吗？</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">同一次反转 · 两种回放</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,204.96 L375,204.96" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="209.46" fill="#506366" font-size="13" font-weight="450" text-anchor="end">93</text>
+<path d="M45,164.88 L375,164.88" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="169.38" fill="#506366" font-size="13" font-weight="450" text-anchor="end">99</text>
+<path d="M45,124.8 L375,124.8" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="129.3" fill="#506366" font-size="13" font-weight="450" text-anchor="end">105</text>
+<path d="M45,84.72 L375,84.72" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="89.22" fill="#506366" font-size="13" font-weight="450" text-anchor="end">111</text>
+<path d="M45,234 L375,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="78" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 9 根</text>
+<text x="144" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 10 根</text>
+<text x="210" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">第 11 根</text>
+<text x="276" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">甲 · 103</text>
+<text x="342" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">乙 · 101</text>
+<path d="M45,124.8 L375,124.8" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M375,124.8 L385,110.8" stroke="#315a9f" stroke-width="1.2"/>
+<text x="390" y="115.3" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">内部高 105</text>
+<rect x="243" y="131.48" width="132" height="26.72" fill="#087f75" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M243,131.48 L375,131.48" stroke="#087f75" stroke-width="1.1"/>
+<path d="M243,158.2 L375,158.2" stroke="#087f75" stroke-width="1.1"/>
+<path d="M375,131.48 L385,131.48" stroke="#087f75" stroke-width="1.2"/>
+<text x="390" y="135.98" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">上沿 104</text>
+<path d="M243,144.84 L375,144.84" stroke="#945820" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M375,144.84 L385,153.84" stroke="#945820" stroke-width="1.2"/>
+<text x="390" y="158.34" fill="#945820" font-size="13.5" font-weight="580" text-anchor="start">双重中点 102</text>
+<path d="M375,158.2 L385,176.2" stroke="#087f75" stroke-width="1.2"/>
+<text x="390" y="180.7" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">下沿 100</text>
+<g><title>第 1 根　开 99　高 100　低 93　收 97</title>
+<path d="M78,158.2 L78,204.96" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="68.5" y="164.88" width="19" height="13.36" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 2 根　开 97　高 108　低 96　收 107</title>
+<path d="M144,104.76 L144,184.92" stroke="#087f75" stroke-width="1.65"/>
+<rect x="134.5" y="111.44" width="19" height="66.8" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 3 根　开 107　高 111　低 104　收 108</title>
+<path d="M210,84.72 L210,131.48" stroke="#087f75" stroke-width="1.65"/>
+<rect x="200.5" y="104.76" width="19" height="6.68" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<path d="M276,104.76 L276,138.16" stroke="#bc493c" stroke-width="2.4"/>
+<circle cx="276" cy="104.76" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<path d="M342,104.76 L342,151.52" stroke="#087f75" stroke-width="2.4"/>
+<circle cx="342" cy="104.76" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<path d="M210,131.48 L233,107.48" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="210" cy="131.48" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="233" cy="107.48" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="233" y="112.08" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M276,138.16 L271,180.16" stroke="#bc493c" stroke-width="1.25"/>
+<circle cx="276" cy="138.16" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="271" cy="180.16" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="271" y="184.76" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M342,151.52 L342,187.52" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="342" cy="151.52" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="342" cy="187.52" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="342" y="192.12" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">第 11 根收完</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">甲只过上沿</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">乙已过中点</text>
+</svg>

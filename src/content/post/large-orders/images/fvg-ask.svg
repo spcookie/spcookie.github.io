@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="519" viewBox="0 0 512 346" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">1,285 处的卖墙，成交后还在吗？</title>
+<desc id="desc">同样从 100 手开始。第一种补入 90 手，两次成交后还剩 50 手。第二种全部成交，若买一站稳 1,285，先暂停做空。</desc>
+<rect x="0" y="0" width="512" height="346" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">1,285 处的卖墙，成交后还在吗？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="58" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">看跌 FVG 1,280–1,290 · 中线卖一可见手数</text>
+<path d="M80 95L196 199" stroke="#bc493c" stroke-width="2"/>
+<path d="M196 199L312 82" stroke="#bc493c" stroke-width="2"/>
+<path d="M312 82L428 160" stroke="#bc493c" stroke-width="2"/>
+<circle cx="80" cy="95" r="4.6" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="80" y="85" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100</text>
+<circle cx="196" cy="199" r="4.6" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="196" y="189" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">20</text>
+<circle cx="312" cy="82" r="4.6" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="312" y="72" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">110</text>
+<circle cx="428" cy="160" r="4.6" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="428" y="150" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">50</text>
+<path d="M80 101L80 225" stroke="#d7e2e3" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M196 205L196 225" stroke="#d7e2e3" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M312 88L312 225" stroke="#d7e2e3" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M428 166L428 225" stroke="#d7e2e3" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M25 225L487 225" stroke="#d7e2e3" stroke-width="1"/>
+<text x="80" y="245" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">初始</text>
+<text x="196" y="245" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">买走 80</text>
+<text x="312" y="245" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">补入 90</text>
+<text x="428" y="245" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">又买走 60</text>
+<path d="M18 258L494 258" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="286" font-size="14" text-anchor="start" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">若 100 手全成交，买一站稳 1,285，就暂停做空。</text>
+<path d="M18 307L494 307" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="331" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">仍剩 50 手时，等卖一下移且 5 分钟收破 1,280 再评估。</text>
+</svg>

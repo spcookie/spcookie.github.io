@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="507" viewBox="0 0 512 338" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">反弹触及缺口中线，先等收盘</title>
+<desc id="desc">构造练习。看跌缺口为 101,400 至 102,000。反弹触及 101,700 后，5 分钟收回下沿下方才观察。15 分钟收过上沿取消。即使费率为正，也不预记收入。</desc>
+<rect x="0" y="0" width="512" height="338" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">反弹触及缺口中线，先等收盘</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 价格路径示意</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">15 分钟看跌 FVG</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">虚线为两种后续条件</text>
+<rect x="80" y="110" width="412" height="94" rx="0" fill="#eaf1fb"/>
+<path d="M80 110L492 110" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="114" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">102,000</text>
+<path d="M80 204L492 204" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="208" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">101,400</text>
+<path d="M80 157L492 157" stroke="#506366" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="161" text-anchor="end" font-size="13" font-weight="550" fill="#506366">101,700</text>
+<path d="M102 249L202 157" stroke="#183539" stroke-width="2.5"/>
+<path d="M202 157L199.28 165.58" stroke="#183539" stroke-width="2.5"/>
+<path d="M202 157L193.22 159" stroke="#183539" stroke-width="2.5"/>
+<circle cx="202" cy="157" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="106" y="140" text-anchor="start" font-size="13" font-weight="600" fill="#183539">回到中线</text>
+<path d="M202 157L296 88" stroke="#bc493c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M296 88L292.35 96.23" stroke="#bc493c" stroke-width="2.5"/>
+<path d="M296 88L287.06 89.02" stroke="#bc493c" stroke-width="2.5"/>
+<text x="305" y="92" text-anchor="start" font-size="13" font-weight="600" fill="#bc493c">15 分钟收过上沿，取消</text>
+<path d="M202 157L296 233" stroke="#087f75" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M296 233L287.11 231.57" stroke="#087f75" stroke-width="2.5"/>
+<path d="M296 233L292.74 224.61" stroke="#087f75" stroke-width="2.5"/>
+<text x="305" y="238" text-anchor="start" font-size="13" font-weight="600" fill="#087f75">5 分钟收回下方，才观察</text>
+<text x="82" y="281" text-anchor="start" font-size="14" font-weight="500" fill="#506366">保护放在 102,000 上方，先看下方旧低。</text>
+<path d="M16 300L496 300" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="324" text-anchor="start" font-size="13" font-weight="600" fill="#183539">未确认收款时，正费率收入先记零。跨负费率结算要预算空头支出。</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="09:57 和 10:05 各在哪些窗口？。09:57 同属开盘区间和 Macro。10:05 同属 Macro 和上午银弹。" viewBox="0 0 512 284" width="768" height="426" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>09:57 和 10:05 各在哪些窗口？</title>
+<desc>09:57 同属开盘区间和 Macro。10:05 同属 Macro 和上午银弹。</desc>
+<rect x="0" y="0" width="512" height="284" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">09:57 和 10:05 各在哪些窗口？</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">纽约时间 · 分钟柱开盘标签</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<text x="16" y="101" fill="#506366" font-size="14" font-weight="600" text-anchor="start">开盘区间</text>
+<path d="M102,96 L473,96" stroke="#dce7e6" stroke-width="1.25"/>
+<rect x="102" y="87" width="123.6" height="18" fill="#506366" fill-opacity="0.2" stroke="#506366" rx="3"/>
+<text x="16" y="155" fill="#315a9f" font-size="14" font-weight="600" text-anchor="start">Macro</text>
+<path d="M102,150 L473,150" stroke="#dce7e6" stroke-width="1.25"/>
+<rect x="184.4" y="141" width="82.4" height="18" fill="#315a9f" fill-opacity="0.2" stroke="#315a9f" rx="3"/>
+<text x="16" y="209" fill="#087f75" font-size="14" font-weight="600" text-anchor="start">上午银弹</text>
+<path d="M102,204 L473,204" stroke="#dce7e6" stroke-width="1.25"/>
+<rect x="225.6" y="195" width="247.2" height="18" fill="#087f75" fill-opacity="0.2" stroke="#087f75" rx="3"/>
+<path d="M102,216 L102,230" stroke="#dce7e6" stroke-width="1.5"/>
+<text x="102" y="250" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">09:30</text>
+<path d="M184.4,216 L184.4,230" stroke="#dce7e6" stroke-width="1.5"/>
+<text x="184.4" y="250" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">09:50</text>
+<path d="M225.6,216 L225.6,230" stroke="#dce7e6" stroke-width="1.5"/>
+<text x="225.6" y="250" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">10:00</text>
+<path d="M266.8,216 L266.8,230" stroke="#dce7e6" stroke-width="1.5"/>
+<text x="266.8" y="250" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">10:10</text>
+<path d="M472.8,216 L472.8,230" stroke="#dce7e6" stroke-width="1.5"/>
+<text x="472.8" y="250" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">11:00</text>
+<text x="188.24" y="65" fill="#bc493c" font-size="14" font-weight="620" text-anchor="middle">09:57</text>
+<path d="M188.24,70 L213.24,77" stroke="#bc493c" stroke-width="1.1"/>
+<path d="M213.24,77 L213.24,222" stroke="#bc493c" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="213.24" cy="96" r="5" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="213.24" cy="150" r="5" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="271.2" y="65" fill="#945820" font-size="14" font-weight="620" text-anchor="middle">10:05</text>
+<path d="M271.2,70 L246.2,77" stroke="#945820" stroke-width="1.1"/>
+<path d="M246.2,77 L246.2,222" stroke="#945820" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="246.2" cy="150" r="5" stroke="#ffffff" stroke-width="1.25" fill="#945820"/>
+<circle cx="246.2" cy="204" r="5" stroke="#ffffff" stroke-width="1.25" fill="#945820"/>
+</svg>

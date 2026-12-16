@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="531" viewBox="0 0 512 354" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同价 300，两次试低之间必须离开</title>
+<desc id="desc">中间一分钟最低 301。再试 300 时卖量 52 手，既超过 48 手门槛，收盘 303 也越过第一次高点 302。</desc>
+<rect x="0" y="0" width="512" height="354" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">同价 300，两次试低之间必须离开</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="58" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">高低范围与收盘</text>
+<path d="M91 111L489 111" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="116" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">前高 302</text>
+<path d="M91 163L489 163" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="168" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">低点 300</text>
+<path d="M145 163L145 111" stroke="#506366" stroke-width="2"/>
+<path d="M139 163L151 163" stroke="#506366" stroke-width="2"/>
+<path d="M139 111L151 111" stroke="#506366" stroke-width="2"/>
+<circle cx="145" cy="137" r="5" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="156" y="141" font-size="13" text-anchor="start" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 301</text>
+<path d="M274 137L274 85" stroke="#506366" stroke-width="2"/>
+<path d="M268 137L280 137" stroke="#506366" stroke-width="2"/>
+<path d="M268 85L280 85" stroke="#506366" stroke-width="2"/>
+<circle cx="274" cy="111" r="5" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="285" y="115" font-size="13" text-anchor="start" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 302</text>
+<path d="M411 163L411 59" stroke="#506366" stroke-width="2"/>
+<path d="M405 163L417 163" stroke="#506366" stroke-width="2"/>
+<path d="M405 59L417 59" stroke="#506366" stroke-width="2"/>
+<circle cx="411" cy="85" r="5" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="422" y="89" font-size="13" text-anchor="start" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 303</text>
+<text x="263" y="158" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">最低 301</text>
+<path d="M18 178L494 178" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="199" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">主动卖 · 手</text>
+<path d="M326 226L489 226" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="318" y="231" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">48</text>
+<rect x="128.5" y="214" width="33" height="60" fill="#bc493c" rx="2"/>
+<text x="145" y="208" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">60</text>
+<text x="274" y="264" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">无成交</text>
+<rect x="394.5" y="222" width="33" height="52" fill="#bc493c" rx="2"/>
+<text x="411" y="216" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">52</text>
+<path d="M91 274L489 274" stroke="#d7e2e3" stroke-width="1"/>
+<text x="145" y="300" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:20</text>
+<text x="274" y="300" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:21</text>
+<text x="411" y="300" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:22</text>
+<path d="M18 315L494 315" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="339" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">09:22 是开盘时刻。到 09:23 才能按新报价检查入场。</text>
+</svg>

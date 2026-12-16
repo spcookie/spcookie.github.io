@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="498" viewBox="0 0 512 332" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">涨到同一块内，两种收盘给出不同答案</title>
+<desc id="desc">构造练习。看跌订单块为 1,080 至 1,100。反弹到 1,095 时持仓增至 10,400。若收在 1,105 就取消，若跌回 1,080 下方并破已确认的小低点，可记录反弹失败。</desc>
+<rect x="0" y="0" width="512" height="332" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">涨到同一块内，两种收盘给出不同答案</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 15 分钟</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="63" text-anchor="start" font-size="14" font-weight="650" fill="#183539">看跌 OB 与收盘位置</text>
+<text x="496" y="63" text-anchor="end" font-size="13" font-weight="500" fill="#506366">虚线为两种收盘路径</text>
+<rect x="80" y="109" width="412" height="84" rx="0" fill="#fbecea"/>
+<path d="M80 109L492 109" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="113" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">1,100</text>
+<path d="M80 193L492 193" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="197" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">1,080</text>
+<path d="M102 238L211 130" stroke="#183539" stroke-width="2.5"/>
+<path d="M211 130L208.6 138.67" stroke="#183539" stroke-width="2.5"/>
+<path d="M211 130L202.3 132.32" stroke="#183539" stroke-width="2.5"/>
+<circle cx="211" cy="130" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="155" y="124" text-anchor="middle" font-size="13" font-weight="620" fill="#183539">1,095</text>
+<path d="M211 130L331 88" stroke="#bc493c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M331 88L325.11 94.8" stroke="#bc493c" stroke-width="2.5"/>
+<path d="M331 88L322.15 86.36" stroke="#bc493c" stroke-width="2.5"/>
+<text x="342" y="92" text-anchor="start" font-size="13" font-weight="620" fill="#bc493c">收 1,105，取消</text>
+<path d="M211 130L331 228" stroke="#087f75" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M331 228L322.12 226.52" stroke="#087f75" stroke-width="2.5"/>
+<path d="M331 228L327.78 219.6" stroke="#087f75" stroke-width="2.5"/>
+<text x="342" y="224" text-anchor="start" font-size="13" font-weight="620" fill="#087f75">跌破块底和小低点</text>
+<text x="342" y="243" text-anchor="start" font-size="13" font-weight="500" fill="#087f75">再看下方旧低</text>
+<path d="M16 256L496 256" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="280" text-anchor="start" font-size="13" font-weight="500" fill="#506366">OI（手）</text>
+<text x="167" y="280" text-anchor="middle" font-size="14" font-weight="620" fill="#183539">10,000 → 10,400</text>
+<text x="494" y="280" text-anchor="end" font-size="13" font-weight="500" fill="#506366">两种收盘均假设剩 10,300</text>
+<path d="M16 294L496 294" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="318" text-anchor="start" font-size="13" font-weight="600" fill="#183539">OI 相同也要分开记。收过块顶就取消，不能仅凭增仓判断反弹失败。</text>
+</svg>

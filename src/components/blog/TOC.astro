@@ -24,10 +24,7 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 	const toc = document.querySelector<HTMLDetailsElement>("[data-post-toc]");
 	const nav = toc?.querySelector("nav");
 	if (toc && nav) {
-		const desktop = window.matchMedia("(min-width: 1360px)");
-		const setLayout = () => { toc.open = desktop.matches; };
-		setLayout();
-		desktop.addEventListener("change", setLayout);
+		const desktop = window.matchMedia("(min-width: 1160px)");
 		toc.addEventListener("keydown", (event) => {
 			if (event.key === "Escape" && toc.open) {
 				toc.open = false;
@@ -150,32 +147,18 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 		outline: 2px solid hsl(var(--theme-accent));
 		outline-offset: -2px;
 	}
-	@media screen and (min-width: 1360px) {
-		/* Keep the article on the viewport centerline. The TOC uses the right margin. */
-		.wrap--post:has(.toc) {
-			--toc-width: 240px;
-			--toc-offset: calc(var(--post-width) / 2 + 24px);
-			--page-inset: 24px;
-			max-width: calc(2 * (var(--toc-offset) + var(--toc-width) + var(--page-inset)));
-			padding-inline: var(--page-inset);
-		}
-		.wrap--post:has(.toc) > :is(main, footer) {
-			width: min(100%, var(--post-width));
-			margin-inline: auto;
-		}
+	@media (min-width: 1160px) {
 		.toc {
-			--toc-top: max(88px, 12vh);
 			position: fixed;
-			top: var(--toc-top);
-			left: calc(50% + var(--toc-offset));
-			right: var(--page-inset);
-			max-width: var(--toc-width);
+			top: 12vh;
+			left: calc(50% + 382px);
+			width: min(252px, 50% - 402px);
 			font-size: 13px;
 			border: none;
 			margin: 0;
 			padding: 0;
 		}
-		.toc nav { max-height: calc(100vh - var(--toc-top) - 138px); }
+		.toc nav { max-height: calc(88vh - 138px); }
 		.toc a { padding-block: 5px; }
 		.toc button { padding: 0 6px; }
 	}

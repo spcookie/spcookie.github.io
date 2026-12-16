@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="480" viewBox="0 0 512 320" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">冲高回落时，追买量还在吗？</title>
+<desc id="desc">从 510 向上读三档。40、16、4 每次都至少减半，换成 40、36、70，就算同收 509 也不通过。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">冲高回落时，追买量还在吗？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="59" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">价位</text>
+<text x="169" y="59" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">主动买量 · 手</text>
+<text x="391" y="59" font-size="14" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">对照 · 手</text>
+<path d="M282 73L282 212" stroke="#d7e2e3" stroke-width="1"/>
+<text x="38" y="94" font-size="15" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">512</text>
+<rect x="85" y="81" width="8.56" height="16" fill="#087f75" rx="2"/>
+<text x="100.56" y="94" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">4</text>
+<rect x="306" y="81" width="149.8" height="16" fill="#506366" rx="2"/>
+<text x="462.8" y="94" font-size="13" text-anchor="start" fill="#506366" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">70</text>
+<text x="38" y="147" font-size="15" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">511</text>
+<rect x="85" y="134" width="34.24" height="16" fill="#087f75" rx="2"/>
+<text x="126.24" y="147" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">16</text>
+<rect x="306" y="134" width="77.04" height="16" fill="#506366" rx="2"/>
+<text x="390.04" y="147" font-size="13" text-anchor="start" fill="#506366" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">36</text>
+<rect x="18" y="174" width="476" height="42" fill="#e9f2fb"/>
+<text x="38" y="200" font-size="15" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">510</text>
+<rect x="85" y="187" width="85.6" height="16" fill="#087f75" rx="2"/>
+<text x="177.6" y="200" font-size="13" text-anchor="start" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">40</text>
+<rect x="306" y="187" width="85.6" height="16" fill="#506366" rx="2"/>
+<text x="398.6" y="200" font-size="13" text-anchor="start" fill="#506366" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">40</text>
+<path d="M18 232L494 232" stroke="#d7e2e3" stroke-width="1"/>
+<text x="20" y="256" font-size="14" text-anchor="start" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">区间上沿 510</text>
+<text x="213" y="256" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 509，查报价</text>
+<text x="410" y="256" font-size="14" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">未减半，跳过</text>
+<path d="M18 281L494 281" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="305" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">左侧卖在 508 后，下一分钟收回 510，按卖一 511 退出。</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="同一缺口，四种回撤深度。四次独立回放都从 108 下探。最低 105 尚未入区，103 仅过上沿，101 过中点，99 穿过下沿。" viewBox="0 0 512 282" width="768" height="423" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>同一缺口，四种回撤深度</title>
+<desc>四次独立回放都从 108 下探。最低 105 尚未入区，103 仅过上沿，101 过中点，99 穿过下沿。</desc>
+<rect x="0" y="0" width="512" height="282" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">同一缺口，四种回撤深度</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">最低价对照 · 练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,197.91 L381,197.91" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="202.41" fill="#506366" font-size="13" font-weight="450" text-anchor="end">100</text>
+<path d="M45,166.82 L381,166.82" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="171.32" fill="#506366" font-size="13" font-weight="450" text-anchor="end">102</text>
+<path d="M45,135.73 L381,135.73" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="140.23" fill="#506366" font-size="13" font-weight="450" text-anchor="end">104</text>
+<path d="M45,73.55 L381,73.55" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="78.05" fill="#506366" font-size="13" font-weight="450" text-anchor="end">108</text>
+<path d="M45,238 L381,238" stroke="#dce7e6" stroke-width="1"/>
+<text x="87" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">未触边</text>
+<text x="171" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">只过上沿</text>
+<text x="255" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">已过中点</text>
+<text x="339" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">已全补</text>
+<rect x="45" y="135.73" width="336" height="62.18" fill="#087f75" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M45,135.73 L381,135.73" stroke="#087f75" stroke-width="1.1"/>
+<path d="M45,197.91 L381,197.91" stroke="#087f75" stroke-width="1.1"/>
+<path d="M45,73.55 L381,73.55" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M381,73.55 L391,73.55" stroke="#315a9f" stroke-width="1.2"/>
+<text x="396" y="78.05" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">起点 108</text>
+<path d="M381,135.73 L391,135.73" stroke="#087f75" stroke-width="1.2"/>
+<text x="396" y="140.23" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">近端 104</text>
+<path d="M45,166.82 L381,166.82" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M381,166.82 L391,166.82" stroke="#315a9f" stroke-width="1.2"/>
+<text x="396" y="171.32" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">中点 102</text>
+<path d="M381,197.91 L391,197.91" stroke="#087f75" stroke-width="1.2"/>
+<text x="396" y="202.41" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">远端 100</text>
+<path d="M87,73.55 L87,120.18" stroke="#183539" stroke-width="2.2"/>
+<circle cx="87" cy="73.55" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="87" cy="120.18" r="4.2" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="97" y="125.18" fill="#bc493c" font-size="13" font-weight="620" text-anchor="start">105</text>
+<path d="M171,73.55 L171,151.27" stroke="#183539" stroke-width="2.2"/>
+<circle cx="171" cy="73.55" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="171" cy="151.27" r="4.2" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="181" y="156.27" fill="#bc493c" font-size="13" font-weight="620" text-anchor="start">103</text>
+<path d="M255,73.55 L255,182.36" stroke="#183539" stroke-width="2.2"/>
+<circle cx="255" cy="73.55" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="255" cy="182.36" r="4.2" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="265" y="187.36" fill="#bc493c" font-size="13" font-weight="620" text-anchor="start">101</text>
+<path d="M339,73.55 L339,213.45" stroke="#183539" stroke-width="2.2"/>
+<circle cx="339" cy="73.55" r="3.5" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="339" cy="213.45" r="4.2" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="349" y="218.45" fill="#bc493c" font-size="13" font-weight="620" text-anchor="start">99</text>
+</svg>

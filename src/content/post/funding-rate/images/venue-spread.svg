@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="498" viewBox="0 0 512 332" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">两家永续的费差能覆盖两笔预算吗？</title>
+<desc id="desc">构造练习。07:50 甲空预收 23，乙多预付 3，净收 20。若乙升至 0.17%，预估净收只剩 6，低于 15 的撤退线。另一条持有到结算的路径实收 16.02。</desc>
+<rect x="0" y="0" width="512" height="332" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">两家永续的费差能覆盖两笔预算吗？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · USDT</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="65" text-anchor="start" font-size="14" font-weight="650" fill="#183539">两边各 0.1 BTC</text>
+<text x="496" y="65" text-anchor="end" font-size="13" font-weight="500" fill="#506366">手续费 9 ＋ 价差风险 6</text>
+<path d="M128 88L128 251" stroke="#dbe6e7" stroke-width="1.3"/>
+<text x="128" y="269" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">0</text>
+<path d="M208 88L208 251" stroke="#dbe6e7" stroke-width="1.3"/>
+<text x="208" y="269" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">5</text>
+<path d="M288 88L288 251" stroke="#dbe6e7" stroke-width="1.3"/>
+<text x="288" y="269" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">10</text>
+<path d="M368 88L368 251" stroke="#315a9f" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="368" y="269" text-anchor="middle" font-size="13" font-weight="500" fill="#315a9f">15</text>
+<path d="M448 88L448 251" stroke="#dbe6e7" stroke-width="1.3"/>
+<text x="448" y="269" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">20</text>
+<text x="16" y="114" text-anchor="start" font-size="13" font-weight="500" fill="#506366">07:50 预估</text>
+<rect x="128" y="100" width="320" height="18" rx="2" fill="#087f75"/>
+<text x="456" y="114" text-anchor="start" font-size="13" font-weight="650" fill="#087f75">20</text>
+<text x="16" y="169" text-anchor="start" font-size="13" font-weight="500" fill="#506366">乙升至 +0.17%</text>
+<rect x="128" y="155" width="96" height="18" rx="2" fill="#bc493c"/>
+<text x="232" y="169" text-anchor="start" font-size="13" font-weight="650" fill="#bc493c">6</text>
+<text x="16" y="233" text-anchor="start" font-size="13" font-weight="500" fill="#506366">08:00 实收</text>
+<rect x="128" y="219" width="256.32" height="18" rx="2" fill="#183539"/>
+<text x="392.32" y="233" text-anchor="start" font-size="13" font-weight="650" fill="#183539">16.02</text>
+<path d="M16 194L496 194" stroke="#dbe6e7" stroke-width="1"/>
+<text x="368" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#315a9f">撤退线</text>
+<path d="M16 294L496 294" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="318" text-anchor="start" font-size="13" font-weight="600" fill="#183539">若结算前预估净收降至 15 或更低，两边一起退出，不记 16.02。</text>
+</svg>

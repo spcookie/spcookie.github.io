@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="537" viewBox="0 0 512 358" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">永续减仓，两小时的现货买盘能否接上？</title>
+<desc id="desc">构造练习。现货先收 100,600，再收 100,650，两小时主动买入占比 62% 和 56%。同期永续持仓先降至 89,100，再回到 89,400，始终低于原值 90,000。</desc>
+<rect x="0" y="0" width="512" height="358" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">永续减仓，两小时的现货买盘能否接上？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 小时线</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">现货主动买入占比</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">两小时都要达到 55%</text>
+<path d="M82 197L488 197" stroke="#dbe6e7" stroke-width="1"/>
+<rect x="100" y="94.7" width="64" height="102.3" rx="2" fill="#087f75"/>
+<text x="132" y="84.7" text-anchor="middle" font-size="14" font-weight="620" fill="#087f75">62%</text>
+<text x="132" y="216" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第一小时</text>
+<rect x="247" y="104.6" width="64" height="92.4" rx="2" fill="#087f75"/>
+<text x="279" y="94.6" text-anchor="middle" font-size="14" font-weight="620" fill="#087f75">56%</text>
+<text x="279" y="216" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第二小时</text>
+<rect x="391" y="109.55" width="64" height="87.45" rx="2" fill="#bc493c"/>
+<text x="423" y="99.55" text-anchor="middle" font-size="14" font-weight="620" fill="#bc493c">53%</text>
+<text x="423" y="216" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">第二小时反例</text>
+<path d="M83 106.25L489 106.25" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="110.25" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">55%</text>
+<path d="M16 229L496 229" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="251" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续 OI（BTC）</text>
+<text x="496" y="251" text-anchor="end" font-size="13" font-weight="500" fill="#506366">突破前 → 第一小时 → 第二小时</text>
+<path d="M118 267L278 300" stroke="#183539" stroke-width="2.4"/>
+<path d="M278 300L435 289" stroke="#183539" stroke-width="2.4"/>
+<circle cx="118" cy="267" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="278" cy="300" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="435" cy="289" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="118" y="286" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">90,000</text>
+<text x="278" y="290" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">89,100</text>
+<text x="435" y="279" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">89,400</text>
+<path d="M16 320L496 320" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="344" text-anchor="start" font-size="13" font-weight="600" fill="#183539">若第二小时主动买量从 448 降到 424 BTC，占比仅 53%，跳过这次突破。</text>
+</svg>

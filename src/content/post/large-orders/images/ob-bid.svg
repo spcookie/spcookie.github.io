@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="498" viewBox="0 0 512 332" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同一买档，成交与撤减要分开看</title>
+<desc id="desc">看涨订单块 1,240–1,245 内，1,242 起初有 180 手买单。两个清空的情形中，实际成交分别只有 20 手和 180 手。</desc>
+<rect x="0" y="0" width="512" height="332" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">同一买档，成交与撤减要分开看</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="59" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">买一 1,242 · 五秒内可见买量变化（手）</text>
+<rect x="103" y="74" width="12" height="12" fill="#bc493c"/>
+<text x="124" y="85" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">成交</text>
+<rect x="231" y="74" width="12" height="12" fill="#506366"/>
+<text x="252" y="85" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">撤减</text>
+<rect x="351" y="74" width="12" height="12" fill="#2963a5"/>
+<text x="372" y="85" font-size="13" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">剩余</text>
+<text x="49" y="124" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">补 160</text>
+<rect x="93" y="107" width="235.2" height="22" fill="#bc493c"/>
+<text x="210.6" y="123" font-size="13" text-anchor="middle" fill="#fff">210</text>
+<rect x="328.2" y="107" width="11.2" height="22" fill="#506366"/>
+<text x="333.8" y="101" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">10</text>
+<rect x="339.4" y="107" width="134.4" height="22" fill="#2963a5"/>
+<text x="406.6" y="123" font-size="13" text-anchor="middle" fill="#fff">120</text>
+<text x="49" y="182" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">撤为主</text>
+<rect x="93" y="165" width="22.4" height="22" fill="#bc493c"/>
+<text x="104.2" y="159" font-size="13" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">20</text>
+<rect x="115.4" y="165" width="179.2" height="22" fill="#506366"/>
+<text x="205" y="181" font-size="13" text-anchor="middle" fill="#fff">160</text>
+<text x="49" y="240" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">全成交</text>
+<rect x="93" y="223" width="201.6" height="22" fill="#bc493c"/>
+<text x="193.8" y="239" font-size="13" text-anchor="middle" fill="#fff">180</text>
+<path d="M294.6 106L294.6 250" stroke="#2963a5" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="294" y="275" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">初始 180</text>
+<path d="M18 293L494 293" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="317" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">补量后仍要看买一守住并上移，再等 5 分钟收过块顶和小高点。</text>
+</svg>

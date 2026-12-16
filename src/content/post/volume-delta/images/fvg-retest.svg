@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="486" viewBox="0 0 512 324" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">Delta 占比上升，收盘却降低</title>
+<desc id="desc">两次上探的 Delta 占比从 +35% 升到 +45%，收盘反而从 315 降至 314。两次都还在缺口内。</desc>
+<rect x="0" y="0" width="512" height="324" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 占比上升，收盘却降低</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<rect x="91" y="66" width="398" height="108" fill="#fae9e6"/>
+<path d="M91 66L489 66" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="71" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">318</text>
+<path d="M91 174L489 174" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="179" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">312</text>
+<path d="M91 120L489 120" stroke="#506366" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="125" font-size="13" text-anchor="end" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">315</text>
+<path d="M153 120L280 138" stroke="#183539" stroke-width="2"/>
+<circle cx="153" cy="120" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="153" y="109" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">315</text>
+<circle cx="280" cy="138" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="280" y="159" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">314</text>
+<text x="394" y="89" font-size="13" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">15 分钟收过 318</text>
+<text x="394" y="108" font-size="13" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">缺口失效</text>
+<path d="M338 186L338 271" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="204" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 占比</text>
+<rect x="136.5" y="215.25" width="33" height="36.75" fill="#087f75" rx="2"/>
+<text x="153" y="209.25" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">+35%</text>
+<rect x="263.5" y="204.75" width="33" height="47.25" fill="#087f75" rx="2"/>
+<text x="280" y="198.75" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">+45%</text>
+<path d="M92 252L314 252" stroke="#d7e2e3" stroke-width="1"/>
+<text x="153" y="274" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">上探一</text>
+<text x="280" y="274" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">上探二</text>
+<text x="414" y="207" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">下一根待确认</text>
+<text x="414" y="231" font-size="14" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">收破 312</text>
+<text x="414" y="253" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta 转负</text>
+<path d="M18 285L494 285" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="309" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">触及中线 315 还不够。要看能否带着负差离开缺口。</text>
+</svg>

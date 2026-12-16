@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="06　上看等高，先看途中阻力。第 1 根最高 98、第 3 根最低 100。第 4 根回访缺口后上攻，第 5 根在 104 受阻。上方等高 110 尚未到达。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>06　上看等高，先看途中阻力</title>
+<desc>第 1 根最高 98、第 3 根最低 100。第 4 根回访缺口后上攻，第 5 根在 104 受阻。上方等高 110 尚未到达。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">06　上看等高，先看途中阻力</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">首次回撤 · 练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,225 L382,225" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="229.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">92</text>
+<path d="M45,191.6 L382,191.6" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="196.1" fill="#506366" font-size="13" font-weight="450" text-anchor="end">96</text>
+<path d="M45,158.2 L382,158.2" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="162.7" fill="#506366" font-size="13" font-weight="450" text-anchor="end">100</text>
+<path d="M45,124.8 L382,124.8" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="129.3" fill="#506366" font-size="13" font-weight="450" text-anchor="end">104</text>
+<path d="M45,91.4 L382,91.4" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="95.9" fill="#506366" font-size="13" font-weight="450" text-anchor="end">108</text>
+<path d="M45,58 L382,58" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="62.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">112</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="69.07" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">1</text>
+<text x="117.21" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">2</text>
+<text x="165.36" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">3</text>
+<text x="213.5" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">4</text>
+<text x="261.64" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">5</text>
+<text x="309.79" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">6</text>
+<text x="357.93" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">7</text>
+<path d="M45,74.7 L382,74.7" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,74.7 L392,74.7" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="79.2" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">等高 110</text>
+<rect x="45" y="120.62" width="337" height="8.35" fill="#bc493c" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M45,120.62 L382,120.62" stroke="#bc493c" stroke-width="1.1"/>
+<path d="M45,128.97 L382,128.97" stroke="#bc493c" stroke-width="1.1"/>
+<path d="M382,124.8 L392,124.8" stroke="#bc493c" stroke-width="1.2"/>
+<text x="397" y="129.3" fill="#bc493c" font-size="13.5" font-weight="580" text-anchor="start">日线阻力 104</text>
+<rect x="189.43" y="158.2" width="192.57" height="16.7" fill="#087f75" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M189.43,158.2 L382,158.2" stroke="#087f75" stroke-width="1.1"/>
+<path d="M189.43,174.9 L382,174.9" stroke="#087f75" stroke-width="1.1"/>
+<path d="M382,166.55 L392,166.55" stroke="#087f75" stroke-width="1.2"/>
+<text x="397" y="171.05" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">FVG 98–100</text>
+<g><title>第 1 根　开 96　高 98　低 94　收 97</title>
+<path d="M69.07,174.9 L69.07,208.3" stroke="#087f75" stroke-width="1.65"/>
+<rect x="59.57" y="183.25" width="19" height="8.35" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 2 根　开 97　高 102　低 96　收 101</title>
+<path d="M117.21,141.5 L117.21,191.6" stroke="#087f75" stroke-width="1.65"/>
+<rect x="107.71" y="149.85" width="19" height="33.4" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 3 根　开 101　高 103　低 100　收 102</title>
+<path d="M165.36,133.15 L165.36,158.2" stroke="#087f75" stroke-width="1.65"/>
+<rect x="155.86" y="141.5" width="19" height="8.35" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 4 根　开 102　高 102　低 99　收 101</title>
+<path d="M213.5,141.5 L213.5,166.55" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="204" y="141.5" width="19" height="8.35" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 5 根　开 101　高 104　低 100　收 103</title>
+<path d="M261.64,124.8 L261.64,158.2" stroke="#087f75" stroke-width="1.65"/>
+<rect x="252.14" y="133.15" width="19" height="16.7" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 6 根　开 103　高 103　低 100　收 101</title>
+<path d="M309.79,133.15 L309.79,158.2" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="300.29" y="133.15" width="19" height="16.7" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 7 根　开 101　高 102　低 99　收 100</title>
+<path d="M357.93,141.5 L357.93,166.55" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="348.43" y="149.85" width="19" height="8.35" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<path d="M165.36,158.2 L151.36,183.2" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="165.36" cy="158.2" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="151.36" cy="183.2" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="151.36" y="187.8" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M213.5,166.55 L213.5,191.55" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="213.5" cy="166.55" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="213.5" cy="191.55" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="213.5" y="196.15" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M261.64,124.8 L276.64,100.8" stroke="#bc493c" stroke-width="1.25"/>
+<circle cx="261.64" cy="124.8" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="276.64" cy="100.8" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="276.64" y="105.4" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">确认看涨缺口</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">回落到 99</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">104 处转弱</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="546" viewBox="0 0 512 364" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">账户偏多，仓位反向，何时确认拒绝？</title>
+<desc id="desc">构造练习。账户和仓位的多侧占比都从 60% 出发。回访时前者升至 66.67%，后者降至 50%。价格越过 51,000 后，须等收在 50,800 下方。</desc>
+<rect x="0" y="0" width="512" height="364" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">账户偏多，仓位反向，何时确认拒绝？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 15 分钟</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="64" text-anchor="start" font-size="14" font-weight="650" fill="#183539">大户多侧占比</text>
+<text x="496" y="64" text-anchor="end" font-size="13" font-weight="500" fill="#506366">反弹前与回访时，均用已发布读数</text>
+<text x="16" y="103" text-anchor="start" font-size="13" font-weight="500" fill="#506366">净多账户</text>
+<rect x="322" y="89" width="120.06" height="18" rx="2" fill="#087f75"/>
+<text x="446.06" y="103" text-anchor="start" font-size="13" font-weight="620" fill="#087f75">66.67%</text>
+<text x="16" y="140" text-anchor="start" font-size="13" font-weight="500" fill="#506366">多仓数量</text>
+<rect x="142" y="126" width="180" height="18" rx="2" fill="#bc493c"/>
+<text x="136" y="140" text-anchor="end" font-size="13" font-weight="620" fill="#bc493c">50%</text>
+<path d="M322 85L322 149" stroke="#506366" stroke-width="1"/>
+<text x="322" y="82" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">起点 60%</text>
+<path d="M16 159L496 159" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="181" text-anchor="start" font-size="14" font-weight="650" fill="#183539">看跌 FVG</text>
+<text x="496" y="181" text-anchor="end" font-size="13" font-weight="500" fill="#506366">15 分钟收过 51,200 则取消</text>
+<rect x="80" y="207" width="412" height="72" rx="0" fill="#fbecea"/>
+<path d="M80 207L492 207" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="211" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">51,200</text>
+<path d="M80 279L492 279" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="283" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">50,800</text>
+<path d="M80 243L492 243" stroke="#506366" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="72" y="247" text-anchor="end" font-size="13" font-weight="550" fill="#506366">51,000</text>
+<path d="M108 309L226 224" stroke="#183539" stroke-width="2.5"/>
+<path d="M226 224L313 306" stroke="#183539" stroke-width="2.5"/>
+<path d="M313 306L304.25 303.9" stroke="#183539" stroke-width="2.5"/>
+<path d="M313 306L310.38 297.39" stroke="#183539" stroke-width="2.5"/>
+<circle cx="226" cy="224" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="241" y="229" text-anchor="start" font-size="13" font-weight="600" fill="#183539">越过中线</text>
+<text x="326" y="309" text-anchor="start" font-size="13" font-weight="620" fill="#087f75">收回下沿以下</text>
+<path d="M16 326L496 326" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="350" text-anchor="start" font-size="13" font-weight="600" fill="#183539">停在缺口内就等。收回下沿以下才列为候选，保护放在上沿外一跳。</text>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="702" viewBox="0 0 512 468" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
 <title id="title">放量卖出后的反转</title>
-<desc id="desc">5 分钟 · UTC 开盘时刻。指标为Delta 占比（%）。09:15 收 93268.17，指标 -34.60。09:20 收 93118，指标 -11.55。09:25 收 93141.91，指标 -43.81。09:30 收 93215.52，指标 74.50。09:35 收 93053.07，指标 -47.17。09:40 收 93106.31，指标 -36.13。09:45 收 93204.01，指标 -3.13。09:50 收 93403.26，指标 55.07。触发 09:25 柱收回，09:30 柱转为净主动买入。。到期 09:35 开盘买，09:50 开盘卖，末根涨幅不计。</desc>
+<desc id="desc">5 分钟 · UTC 开盘时刻。指标为 Delta 占比（%）。09:15 收 93268.17，指标 -34.60。09:20 收 93118，指标 -11.55。09:25 收 93141.91，指标 -43.81。09:30 收 93215.52，指标 74.50。09:35 收 93053.07，指标 -47.17。09:40 收 93106.31，指标 -36.13。09:45 收 93204.01，指标 -3.13。09:50 收 93403.26，指标 55.07。触发 09:25 柱收回，09:30 柱转为净主动买入。到期 09:35 开盘买，09:50 开盘卖，末根涨幅不计。</desc>
 <rect width="512" height="468" fill="#ffffff"/>
 <text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">放量卖出后的反转</text>
 <text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">5 分钟 · UTC 开盘时刻</text>

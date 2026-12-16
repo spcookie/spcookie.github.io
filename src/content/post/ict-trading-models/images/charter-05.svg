@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="05　Flout 取合并区间的一半。CBDR 和亚洲时段的合并高低为 112 与 100，半幅为 6，向上投射到 118。后续最高 117，未触及投影。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>05　Flout 取合并区间的一半</title>
+<desc>CBDR 和亚洲时段的合并高低为 112 与 100，半幅为 6，向上投射到 118。后续最高 117，未触及投影。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">05　Flout 取合并区间的一半</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">纽约时间 · 含影线练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,204.12 L382,204.12" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="208.62" fill="#506366" font-size="13" font-weight="450" text-anchor="end">100</text>
+<path d="M45,162.38 L382,162.38" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="166.88" fill="#506366" font-size="13" font-weight="450" text-anchor="end">106</text>
+<path d="M45,120.62 L382,120.62" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="125.12" fill="#506366" font-size="13" font-weight="450" text-anchor="end">112</text>
+<path d="M45,78.88 L382,78.88" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="83.38" fill="#506366" font-size="13" font-weight="450" text-anchor="end">118</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="69.07" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">14–16</text>
+<text x="117.21" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">16–18</text>
+<text x="165.36" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">18–20</text>
+<text x="213.5" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">20–22</text>
+<text x="261.64" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">22–00</text>
+<text x="309.79" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">00–02</text>
+<text x="357.93" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">02–04</text>
+<rect x="45" y="120.62" width="240.71" height="83.5" fill="#315a9f" fill-opacity="0.07" stroke="none" rx="0"/>
+<path d="M45,120.62 L285.71,120.62" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M45,204.12 L285.71,204.12" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M189.43,55 L189.43,233" stroke="#506366" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="117.21" y="70" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">前一日 CBDR</text>
+<text x="237.57" y="70" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">亚洲</text>
+<path d="M285.71,78.88 L382,78.88" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,78.88 L392,78.88" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="83.38" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">投影 118</text>
+<path d="M382,120.62 L392,120.62" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="125.12" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">上沿 112</text>
+<path d="M45,162.38 L382,162.38" stroke="#506366" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,162.38 L392,162.38" stroke="#506366" stroke-width="1.2"/>
+<text x="397" y="166.88" fill="#506366" font-size="13.5" font-weight="580" text-anchor="start">半幅 6</text>
+<path d="M382,204.12 L392,204.12" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="208.62" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">下沿 100</text>
+<g><title>第 1 根　开 105　高 108　低 102　收 104</title>
+<path d="M69.07,148.46 L69.07,190.21" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="59.57" y="169.33" width="19" height="6.96" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 2 根　开 104　高 105　低 100　收 101</title>
+<path d="M117.21,169.33 L117.21,204.12" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="107.71" y="176.29" width="19" height="20.88" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 3 根　开 101　高 109　低 101　收 108</title>
+<path d="M165.36,141.5 L165.36,197.17" stroke="#087f75" stroke-width="1.65"/>
+<rect x="155.86" y="148.46" width="19" height="48.71" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 4 根　开 108　高 112　低 106　收 110</title>
+<path d="M213.5,120.62 L213.5,162.38" stroke="#087f75" stroke-width="1.65"/>
+<rect x="204" y="134.54" width="19" height="13.92" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 5 根　开 110　高 111　低 104　收 106</title>
+<path d="M261.64,127.58 L261.64,176.29" stroke="#bc493c" stroke-width="1.65"/>
+<rect x="252.14" y="134.54" width="19" height="27.83" fill="#bc493c" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 6 根　开 106　高 110　低 105　收 109</title>
+<path d="M309.79,134.54 L309.79,169.33" stroke="#087f75" stroke-width="1.65"/>
+<rect x="300.29" y="141.5" width="19" height="20.88" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<g><title>第 7 根　开 109　高 117　低 108　收 116</title>
+<path d="M357.93,85.83 L357.93,148.46" stroke="#087f75" stroke-width="1.65"/>
+<rect x="348.43" y="92.79" width="19" height="48.71" fill="#087f75" fill-opacity="1" stroke="none" rx="1"/>
+</g>
+<path d="M117.21,204.12 L137.21,214.12" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="117.21" cy="204.12" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="137.21" cy="214.12" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="137.21" y="218.72" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M213.5,120.62 L201.5,96.62" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="213.5" cy="120.62" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="201.5" cy="96.62" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="201.5" y="101.22" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M357.93,85.83 L332.93,62.83" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="357.93" cy="85.83" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="332.93" cy="62.83" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="332.93" y="67.43" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">取两段最低价</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">再取最高价</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">离投影差 1 点</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="534" viewBox="0 0 512 356" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">收盘先破底线，成交峰随后下移</title>
+<desc id="desc">B 已收破 700，成交峰还在 701。C 的峰降到 699，差为 −30 手。下一根峰值行转正，按卖一买回。</desc>
+<rect x="0" y="0" width="512" height="356" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">收盘先破底线，成交峰随后下移</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="58" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">成交峰</text>
+<text x="169" y="58" font-size="13" text-anchor="middle" fill="#2963a5" stroke="#fff" stroke-width="2.5" paint-order="stroke">收盘</text>
+<path d="M68 135L490 135" stroke="#506366" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="60" y="140" font-size="13" text-anchor="end" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">700</text>
+<path d="M110 75L219 120" stroke="#183539" stroke-width="2"/>
+<path d="M219 120L328 150" stroke="#183539" stroke-width="2"/>
+<path d="M328 150L437 210" stroke="#183539" stroke-width="2"/>
+<circle cx="110" cy="75" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="110" y="65" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">704</text>
+<circle cx="219" cy="120" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="219" y="110" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">701</text>
+<circle cx="328" cy="150" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="328" y="140" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">699</text>
+<circle cx="437" cy="210" r="4.6" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="437" y="200" font-size="13" text-anchor="middle" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">695</text>
+<path d="M110 105L219 150" stroke="#2963a5" stroke-width="2"/>
+<path d="M219 150L328 180" stroke="#2963a5" stroke-width="2"/>
+<path d="M328 180L437 240" stroke="#2963a5" stroke-width="2"/>
+<circle cx="110" cy="105" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="110" y="123" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">702</text>
+<circle cx="219" cy="150" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="219" y="168" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">699</text>
+<circle cx="328" cy="180" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="328" y="198" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">697</text>
+<circle cx="437" cy="240" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="437" y="258" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">693</text>
+<path d="M18 267L494 267" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="287" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">峰值差</text>
+<text x="110" y="287" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">+24</text>
+<text x="219" y="287" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">−20</text>
+<text x="328" y="287" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">−30</text>
+<text x="437" y="287" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">+12</text>
+<text x="110" y="308" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">A</text>
+<text x="219" y="308" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">B · 继续等</text>
+<text x="328" y="308" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">C · 已确认</text>
+<text x="437" y="308" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">下一根 · 退出</text>
+<path d="M18 317L494 317" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="341" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">线随价格下降，但最后一根 695 的买量已超过卖量。</text>
+</svg>

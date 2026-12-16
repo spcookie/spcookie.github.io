@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="08　汇价曾走出 25 点子，后来呢？。从 1.0800 到 1.0825，最大顺向变化是 25 点子。回落到 1.0810 时只比起始价高 10 点子。图中没有实际成交。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>08　汇价曾走出 25 点子，后来呢？</title>
+<desc>从 1.0800 到 1.0825，最大顺向变化是 25 点子。回落到 1.0810 时只比起始价高 10 点子。图中没有实际成交。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">08　汇价曾走出 25 点子，后来呢？</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">欧元兑美元 · 周内练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M68,201.14 L375,201.14" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="205.64" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0800</text>
+<path d="M68,153.43 L375,153.43" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="157.93" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0810</text>
+<path d="M68,105.71 L375,105.71" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="110.21" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0820</text>
+<path d="M68,58 L375,58" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="62.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0830</text>
+<path d="M68,234 L375,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="98.7" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周一</text>
+<text x="160.1" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周二</text>
+<text x="221.5" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周三</text>
+<text x="282.9" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周四</text>
+<text x="344.3" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周五</text>
+<path d="M68,81.86 L375,81.86" stroke="#087f75" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M375,81.86 L385,81.86" stroke="#087f75" stroke-width="1.2"/>
+<text x="390" y="86.36" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">+25 点子</text>
+<path d="M68,153.43 L375,153.43" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M375,153.43 L385,153.43" stroke="#315a9f" stroke-width="1.2"/>
+<text x="390" y="157.93" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">+10 点子</text>
+<path d="M68,201.14 L375,201.14" stroke="#506366" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M375,201.14 L385,201.14" stroke="#506366" stroke-width="1.2"/>
+<text x="390" y="205.64" fill="#506366" font-size="13.5" font-weight="580" text-anchor="start">参考价</text>
+<path d="M98.7,201.14 L160.1,143.89 L221.5,81.86 L282.9,115.26 L344.3,153.43" stroke="#183539" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="98.7" cy="201.14" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="160.1" cy="143.89" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="221.5" cy="81.86" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="282.9" cy="115.26" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="344.3" cy="153.43" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<path d="M98.7,201.14 L122.7,215.14" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="98.7" cy="201.14" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="122.7" cy="215.14" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="122.7" y="219.74" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M221.5,81.86 L221.5,56.86" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="221.5" cy="81.86" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="221.5" cy="56.86" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="221.5" y="61.46" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M344.3,153.43 L344.3,180.43" stroke="#bc493c" stroke-width="1.25"/>
+<circle cx="344.3" cy="153.43" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<circle cx="344.3" cy="180.43" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="344.3" y="185.03" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">以 1.0800 为基准</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">触及 1.0825</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#bc493c"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">回落到 1.0810</text>
+</svg>

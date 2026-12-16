@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="528" viewBox="0 0 512 352" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">价格创新低，CVD 却回升 30 BTC</title>
+<desc id="desc">中间反弹后，第二次收盘比前低低 200，CVD 却高了 30 BTC。下一根收回 100,000 才确认。</desc>
+<rect x="0" y="0" width="512" height="352" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">价格创新低，CVD 却回升 30 BTC</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="60" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">收盘价 · USDT</text>
+<path d="M91 98L489 98" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="103" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,000</text>
+<path d="M136 98L282 138" stroke="#506366" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M282 138L423 68" stroke="#183539" stroke-width="2"/>
+<circle cx="136" cy="98" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="136" y="88" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,000</text>
+<circle cx="282" cy="138" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="282" y="128" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,800</text>
+<circle cx="423" cy="68" r="4" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="423" y="58" font-size="13" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">100,150</text>
+<text x="133" y="154" font-size="13" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">两次收盘间有反弹</text>
+<path d="M18 168L494 168" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="189" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">CVD · BTC</text>
+<path d="M91 257L489 257" stroke="#506366" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="262" font-size="13" text-anchor="end" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">−120</text>
+<path d="M136 257L282 227" stroke="#2963a5" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M282 227L423 202" stroke="#2963a5" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="136" cy="257" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="136" y="247" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">−120</text>
+<circle cx="282" cy="227" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="282" y="217" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">−90</text>
+<circle cx="423" cy="202" r="4.6" fill="#2963a5" stroke="#fff" stroke-width="1.5"/>
+<text x="423" y="192" font-size="13" text-anchor="middle" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">−65</text>
+<text x="136" y="291" font-size="14" text-anchor="middle" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">前低</text>
+<text x="282" y="291" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">新低 · 等待</text>
+<text x="423" y="291" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">收回 · 确认</text>
+<path d="M18 313L494 313" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="337" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">两根内等收复。期间再碰 99,500，即使收高也取消。</text>
+</svg>

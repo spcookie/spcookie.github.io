@@ -51,7 +51,7 @@ draft: true
 ```
 
 - 首页和文章列表优先放置最多三篇标有 `pinned: true` 的文章，同组按时间倒序排列。标签页、普通文章的上下篇和 RSS 保持时间顺序。草稿只出现在开发模式。
-- [Tocbot](https://github.com/tscanlin/tocbot) 自动收录二至四级标题。宽屏在右侧跟随阅读位置，窄屏通过正文上方的“文章目录”展开。超过 20 项时自动折叠子目录，可用箭头手动展开。关闭 JavaScript 后仍可使用基础目录链接。没有相应标题时隐藏目录。
+- [Tocbot](https://github.com/tscanlin/tocbot) 自动收录二至四级标题。文章目录默认收起，点击“文章目录”即可展开。宽屏时目录固定在右侧并跟随阅读位置，窄屏时位于正文上方。超过 20 项时自动折叠子目录，可用箭头手动展开。关闭 JavaScript 后仍可使用基础目录链接。没有相应标题时隐藏目录。
 - 提示框使用 `:::note[提示]` 开头、单独一行 `:::` 结束。也支持 `tip`、`warning`、`important` 和 `caution`。
 - 代码高亮与复制使用 Expressive Code。流程图用语言为 `mermaid` 的代码块，数学公式使用 KaTeX，任务列表用 Markdown 的 `- [x]`。
 - 折叠内容用 `<details>` 和 `<summary>`。可参考 [时间线与流程图](src/content/post/concurrent-lock-writing.md) 和 [折叠示例](src/content/post/compress-test.md)。
@@ -109,6 +109,8 @@ pnpm upload cas ~/Downloads/flow.png --alt "CAS 登录流程"
 
 分步图解用 `:::figure-tabs` 包裹，每幅图用 `tab` 命名，`selected` 指定默认步骤。可参考 [ICT 概念](src/content/post/ict-price-action/index.md)。
 
+每个独立交易模型和 ICT 读图小节都配一张对应的图。图注点明观察位置，正文说明何时确认、何时放弃。图上区分构造示例与历史回放，注明必要的单位、时段和成本假设。`pnpm test` 会检查配图是否缺失。
+
 ```md
 :::figure-tabs
 ::image[先标出高低点]{src="walk0.svg" tab="定点"}
@@ -150,7 +152,7 @@ order: 1
 
 ## 迁移范围
 
-保留原文、标题、标签、日期、参考资料与配图。旧 Hexo 模板标签已转换为上面的写法。文章时间与原站 Atom 记录对齐，缺失的摘要已补写。5 篇文章的 21 张图片改用 `img.spcookie.top`，Blob 文件和路径保持不变。[ICT 概念](src/content/post/ict-price-action/index.md)和[ICT 交易模型](src/content/post/ict-trading-models/index.md)的 70 张 SVG 分别跟随各自的正文管理，仍兼容旧的 `/trading/ict-price-action/figures/` 链接。GitHub 动态徽章和统计卡片保留外链。Kubernetes 文章中两处指向空锚点 `/k8s-note/#` 的链接保留文字。
+保留原文、标题、标签、日期、参考资料与配图。旧 Hexo 模板标签已转换为上面的写法。文章时间与原站 Atom 记录对齐，缺失的摘要已补写。5 篇文章的 21 张图片改用 `img.spcookie.top`，Blob 文件和路径保持不变。[ICT 概念](src/content/post/ict-price-action/index.md)和[ICT 交易模型](src/content/post/ict-trading-models/index.md)最初迁入的 70 张 SVG 仍兼容旧的 `/trading/ict-price-action/figures/` 链接。新增配图跟随各自的正文管理。GitHub 动态徽章和统计卡片保留外链。Kubernetes 文章中两处指向空锚点 `/k8s-note/#` 的链接保留文字。
 
 站点资料在 `src/site.config.ts`，文章预览图由 Satori 生成。中文字体为 [霞鹜文楷](https://github.com/lxgw/LxgwWenKai) 的常用字子集 [Blog Card SC](src/assets/fonts/OFL-WenKai.txt)，仅在构建时使用。如需自定义分享图，可设置 `ogImage`。
 

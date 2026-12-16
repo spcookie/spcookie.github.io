@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="504" viewBox="0 0 512 336" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同为 −8 BTC，谁的卖量减半了？</title>
+<desc id="desc">甲的主动卖从 70 减到 24，乙仍是 70。只有甲通过卖量减半这一关，之后还要等收过 99,230。</desc>
+<rect x="0" y="0" width="512" height="336" fill="#fff"/>
+<text x="19" y="25" font-size="16" text-anchor="start" fill="#183539" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">同为 −8 BTC，谁的卖量减半了？</text>
+<text x="493" y="25" font-size="13" text-anchor="end" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">构造示例</text>
+<path d="M18 38L494 38" stroke="#d7e2e3" stroke-width="1"/>
+<text x="140" y="61" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">首次回落</text>
+<text x="280" y="61" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">第二次 · 甲</text>
+<text x="417" y="61" font-size="14" text-anchor="middle" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">第二次 · 乙</text>
+<text x="19" y="105" font-size="13" text-anchor="start" fill="#087f75" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">主动买</text>
+<text x="19" y="124" font-size="13" text-anchor="start" fill="#bc493c" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">主动卖</text>
+<text x="19" y="145" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">BTC</text>
+<rect x="104.5" y="139.5" width="33" height="37.5" fill="#087f75" rx="2"/>
+<text x="121" y="133.5" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">30</text>
+<rect x="142.5" y="89.5" width="33" height="87.5" fill="#bc493c" rx="2"/>
+<text x="159" y="83.5" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">70</text>
+<rect x="244.5" y="157" width="33" height="20" fill="#087f75" rx="2"/>
+<text x="261" y="151" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">16</text>
+<rect x="282.5" y="147" width="33" height="30" fill="#bc493c" rx="2"/>
+<text x="299" y="141" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">24</text>
+<rect x="381.5" y="99.5" width="33" height="77.5" fill="#087f75" rx="2"/>
+<text x="398" y="93.5" font-size="13" text-anchor="middle" fill="#087f75" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">62</text>
+<rect x="419.5" y="89.5" width="33" height="87.5" fill="#bc493c" rx="2"/>
+<text x="436" y="83.5" font-size="13" text-anchor="middle" fill="#bc493c" font-weight="600" stroke="#fff" stroke-width="2.5" paint-order="stroke">70</text>
+<path d="M87 177L483 177" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="200" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta</text>
+<text x="140" y="200" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">−40</text>
+<text x="280" y="200" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">−8</text>
+<text x="417" y="200" font-size="14" text-anchor="middle" fill="#bc493c" stroke="#fff" stroke-width="2.5" paint-order="stroke">−8</text>
+<path d="M18 213L494 213" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="234" font-size="13" text-anchor="start" fill="#506366" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">甲的下一根</text>
+<path d="M91 250L489 250" stroke="#2963a5" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="83" y="255" font-size="13" text-anchor="end" fill="#2963a5" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">99,230</text>
+<path d="M219 229L219 278" stroke="#087f75" stroke-width="2"/>
+<circle cx="219" cy="244.75" r="4" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<text x="234" y="240" font-size="14" text-anchor="start" fill="#183539" stroke="#fff" stroke-width="2.5" paint-order="stroke">收 99,260</text>
+<text x="395" y="240" font-size="14" text-anchor="middle" fill="#087f75" stroke="#fff" stroke-width="2.5" paint-order="stroke">Delta +12</text>
+<text x="234" y="284" font-size="13" text-anchor="start" fill="#506366" stroke="#fff" stroke-width="2.5" paint-order="stroke">低 99,070</text>
+<path d="M18 297L494 297" stroke="#d7e2e3" stroke-width="1"/>
+<text x="19" y="321" font-size="14" text-anchor="start" fill="#183539" font-weight="500" stroke="#fff" stroke-width="2.5" paint-order="stroke">甲收过第二根高点，下一开盘再查预算。乙的卖量没减。</text>
+</svg>

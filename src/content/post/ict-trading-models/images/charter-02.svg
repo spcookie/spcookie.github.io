@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="02　用周二开盘价筛选位置。周二开在 100，先涨至 105，周三向下触及 98，才回到周二开盘价下方。上方旧高尚未到达。" viewBox="0 0 512 320" width="768" height="480" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>02　用周二开盘价筛选位置</title>
+<desc>周二开在 100，先涨至 105，周三向下触及 98，才回到周二开盘价下方。上方旧高尚未到达。</desc>
+<rect x="0" y="0" width="512" height="320" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">02　用周二开盘价筛选位置</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">周内分段 · 看涨练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M45,215.18 L382,215.18" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="219.68" fill="#506366" font-size="13" font-weight="450" text-anchor="end">96</text>
+<path d="M45,175.88 L382,175.88" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="180.38" fill="#506366" font-size="13" font-weight="450" text-anchor="end">100</text>
+<path d="M45,136.59 L382,136.59" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="141.09" fill="#506366" font-size="13" font-weight="450" text-anchor="end">104</text>
+<path d="M45,97.29 L382,97.29" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="101.79" fill="#506366" font-size="13" font-weight="450" text-anchor="end">108</text>
+<path d="M45,58 L382,58" stroke="#dce7e6" stroke-width="1"/>
+<text x="38" y="62.5" fill="#506366" font-size="13" font-weight="450" text-anchor="end">112</text>
+<path d="M45,234 L382,234" stroke="#dce7e6" stroke-width="1"/>
+<text x="78.7" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周一</text>
+<text x="146.1" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周二开</text>
+<text x="213.5" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周二午后</text>
+<text x="280.9" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周三早</text>
+<text x="348.3" y="253" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">周三午后</text>
+<path d="M45,77.65 L382,77.65" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M382,77.65 L392,77.65" stroke="#315a9f" stroke-width="1.2"/>
+<text x="397" y="82.15" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">旧高 110</text>
+<rect x="146.1" y="175.88" width="235.9" height="49.12" fill="#087f75" fill-opacity="0.09" stroke="none" rx="0"/>
+<path d="M146.1,175.88 L382,175.88" stroke="#087f75" stroke-width="1.1"/>
+<path d="M146.1,225 L382,225" stroke="#087f75" stroke-width="1.1"/>
+<path d="M382,175.88 L392,175.88" stroke="#087f75" stroke-width="1.2"/>
+<text x="397" y="180.38" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">周二开 100</text>
+<path d="M78.7,156.24 L146.1,175.88 L213.5,126.76 L280.9,195.53 L348.3,146.41" stroke="#183539" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="78.7" cy="156.24" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="146.1" cy="175.88" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="213.5" cy="126.76" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="280.9" cy="195.53" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<circle cx="348.3" cy="146.41" r="3.6" stroke="#ffffff" stroke-width="1.25" fill="#183539"/>
+<path d="M146.1,175.88 L128.1,202.88" stroke="#315a9f" stroke-width="1.25"/>
+<circle cx="146.1" cy="175.88" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<circle cx="128.1" cy="202.88" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="128.1" y="207.48" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<path d="M213.5,126.76 L213.5,101.76" stroke="#945820" stroke-width="1.25"/>
+<circle cx="213.5" cy="126.76" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#945820"/>
+<circle cx="213.5" cy="101.76" r="10" stroke="#ffffff" stroke-width="1.25" fill="#945820"/>
+<text x="213.5" y="106.36" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<path d="M280.9,195.53 L308.9,202.53" stroke="#087f75" stroke-width="1.25"/>
+<circle cx="280.9" cy="195.53" r="3.7" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<circle cx="308.9" cy="202.53" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="308.9" y="207.13" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<path d="M16,273 L496,273" stroke="#dce7e6" stroke-width="1"/>
+<circle cx="28" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#315a9f"/>
+<text x="28" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">1</text>
+<text x="44" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">记周二开盘</text>
+<circle cx="190" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#945820"/>
+<text x="190" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">2</text>
+<text x="206" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">上冲时等待</text>
+<circle cx="352" cy="296" r="10" stroke="#ffffff" stroke-width="1.25" fill="#087f75"/>
+<text x="352" y="300.6" fill="#ffffff" font-size="13" font-weight="650" text-anchor="middle">3</text>
+<text x="368" y="300.5" fill="#183539" font-size="13.5" font-weight="500" text-anchor="start">低于参照价</text>
+</svg>

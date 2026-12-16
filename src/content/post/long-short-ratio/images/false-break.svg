@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="579" viewBox="0 0 512 386" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">突破后退回前高下方，分化还在吗？</title>
+<desc id="desc">构造练习。前高 101,000。09:00 收过前高，10:00 收回下方。大户净多账户与多仓占比相对 08:00 仍分别变化 +2.96 和 −3.48 个百分点。</desc>
+<rect x="0" y="0" width="512" height="386" rx="0" fill="#ffffff"/>
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="650" fill="#183539">突破后退回前高下方，分化还在吗？</text>
+<text x="496" y="26" text-anchor="end" font-size="13" font-weight="500" fill="#506366">构造练习 · 小时线 · UTC</text>
+<path d="M16 40L496 40" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="65" text-anchor="start" font-size="14" font-weight="650" fill="#183539">永续收盘价（USDT）</text>
+<text x="496" y="65" text-anchor="end" font-size="13" font-weight="500" fill="#506366">10:01 按 100,830 卖空</text>
+<path d="M83 120L489 120" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="124" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">101,000</text>
+<path d="M120 162L260 92" stroke="#183539" stroke-width="2.4"/>
+<path d="M260 92L412 141" stroke="#183539" stroke-width="2.4"/>
+<circle cx="120" cy="162" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="260" cy="92" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<circle cx="412" cy="141" r="4.2" fill="#183539" stroke="#fff" stroke-width="1.5"/>
+<text x="120" y="151" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,700</text>
+<text x="260" y="82" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">101,200</text>
+<text x="412" y="162" text-anchor="middle" font-size="13" font-weight="620" fill="#183539" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">100,850</text>
+<path d="M16 180L496 180" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="202" text-anchor="start" font-size="14" font-weight="650" fill="#183539">大户多侧占比</text>
+<text x="496" y="202" text-anchor="end" font-size="13" font-weight="500" fill="#506366">与 08:00 相比，各须变化至少 2 个百分点</text>
+<path d="M83 264L489 264" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="268" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">60%</text>
+<path d="M83 242L489 242" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="246" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">62%</text>
+<path d="M83 286L489 286" stroke="#315a9f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="290" text-anchor="end" font-size="13" font-weight="550" fill="#315a9f">58%</text>
+<path d="M120 264L260 224" stroke="#087f75" stroke-width="2.4"/>
+<path d="M260 224L412 231.4" stroke="#087f75" stroke-width="2.4"/>
+<circle cx="120" cy="264" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="260" cy="224" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="412" cy="231.4" r="4.2" fill="#087f75" stroke="#fff" stroke-width="1.5"/>
+<path d="M120 264L260 312.8" stroke="#bc493c" stroke-width="2.4"/>
+<path d="M260 312.8L412 302.3" stroke="#bc493c" stroke-width="2.4"/>
+<circle cx="120" cy="264" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="260" cy="312.8" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<circle cx="412" cy="302.3" r="4.2" fill="#bc493c" stroke="#fff" stroke-width="1.5"/>
+<text x="260" y="245" text-anchor="middle" font-size="13" font-weight="600" fill="#087f75" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">63.64%</text>
+<text x="260" y="303" text-anchor="middle" font-size="13" font-weight="600" fill="#bc493c" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">55.56%</text>
+<text x="491" y="221" text-anchor="end" font-size="13" font-weight="620" fill="#087f75">账户 62.96%</text>
+<text x="491" y="320" text-anchor="end" font-size="13" font-weight="620" fill="#bc493c">仓位 56.52%</text>
+<text x="120" y="343" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">08:00</text>
+<text x="260" y="343" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">09:00</text>
+<text x="412" y="343" text-anchor="middle" font-size="13" font-weight="500" fill="#506366">10:00</text>
+<path d="M16 348L496 348" stroke="#dbe6e7" stroke-width="1"/>
+<text x="16" y="372" text-anchor="start" font-size="13" font-weight="600" fill="#183539">回到区间也可能止损。触及 101,400 后在 101,430 买回，含费亏约 7.01。</text>
+</svg>

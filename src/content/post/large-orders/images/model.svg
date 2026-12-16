@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="615" viewBox="0 0 512 410" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
 <title id="title">卖墙耗尽后的报价上移</title>
-<desc id="desc">第 200、500、800 毫秒先后成交 45、55、20 手。第 900 毫秒买一升到 500，保持到 1,400 毫秒才触发。</desc>
+<desc id="desc">0.2、0.5、0.8 秒时先后成交 45、55、20 手。0.9 秒时买一升到 500，稳定半秒后才触发。</desc>
 <rect width="512" height="410" fill="#ffffff"/>
 <text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">卖墙是被吃掉，还是被撤走？</text>
 <text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">构造盘口 · 单位为手</text>
 <path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
 <text x="16" y="66" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">原卖一 500 的可见数量</text>
-<text x="493" y="66" font-size="13" fill="#506366" font-weight="500" text-anchor="end">从 10:00:00.000 开始计时</text>
+<text x="493" y="66" font-size="13" fill="#506366" font-weight="500" text-anchor="end">从 10:00 开始计时</text>
 <rect x="330.8" y="81" width="151" height="138" rx="0" fill="#e6f5f0"/>
 <text x="49" y="223" font-size="13" fill="#506366" font-weight="500" text-anchor="end">0</text>
 <path d="M59 219L487 219" stroke="#dde7e7" stroke-width="1"/>
@@ -36,15 +36,15 @@
 <circle cx="330.8" cy="219" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
 <circle cx="481.8" cy="219" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
 <text x="59" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0</text>
-<text x="119.4" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">200</text>
-<text x="210" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">500</text>
-<text x="300.6" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">800</text>
-<text x="330.8" y="256" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">900</text>
-<text x="481.8" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">1400</text>
-<text x="406.3" y="116" font-size="14" fill="#057366" font-weight="640" text-anchor="middle">报价保持 500 ms</text>
+<text x="119.4" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0.2</text>
+<text x="210" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0.5</text>
+<text x="300.6" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0.8</text>
+<text x="330.8" y="256" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0.9</text>
+<text x="481.8" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">1.4</text>
+<text x="406.3" y="116" font-size="14" fill="#057366" font-weight="640" text-anchor="middle">报价稳定半秒</text>
 <text x="406.3" y="137" font-size="14" fill="#057366" font-weight="500" text-anchor="middle">买一 500</text>
 <text x="406.3" y="159" font-size="14" fill="#b83d36" font-weight="500" text-anchor="middle">卖一 501</text>
-<text x="16" y="259" font-size="12.5" fill="#506366" font-weight="500" text-anchor="start">经过时间（毫秒）</text>
+<text x="16" y="259" font-size="12.5" fill="#506366" font-weight="500" text-anchor="start">经过时间（秒）</text>
 <rect x="59" y="274" width="241.6" height="28" rx="0" fill="#eef3fa"/>
 <text x="179.8" y="293" font-size="13.5" fill="#183539" font-weight="630" text-anchor="middle">499 / 500</text>
 <rect x="300.6" y="274" width="30.2" height="28" rx="0" fill="#fff3e2"/>
@@ -55,7 +55,7 @@
 <path d="M315.7 300L315.7 312" stroke="#975316" stroke-width="1"/>
 <text x="315.7" y="329" font-size="13" fill="#975316" font-weight="600" text-anchor="middle">499 / 501</text>
 <text x="16" y="362" font-size="14" fill="#057366" font-weight="640" text-anchor="start">成交路径</text>
-<text x="99" y="362" font-size="14" fill="#183539" font-weight="500" text-anchor="start">120 手全部成交，满 1,400 毫秒才试买。</text>
+<text x="99" y="362" font-size="14" fill="#183539" font-weight="500" text-anchor="start">120 手全部成交，1.4 秒时才试买。</text>
 <text x="16" y="390" font-size="14" fill="#b83d36" font-weight="640" text-anchor="start">撤单对照</text>
 <text x="99" y="390" font-size="14" fill="#183539" font-weight="500" text-anchor="start">若最后 20 手撤走，即使报价相同也不买。</text>
 </svg>

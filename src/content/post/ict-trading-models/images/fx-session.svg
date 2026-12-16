@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" role="img" aria-label="把前一日的区间带到伦敦早盘。实体从 1.0800 到 1.0820，宽 20 点子。伦敦早盘试探亚洲低点后，仍未到下方一倍投影 1.0780。" viewBox="0 0 512 318" width="768" height="477" font-family="system-ui, -apple-system, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#183539">
+<title>把前一日的区间带到伦敦早盘</title>
+<desc>实体从 1.0800 到 1.0820，宽 20 点子。伦敦早盘试探亚洲低点后，仍未到下方一倍投影 1.0780。</desc>
+<rect x="0" y="0" width="512" height="318" fill="#ffffff" fill-opacity="1" stroke="none" rx="0"/>
+<text x="16" y="25" fill="#183539" font-size="16" font-weight="650" text-anchor="start">把前一日的区间带到伦敦早盘</text>
+<text x="496" y="25" fill="#506366" font-size="13" font-weight="450" text-anchor="end">纽约时间 · 欧元兑美元练习</text>
+<path d="M16,38 L496,38" stroke="#dce7e6" stroke-width="1"/>
+<path d="M68,222.29 L391,222.29" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="226.79" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0780</text>
+<path d="M68,178.76 L391,178.76" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="183.26" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0800</text>
+<path d="M68,135.24 L391,135.24" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="139.74" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0820</text>
+<path d="M68,91.71 L391,91.71" stroke="#dce7e6" stroke-width="1"/>
+<text x="61" y="96.21" fill="#506366" font-size="13" font-weight="450" text-anchor="end">1.0840</text>
+<path d="M68,240 L391,240" stroke="#dce7e6" stroke-width="1"/>
+<rect x="68" y="51" width="129.2" height="23" fill="#315a9f" fill-opacity="0.1" stroke="none" rx="0"/>
+<text x="132.6" y="67" fill="#315a9f" font-size="13" font-weight="580" text-anchor="middle">CBDR</text>
+<path d="M68,77 L68,241" stroke="#dce7e6" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="197.2" y="51" width="86.13" height="23" fill="#506366" fill-opacity="0.1" stroke="none" rx="0"/>
+<text x="240.27" y="67" fill="#506366" font-size="13" font-weight="580" text-anchor="middle">亚洲</text>
+<path d="M197.2,77 L197.2,241" stroke="#dce7e6" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="283.33" y="51" width="43.07" height="23" fill="#506366" fill-opacity="0.1" stroke="none" rx="0"/>
+<text x="304.87" y="67" fill="#506366" font-size="13" font-weight="580" text-anchor="middle">早段</text>
+<path d="M283.33,77 L283.33,241" stroke="#dce7e6" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="326.4" y="51" width="64.6" height="23" fill="#087f75" fill-opacity="0.1" stroke="none" rx="0"/>
+<text x="358.7" y="67" fill="#087f75" font-size="13" font-weight="580" text-anchor="middle">伦敦</text>
+<path d="M326.4,77 L326.4,241" stroke="#dce7e6" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="68" y="135.24" width="129.2" height="43.53" fill="#315a9f" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M68,135.24 L197.2,135.24" stroke="#315a9f" stroke-width="1.1"/>
+<path d="M68,178.76 L197.2,178.76" stroke="#315a9f" stroke-width="1.1"/>
+<rect x="197.2" y="135.24" width="86.13" height="43.53" fill="#506366" fill-opacity="0.11" stroke="none" rx="0"/>
+<path d="M197.2,135.24 L283.33,135.24" stroke="#506366" stroke-width="1.1"/>
+<path d="M197.2,178.76 L283.33,178.76" stroke="#506366" stroke-width="1.1"/>
+<path d="M197.2,91.71 L391,91.71" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M391,91.71 L401,91.71" stroke="#315a9f" stroke-width="1.2"/>
+<text x="406" y="96.21" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">上投 20 点子</text>
+<path d="M197.2,222.29 L391,222.29" stroke="#315a9f" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M391,222.29 L401,222.29" stroke="#315a9f" stroke-width="1.2"/>
+<text x="406" y="226.79" fill="#315a9f" font-size="13.5" font-weight="580" text-anchor="start">下投 20 点子</text>
+<path d="M283.33,178.76 L391,178.76" stroke="#087f75" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M391,178.76 L401,178.76" stroke="#087f75" stroke-width="1.2"/>
+<text x="406" y="183.26" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">亚洲下沿</text>
+<path d="M283.33,135.24 L391,135.24" stroke="#087f75" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M391,135.24 L401,135.24" stroke="#087f75" stroke-width="1.2"/>
+<text x="406" y="139.74" fill="#087f75" font-size="13.5" font-weight="580" text-anchor="start">亚洲上沿</text>
+<rect x="73.77" y="135.24" width="10" height="21.76" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="95.3" y="135.24" width="10" height="21.76" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="116.83" y="157" width="10" height="21.76" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="138.37" y="157" width="10" height="21.76" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="159.9" y="146.12" width="10" height="10.88" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="181.43" y="146.12" width="10" height="10.88" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="202.97" y="157" width="10" height="21.76" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="224.5" y="157" width="10" height="21.76" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="246.03" y="135.24" width="10" height="21.76" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="267.57" y="135.24" width="10" height="21.76" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="289.1" y="157" width="10" height="1.5" fill="#506366" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="310.63" y="157" width="10" height="10.88" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="332.17" y="167.88" width="10" height="32.65" fill="#bc493c" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="353.7" y="157" width="10" height="43.53" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<rect x="375.23" y="124.35" width="10" height="32.65" fill="#087f75" fill-opacity="1" stroke="none" rx="0"/>
+<text x="68" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">14:00</text>
+<text x="197.2" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">20:00</text>
+<text x="283.33" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">00:00</text>
+<text x="326.4" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">02:00</text>
+<text x="391" y="257" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">05:00</text>
+<path d="M16,272 L496,272" stroke="#dce7e6" stroke-width="1"/>
+<text x="256" y="298" fill="#506366" font-size="13" font-weight="450" text-anchor="middle">每柱代表一小时，只画开收盘实体。午夜前为纽约前一日。</text>
+</svg>
