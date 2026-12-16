@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="615" viewBox="0 0 512 410" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">卖墙耗尽后的报价上移</title>
+<desc id="desc">第 200、500、800 毫秒先后成交 45、55、20 手。第 900 毫秒买一升到 500，保持到 1,400 毫秒才触发。</desc>
+<rect width="512" height="410" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">卖墙是被吃掉，还是被撤走？</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">构造盘口 · 单位为手</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="16" y="66" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">原卖一 500 的可见数量</text>
+<text x="493" y="66" font-size="13" fill="#506366" font-weight="500" text-anchor="end">从 10:00:00.000 开始计时</text>
+<rect x="330.8" y="81" width="151" height="138" rx="0" fill="#e6f5f0"/>
+<text x="49" y="223" font-size="13" fill="#506366" font-weight="500" text-anchor="end">0</text>
+<path d="M59 219L487 219" stroke="#dde7e7" stroke-width="1"/>
+<text x="49" y="181.8" font-size="13" fill="#506366" font-weight="500" text-anchor="end">40</text>
+<path d="M59 177.8L487 177.8" stroke="#dde7e7" stroke-width="1"/>
+<text x="49" y="140.6" font-size="13" fill="#506366" font-weight="500" text-anchor="end">80</text>
+<path d="M59 136.6L487 136.6" stroke="#dde7e7" stroke-width="1"/>
+<text x="49" y="99.4" font-size="13" fill="#506366" font-weight="500" text-anchor="end">120</text>
+<path d="M59 95.4L487 95.4" stroke="#dde7e7" stroke-width="1"/>
+<path d="M59 95.4L119.4 95.4" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M119.4 95.4L119.4 141.75" stroke="#315a9f" stroke-width="2.6"/>
+<text x="128.4" y="122.575" font-size="13.5" fill="#057366" font-weight="620" text-anchor="start">成交 45</text>
+<path d="M119.4 141.75L210 141.75" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M210 141.75L210 198.4" stroke="#315a9f" stroke-width="2.6"/>
+<text x="219" y="174.075" font-size="13.5" fill="#057366" font-weight="620" text-anchor="start">成交 55</text>
+<path d="M210 198.4L300.6 198.4" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M300.6 198.4L300.6 219" stroke="#315a9f" stroke-width="2.6"/>
+<text x="309.6" y="212.7" font-size="13.5" fill="#057366" font-weight="620" text-anchor="start">成交 20</text>
+<path d="M300.6 219L330.8 219" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M330.8 219L330.8 219" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M330.8 219L481.8 219" stroke="#315a9f" stroke-width="2.6"/>
+<path d="M481.8 219L481.8 219" stroke="#315a9f" stroke-width="2.6"/>
+<circle cx="59" cy="95.4" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="119.4" cy="141.75" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="210" cy="198.4" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="300.6" cy="219" r="4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="330.8" cy="219" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="481.8" cy="219" r="4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<text x="59" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">0</text>
+<text x="119.4" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">200</text>
+<text x="210" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">500</text>
+<text x="300.6" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">800</text>
+<text x="330.8" y="256" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">900</text>
+<text x="481.8" y="241" font-size="12.5" fill="#506366" font-weight="500" text-anchor="middle">1400</text>
+<text x="406.3" y="116" font-size="14" fill="#057366" font-weight="640" text-anchor="middle">报价保持 500 ms</text>
+<text x="406.3" y="137" font-size="14" fill="#057366" font-weight="500" text-anchor="middle">买一 500</text>
+<text x="406.3" y="159" font-size="14" fill="#b83d36" font-weight="500" text-anchor="middle">卖一 501</text>
+<text x="16" y="259" font-size="12.5" fill="#506366" font-weight="500" text-anchor="start">经过时间（毫秒）</text>
+<rect x="59" y="274" width="241.6" height="28" rx="0" fill="#eef3fa"/>
+<text x="179.8" y="293" font-size="13.5" fill="#183539" font-weight="630" text-anchor="middle">499 / 500</text>
+<rect x="300.6" y="274" width="30.2" height="28" rx="0" fill="#fff3e2"/>
+<text x="315.7" y="293" font-size="13.5" fill="#183539" font-weight="630" text-anchor="middle"></text>
+<rect x="330.8" y="274" width="151" height="28" rx="0" fill="#e6f5f0"/>
+<text x="406.3" y="293" font-size="13.5" fill="#183539" font-weight="630" text-anchor="middle">500 / 501</text>
+<text x="48" y="293" font-size="13" fill="#506366" font-weight="500" text-anchor="end">报价</text>
+<path d="M315.7 300L315.7 312" stroke="#975316" stroke-width="1"/>
+<text x="315.7" y="329" font-size="13" fill="#975316" font-weight="600" text-anchor="middle">499 / 501</text>
+<text x="16" y="362" font-size="14" fill="#057366" font-weight="640" text-anchor="start">成交路径</text>
+<text x="99" y="362" font-size="14" fill="#183539" font-weight="500" text-anchor="start">120 手全部成交，满 1,400 毫秒才试买。</text>
+<text x="16" y="390" font-size="14" fill="#b83d36" font-weight="640" text-anchor="start">撤单对照</text>
+<text x="99" y="390" font-size="14" fill="#183539" font-weight="500" text-anchor="start">若最后 20 手撤走，即使报价相同也不买。</text>
+</svg>

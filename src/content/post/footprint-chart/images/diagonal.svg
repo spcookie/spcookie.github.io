@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="585" viewBox="0 0 512 390" role="img" aria-label="第 9 根足迹图 · 相邻两档    60 ÷ 15 = 4 倍" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
-<title>第 9 根足迹图 · 相邻两档    60 ÷ 15 = 4 倍</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="585" viewBox="0 0 512 390" role="img" aria-label="斜线从 94 的 60 手主动卖连到 95 的 15 手主动买，前者是后者的四倍。" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>第 9 根足迹图 · 94 卖量 ÷ 95 买量　60 ÷ 15 = 4 倍</title>
+<desc>斜线从 94 的 60 手主动卖连到 95 的 15 手主动买，前者是后者的四倍。</desc>
 <rect width="512" height="390" fill="#ffffff"/>
 <text x="40" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">价格</text>
 <text x="133" y="29" font-size="14" text-anchor="middle" font-weight="600" fill="#506366">Bid 主动卖</text>
@@ -56,5 +57,5 @@
 <text x="253" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">120</text>
 <text x="362" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">300</text>
 <text x="459" y="332" font-size="16" text-anchor="middle" font-weight="650" fill="#183539">−60</text>
-<text x="256" y="371" font-size="17" text-anchor="middle" font-weight="620" fill="#315a9f">相邻两档    60 ÷ 15 = 4 倍</text>
+<text x="256" y="371" font-size="17" text-anchor="middle" font-weight="620" fill="#315a9f">94 卖量 ÷ 95 买量　60 ÷ 15 = 4 倍</text>
 </svg>

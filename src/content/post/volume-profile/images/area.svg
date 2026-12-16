@@ -3,7 +3,7 @@
 <rect width="512" height="380" fill="#ffffff"/>
 <text x="41" y="29" font-size="14" text-anchor="middle" font-weight="550" fill="#506366">价格</text>
 <text x="83" y="29" font-size="14" text-anchor="start" font-weight="550" fill="#506366">上一交易时段 · 成交量（手）</text>
-<text x="489" y="29" font-size="14" text-anchor="end" font-weight="600" fill="#057366">已纳入 75 手</text>
+<text x="489" y="29" font-size="14" text-anchor="end" font-weight="600" fill="#057366">达到或超过 · 75 手</text>
 <rect x="12" y="168" width="486" height="125" rx="3" fill="#edf7f4"/>
 <path d="M82 41 L82 346" fill="none" stroke="#506366" stroke-width="1"/>
 <text x="82" y="367" font-size="14" text-anchor="middle" font-weight="450" fill="#506366">0</text>

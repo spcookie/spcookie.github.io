@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="702" viewBox="0 0 512 468" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">放量卖出后的反转</title>
+<desc id="desc">5 分钟 · UTC 开盘时刻。指标为Delta 占比（%）。09:15 收 93268.17，指标 -34.60。09:20 收 93118，指标 -11.55。09:25 收 93141.91，指标 -43.81。09:30 收 93215.52，指标 74.50。09:35 收 93053.07，指标 -47.17。09:40 收 93106.31，指标 -36.13。09:45 收 93204.01，指标 -3.13。09:50 收 93403.26，指标 55.07。触发 09:25 柱收回，09:30 柱转为净主动买入。。到期 09:35 开盘买，09:50 开盘卖，末根涨幅不计。</desc>
+<rect width="512" height="468" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">放量卖出后的反转</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">5 分钟 · UTC 开盘时刻</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="15" y="65" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">收盘价（USDT）</text>
+<text x="496" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">虚线为放量柱收盘价 93,141.91</text>
+<rect x="172.814" y="82" width="41.229" height="103" rx="3" fill="#fff3e2"/>
+<rect x="228.529" y="82" width="41.229" height="103" rx="3" fill="#e6f5f0"/>
+<path d="M64 185L494 185" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="189" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,000</text>
+<path d="M64 150.667L494 150.667" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="154.667" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,150</text>
+<path d="M64 116.333L494 116.333" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="120.333" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,300</text>
+<path d="M64 82L494 82" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="86" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,450</text>
+<path d="M179.429 152.518L494 152.518" stroke="#975316" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M82 123.619L137.714 157.991" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M137.714 157.991L193.429 152.518" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M193.429 152.518L249.143 135.67" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M249.143 135.67L304.857 172.853" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M304.857 172.853L360.571 160.667" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M360.571 160.667L416.286 138.304" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M416.286 138.304L472 92.698" stroke="#315a9f" stroke-width="2.1"/>
+<circle cx="82" cy="123.619" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="137.714" cy="157.991" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="193.429" cy="152.518" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="249.143" cy="135.67" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="304.857" cy="172.853" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="360.571" cy="160.667" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="416.286" cy="138.304" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="472" cy="92.698" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="15" y="224" font-size="14" fill="#057366" font-weight="640" text-anchor="start">Delta 占比（%）</text>
+<text x="496" y="224" font-size="13" fill="#506366" font-weight="500" text-anchor="end">按每根的主动买卖差除以总量</text>
+<rect x="172.814" y="241" width="41.229" height="105" rx="3" fill="#fff3e2"/>
+<rect x="228.529" y="241" width="41.229" height="105" rx="3" fill="#e6f5f0"/>
+<path d="M64 346L494 346" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="350" font-size="12" fill="#506366" font-weight="500" text-anchor="end">−80</text>
+<path d="M64 293.5L494 293.5" stroke="#506366" stroke-width="1"/>
+<text x="57" y="297.5" font-size="12" fill="#506366" font-weight="500" text-anchor="end">0</text>
+<path d="M64 241L494 241" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="245" font-size="12" fill="#506366" font-weight="500" text-anchor="end">80</text>
+<rect x="72" y="293.5" width="20" height="22.708" rx="0" fill="#b83d36"/>
+<text x="82" y="330.208" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−34.6</text>
+<rect x="127.714" y="293.5" width="20" height="7.579" rx="0" fill="#b83d36"/>
+<text x="137.714" y="315.079" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−11.5</text>
+<rect x="183.429" y="293.5" width="20" height="28.752" rx="0" fill="#b83d36"/>
+<text x="193.429" y="336.252" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−43.8</text>
+<rect x="239.143" y="244.612" width="20" height="48.888" rx="0" fill="#057366"/>
+<text x="249.143" y="239.612" font-size="12.5" fill="#057366" font-weight="600" text-anchor="middle">+74.5</text>
+<rect x="294.857" y="293.5" width="20" height="30.952" rx="0" fill="#b83d36"/>
+<text x="304.857" y="338.452" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−47.2</text>
+<rect x="350.571" y="293.5" width="20" height="23.71" rx="0" fill="#b83d36"/>
+<text x="360.571" y="331.21" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−36.1</text>
+<rect x="406.286" y="293.5" width="20" height="2.057" rx="0" fill="#b83d36"/>
+<text x="416.286" y="309.557" font-size="12.5" fill="#b83d36" font-weight="600" text-anchor="middle">−3.1</text>
+<rect x="462" y="257.362" width="20" height="36.138" rx="0" fill="#057366"/>
+<text x="472" y="252.362" font-size="12.5" fill="#057366" font-weight="600" text-anchor="middle">+55.1</text>
+<text x="82" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:15</text>
+<text x="137.714" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:20</text>
+<text x="193.429" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">09:25</text>
+<text x="249.143" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">09:30</text>
+<text x="304.857" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:35</text>
+<text x="360.571" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:40</text>
+<text x="416.286" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:45</text>
+<text x="472" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:50</text>
+<rect x="13" y="386" width="486" height="68" rx="5" fill="#eef3fa"/>
+<text x="25" y="412" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">触发</text>
+<text x="99" y="412" font-size="14" fill="#183539" font-weight="500" text-anchor="start">09:25 柱收回，09:30 柱转为净主动买入。</text>
+<text x="25" y="438" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">到期</text>
+<text x="99" y="438" font-size="14" fill="#183539" font-weight="500" text-anchor="start">09:35 开盘买，09:50 开盘卖，末根涨幅不计。</text>
+</svg>

@@ -30,7 +30,7 @@
 <path d="M16 248 L496 248" fill="none" stroke="#dfe8e8" stroke-width="1"/>
 <text x="30" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">柱序</text>
 <text x="30" y="306" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">收盘</text>
-<text x="30" y="337" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">差值</text>
+<text x="30" y="337" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">Delta</text>
 <text x="86" y="275" font-size="14" text-anchor="middle" font-weight="500" fill="#506366">第 8 根</text>
 <text x="86" y="306" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">99</text>
 <text x="86" y="337" font-size="16" text-anchor="middle" font-weight="650" fill="#506366">—</text>

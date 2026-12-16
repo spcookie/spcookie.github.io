@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="702" viewBox="0 0 512 468" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">回落后，价格和买量是否同步？</title>
+<desc id="desc">15 分钟 · UTC 开盘时刻。指标为日内 CVD（BTC）。06:15 收 93654.5，指标 137.01740。06:30 收 93720，指标 195.94698。06:45 收 93757.58，指标 210.54720。07:00 收 93685.25，指标 206.04319。07:15 收 93786.03，指标 214.71333。07:30 收 93741.15，指标 208.22728。07:45 收 93684.1，指标 153.39152。08:00 收 93746.39，指标 162.29354。同步 07:15 柱两项同时收过前峰，07:30 开盘买。。分歧 07:45 柱仅买量跌破中线，08:00 开盘退出。</desc>
+<rect width="512" height="468" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">回落后，价格和买量是否同步？</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">15 分钟 · UTC 开盘时刻</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="15" y="65" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">收盘价（USDT）</text>
+<text x="496" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">价格中线 93,680.395</text>
+<rect x="284.243" y="82" width="41.229" height="103" rx="3" fill="#e6f5f0"/>
+<rect x="395.671" y="82" width="41.229" height="103" rx="3" fill="#fff3e2"/>
+<path d="M64 185L494 185" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="189" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,640</text>
+<path d="M64 133.5L494 133.5" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="137.5" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,720</text>
+<path d="M64 82L494 82" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="86" font-size="12" fill="#506366" font-weight="500" text-anchor="end">93,800</text>
+<path d="M179.429 158.996L494 158.996" stroke="#975316" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M82 175.666L137.714 133.5" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M137.714 133.5L193.429 109.308" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M193.429 109.308L249.143 155.87" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M249.143 155.87L304.857 90.993" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M304.857 90.993L360.571 119.885" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M360.571 119.885L416.286 156.611" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M416.286 156.611L472 116.511" stroke="#315a9f" stroke-width="2.1"/>
+<circle cx="82" cy="175.666" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="137.714" cy="133.5" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="193.429" cy="109.308" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="249.143" cy="155.87" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="304.857" cy="90.993" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="360.571" cy="119.885" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="416.286" cy="156.611" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="472" cy="116.511" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="15" y="224" font-size="14" fill="#057366" font-weight="640" text-anchor="start">日内 CVD（BTC）</text>
+<text x="496" y="224" font-size="13" fill="#506366" font-weight="500" text-anchor="end">买量中线 171.13724</text>
+<rect x="284.243" y="241" width="41.229" height="105" rx="3" fill="#e6f5f0"/>
+<rect x="395.671" y="241" width="41.229" height="105" rx="3" fill="#fff3e2"/>
+<path d="M64 346L494 346" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="350" font-size="12" fill="#506366" font-weight="500" text-anchor="end">120</text>
+<path d="M64 293.5L494 293.5" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="297.5" font-size="12" fill="#506366" font-weight="500" text-anchor="end">170</text>
+<path d="M64 241L494 241" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="245" font-size="12" fill="#506366" font-weight="500" text-anchor="end">220</text>
+<path d="M179.429 292.306L494 292.306" stroke="#975316" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M82 328.132L137.714 266.256" stroke="#057366" stroke-width="2.1"/>
+<path d="M137.714 266.256L193.429 250.925" stroke="#057366" stroke-width="2.1"/>
+<path d="M193.429 250.925L249.143 255.655" stroke="#057366" stroke-width="2.1"/>
+<path d="M249.143 255.655L304.857 246.551" stroke="#057366" stroke-width="2.1"/>
+<path d="M304.857 246.551L360.571 253.361" stroke="#057366" stroke-width="2.1"/>
+<path d="M360.571 253.361L416.286 310.939" stroke="#057366" stroke-width="2.1"/>
+<path d="M416.286 310.939L472 301.592" stroke="#057366" stroke-width="2.1"/>
+<circle cx="82" cy="328.132" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="137.714" cy="266.256" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="193.429" cy="250.925" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="249.143" cy="255.655" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="304.857" cy="246.551" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="360.571" cy="253.361" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="416.286" cy="310.939" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="472" cy="301.592" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<text x="82" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">06:15</text>
+<text x="137.714" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">06:30</text>
+<text x="193.429" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">06:45</text>
+<text x="249.143" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">07:00</text>
+<text x="304.857" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">07:15</text>
+<text x="360.571" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">07:30</text>
+<text x="416.286" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">07:45</text>
+<text x="472" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">08:00</text>
+<rect x="13" y="386" width="486" height="68" rx="5" fill="#eef3fa"/>
+<text x="25" y="412" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">同步</text>
+<text x="99" y="412" font-size="14" fill="#183539" font-weight="500" text-anchor="start">07:15 柱两项同时收过前峰，07:30 开盘买。</text>
+<text x="25" y="438" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">分歧</text>
+<text x="99" y="438" font-size="14" fill="#183539" font-weight="500" text-anchor="start">07:45 柱仅买量跌破中线，08:00 开盘退出。</text>
+</svg>

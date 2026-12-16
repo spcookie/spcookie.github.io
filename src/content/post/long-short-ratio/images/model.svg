@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="702" viewBox="0 0 512 468" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">账户降温以后，再等价格走弱</title>
+<desc id="desc">1 小时 · UTC 收盘时刻。指标为全体账户多空比。07:00 收 99500，指标 1.90。08:00 收 100000，指标 2.20。09:00 收 100300，指标 2.30。10:00 收 100100，指标 1.95。11:00 收 99500，指标 1.90。12:00 收 99100，指标 1.86。13:00 收 99000，指标 1.93。只观察 10:00 比值降到 1.95，价格还在 99,600 上方。。做空 11:00 两项都满足，11:01 卖出，13:01 买回。</desc>
+<rect width="512" height="468" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">账户降温以后，再等价格走弱</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">1 小时 · UTC 收盘时刻</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="15" y="65" font-size="14" fill="#315a9f" font-weight="640" text-anchor="start">收盘价（USDT）</text>
+<text x="496" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">比 08:00 收盘低 0.4% 的位置为 99,600</text>
+<rect x="252.95" y="82" width="48.1" height="103" rx="3" fill="#fff3e2"/>
+<rect x="317.95" y="82" width="48.1" height="103" rx="3" fill="#e6f5f0"/>
+<path d="M64 185L494 185" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="189" font-size="12" fill="#506366" font-weight="500" text-anchor="end">98,800</text>
+<path d="M64 133.5L494 133.5" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="137.5" font-size="12" fill="#506366" font-weight="500" text-anchor="end">99,600</text>
+<path d="M64 82L494 82" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="86" font-size="12" fill="#506366" font-weight="500" text-anchor="end">100,400</text>
+<path d="M133 133.5L494 133.5" stroke="#975316" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M82 139.938L147 107.75" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M147 107.75L212 88.438" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M212 88.438L277 101.312" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M277 101.312L342 139.938" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M342 139.938L407 165.688" stroke="#315a9f" stroke-width="2.1"/>
+<path d="M407 165.688L472 172.125" stroke="#315a9f" stroke-width="2.1"/>
+<circle cx="82" cy="139.938" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="147" cy="107.75" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="212" cy="88.438" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="277" cy="101.312" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="342" cy="139.938" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="407" cy="165.688" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<circle cx="472" cy="172.125" r="4.4" fill="#315a9f" stroke="white" stroke-width="1.4"/>
+<text x="15" y="224" font-size="14" fill="#057366" font-weight="640" text-anchor="start">全体账户多空比</text>
+<text x="496" y="224" font-size="13" fill="#506366" font-weight="500" text-anchor="end">08:00 固定第 95 百分位为 2.00</text>
+<rect x="252.95" y="241" width="48.1" height="105" rx="3" fill="#fff3e2"/>
+<rect x="317.95" y="241" width="48.1" height="105" rx="3" fill="#e6f5f0"/>
+<path d="M64 346L494 346" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="350" font-size="12" fill="#506366" font-weight="500" text-anchor="end">1.80</text>
+<path d="M64 311L494 311" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="315" font-size="12" fill="#506366" font-weight="500" text-anchor="end">2.00</text>
+<path d="M64 276L494 276" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="280" font-size="12" fill="#506366" font-weight="500" text-anchor="end">2.20</text>
+<path d="M64 241L494 241" stroke="#dde7e7" stroke-width="1"/>
+<text x="57" y="245" font-size="12" fill="#506366" font-weight="500" text-anchor="end">2.40</text>
+<path d="M68 311L494 311" stroke="#975316" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M82 328.5L147 276" stroke="#057366" stroke-width="2.1"/>
+<path d="M147 276L212 258.5" stroke="#057366" stroke-width="2.1"/>
+<path d="M212 258.5L277 319.75" stroke="#057366" stroke-width="2.1"/>
+<path d="M277 319.75L342 328.5" stroke="#057366" stroke-width="2.1"/>
+<path d="M342 328.5L407 335.5" stroke="#057366" stroke-width="2.1"/>
+<path d="M407 335.5L472 323.25" stroke="#057366" stroke-width="2.1"/>
+<circle cx="82" cy="328.5" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="147" cy="276" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="212" cy="258.5" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="277" cy="319.75" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="342" cy="328.5" r="4.4" fill="#975316" stroke="white" stroke-width="1.4"/>
+<circle cx="407" cy="335.5" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<circle cx="472" cy="323.25" r="4.4" fill="#057366" stroke="white" stroke-width="1.4"/>
+<text x="82" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">07:00</text>
+<text x="147" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">08:00</text>
+<text x="212" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">09:00</text>
+<text x="277" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">10:00</text>
+<text x="342" y="371" font-size="12.5" fill="#975316" font-weight="650" text-anchor="middle">11:00</text>
+<text x="407" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">12:00</text>
+<text x="472" y="371" font-size="12.5" fill="#506366" font-weight="450" text-anchor="middle">13:00</text>
+<rect x="13" y="386" width="486" height="68" rx="5" fill="#eef3fa"/>
+<text x="25" y="412" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">只观察</text>
+<text x="99" y="412" font-size="14" fill="#183539" font-weight="500" text-anchor="start">10:00 比值降到 1.95，价格还在 99,600 上方。</text>
+<text x="25" y="438" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">做空</text>
+<text x="99" y="438" font-size="14" fill="#183539" font-weight="500" text-anchor="start">11:00 两项都满足，11:01 卖出，13:01 买回。</text>
+</svg>

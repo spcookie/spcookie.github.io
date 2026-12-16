@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="723" viewBox="0 0 512 482" role="img" aria-label="前十分钟成交量最大的一档从 93,650 起。随后五分钟成交量差最小的一档从 93,475 起，主动卖出比主动买入多 64.418 BTC。" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title>前十分钟成交量最大的一档从 93,650 起。随后五分钟成交量差最小的一档从 93,475 起，主动卖出比主动买入多 64.418 BTC。</title>
+<rect width="512" height="482" fill="#ffffff"/>
+<text x="15" y="25" font-size="16" text-anchor="start" font-weight="650" fill="#183539">BTCUSDT 永续 · 每档 25 USDT</text>
+<text x="497" y="25" font-size="13" text-anchor="end" font-weight="500" fill="#506366">数量单位 BTC</text>
+<rect x="81" y="42" width="153" height="27" rx="4" fill="#e9f1fd"/>
+<text x="157" y="60" font-size="14" text-anchor="middle" font-weight="600" fill="#315a9f">00:00–00:10   VP</text>
+<rect x="244" y="42" width="254" height="27" rx="4" fill="#f1f5f5"/>
+<text x="371" y="60" font-size="14" text-anchor="middle" font-weight="600" fill="#183539">00:10–00:15   足迹图</text>
+<text x="44" y="89" font-size="14" text-anchor="middle" font-weight="580" fill="#506366">档下沿</text>
+<text x="157" y="89" font-size="14" text-anchor="middle" font-weight="580" fill="#315a9f">总量</text>
+<text x="284" y="89" font-size="14" text-anchor="middle" font-weight="580" fill="#b83d36">主动卖</text>
+<text x="368" y="89" font-size="14" text-anchor="middle" font-weight="580" fill="#057366">主动买</text>
+<text x="455" y="89" font-size="14" text-anchor="middle" font-weight="580" fill="#506366">Delta</text>
+<rect x="81" y="129" width="153" height="116" rx="3" fill="#edf3ff"/>
+<path d="M14 100 L498 100" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="119" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,675</text>
+<rect x="85" y="106" width="11.848830000000001" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="119" font-size="14" text-anchor="end" font-weight="450" fill="#183539">23.233</text>
+<text x="313" y="119" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<text x="396" y="119" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<text x="489" y="119" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<path d="M14 129 L498 129" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="148" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,650</text>
+<rect x="85" y="135" width="74.12901" height="17" rx="1" fill="#315a9f"/>
+<text x="228" y="148" font-size="14" text-anchor="end" font-weight="700" fill="#315a9f">145.351</text>
+<text x="313" y="148" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<text x="396" y="148" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<text x="489" y="148" font-size="14" text-anchor="end" font-weight="450" fill="#506366">0.000</text>
+<path d="M14 158 L498 158" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="177" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,625</text>
+<rect x="85" y="164" width="43.74474" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="177" font-size="14" text-anchor="end" font-weight="450" fill="#183539">85.774</text>
+<text x="313" y="177" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">0.848</text>
+<text x="396" y="177" font-size="14" text-anchor="end" font-weight="450" fill="#057366">0.709</text>
+<text x="489" y="177" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−0.139</text>
+<path d="M14 187 L498 187" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="206" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,600</text>
+<rect x="85" y="193" width="34.54026" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="206" font-size="14" text-anchor="end" font-weight="450" fill="#183539">67.726</text>
+<text x="313" y="206" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">29.731</text>
+<text x="396" y="206" font-size="14" text-anchor="end" font-weight="450" fill="#057366">27.921</text>
+<text x="489" y="206" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−1.810</text>
+<path d="M14 216 L498 216" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="235" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,575</text>
+<rect x="85" y="222" width="61.31373" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="235" font-size="14" text-anchor="end" font-weight="450" fill="#183539">120.223</text>
+<text x="313" y="235" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">19.696</text>
+<text x="396" y="235" font-size="14" text-anchor="end" font-weight="450" fill="#057366">13.848</text>
+<text x="489" y="235" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−5.848</text>
+<path d="M14 245 L498 245" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="264" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,550</text>
+<rect x="85" y="251" width="8.18091" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="264" font-size="14" text-anchor="end" font-weight="450" fill="#183539">16.041</text>
+<text x="313" y="264" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">5.236</text>
+<text x="396" y="264" font-size="14" text-anchor="end" font-weight="450" fill="#057366">3.218</text>
+<text x="489" y="264" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−2.018</text>
+<path d="M14 274 L498 274" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="293" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,525</text>
+<rect x="85" y="280" width="19.12449" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="293" font-size="14" text-anchor="end" font-weight="450" fill="#183539">37.499</text>
+<text x="313" y="293" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">57.502</text>
+<text x="396" y="293" font-size="14" text-anchor="end" font-weight="450" fill="#057366">14.832</text>
+<text x="489" y="293" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−42.670</text>
+<path d="M14 303 L498 303" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="322" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,500</text>
+<rect x="85" y="309" width="6.169980000000001" height="17" rx="1" fill="#89a7ce"/>
+<text x="228" y="322" font-size="14" text-anchor="end" font-weight="450" fill="#183539">12.098</text>
+<text x="313" y="322" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">86.413</text>
+<text x="396" y="322" font-size="14" text-anchor="end" font-weight="450" fill="#057366">31.519</text>
+<text x="489" y="322" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−54.894</text>
+<rect x="244" y="332" width="254" height="29" rx="2" fill="#fff0eb"/>
+<path d="M14 332 L498 332" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="351" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,475</text>
+<text x="228" y="351" font-size="14" text-anchor="end" font-weight="450" fill="#183539">0.000</text>
+<text x="313" y="351" font-size="14" text-anchor="end" font-weight="680" fill="#b83d36">89.624</text>
+<text x="396" y="351" font-size="14" text-anchor="end" font-weight="680" fill="#057366">25.206</text>
+<text x="489" y="351" font-size="14" text-anchor="end" font-weight="680" fill="#183539">−64.418</text>
+<path d="M14 361 L498 361" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="70" y="380" font-size="14" text-anchor="end" font-weight="550" fill="#183539">93,450</text>
+<text x="228" y="380" font-size="14" text-anchor="end" font-weight="450" fill="#183539">0.000</text>
+<text x="313" y="380" font-size="14" text-anchor="end" font-weight="450" fill="#b83d36">50.060</text>
+<text x="396" y="380" font-size="14" text-anchor="end" font-weight="450" fill="#057366">23.841</text>
+<text x="489" y="380" font-size="14" text-anchor="end" font-weight="450" fill="#183539">−26.219</text>
+<path d="M14 390 L498 390" fill="none" stroke="#dfe8e8" stroke-width="1"/>
+<text x="69" y="412" font-size="14" text-anchor="end" font-weight="650" fill="#183539">合计</text>
+<text x="228" y="412" font-size="14" text-anchor="end" font-weight="650" fill="#183539">507.945</text>
+<text x="313" y="412" font-size="14" text-anchor="end" font-weight="650" fill="#183539">339.110</text>
+<text x="396" y="412" font-size="14" text-anchor="end" font-weight="650" fill="#183539">141.094</text>
+<text x="489" y="412" font-size="14" text-anchor="end" font-weight="650" fill="#183539">−198.016</text>
+<text x="15" y="442" font-size="14" text-anchor="start" font-weight="500" fill="#315a9f">蓝底为前十分钟的价值区，深蓝条为 POC。</text>
+<text x="15" y="465" font-size="14" text-anchor="start" font-weight="500" fill="#b83d36">红底为随后五分钟内主动卖量超过主动买量最多的一档。</text>
+</svg>

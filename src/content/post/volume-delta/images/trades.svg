@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="558" viewBox="0 0 512 372" role="img" aria-label="七笔成交的柱内累计差，第四笔和第七笔均为负 60 手" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
 <title>七笔成交的柱内累计差，第四笔和第七笔均为负 60 手</title>
+<desc>从零开始。七笔成交的累计差分别为 +10、+30、−10、−60、−150、−110 和 −60 手。棕色虚线连接第 4 笔与第 7 笔，这两笔的成交价分别为 94 和 97。</desc>
 <rect width="512" height="372" fill="#ffffff"/>
 <text x="20" y="27" font-size="16" text-anchor="start" font-weight="600" fill="#183539">第 9 根 · 柱内累计差（手）</text>
 <text x="489" y="27" font-size="14" text-anchor="end" font-weight="450" fill="#506366">主动买加，主动卖减</text>
@@ -13,8 +14,8 @@
 <text x="40" y="282" font-size="13" text-anchor="end" font-weight="500" fill="#506366">−100</text>
 <path d="M48 313 L492 313" fill="none" stroke="#dfe8e8" stroke-width="1" stroke-dasharray="3 3"/>
 <text x="40" y="318" font-size="13" text-anchor="end" font-weight="500" fill="#506366">−150</text>
-<text x="17" y="66" font-size="14" text-anchor="start" font-weight="500" fill="#506366">价</text>
-<text x="17" y="96" font-size="14" text-anchor="start" font-weight="500" fill="#506366">量</text>
+<text x="9" y="66" font-size="14" text-anchor="start" font-weight="500" fill="#506366">成交价</text>
+<text x="9" y="96" font-size="14" text-anchor="start" font-weight="500" fill="#506366">单笔差</text>
 <path d="M16 113 L496 113" fill="none" stroke="#dfe8e8" stroke-width="1"/>
 <text x="83" y="66" font-size="16" text-anchor="middle" font-weight="550" fill="#183539">99</text>
 <text x="83" y="96" font-size="16" text-anchor="middle" font-weight="600" fill="#057366">+10</text>
@@ -52,14 +53,15 @@
 <path d="M278 248.2 L343 313" fill="none" stroke="#315a9f" stroke-width="2.4"/>
 <path d="M343 313 L408 284.2" fill="none" stroke="#315a9f" stroke-width="2.4"/>
 <path d="M408 284.2 L473 248.2" fill="none" stroke="#315a9f" stroke-width="2.4"/>
+<circle cx="48" cy="205" r="3.2" fill="#ffffff" stroke="#315a9f" stroke-width="1.8"/>
 <circle cx="83" cy="197.8" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
-<text x="83" y="185.8" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+10</text>
+<text x="83" y="177.8" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+10</text>
 <circle cx="148" cy="183.4" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
 <text x="148" y="171.4" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">+30</text>
 <circle cx="213" cy="212.2" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
 <text x="213" y="236.2" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">−10</text>
 <circle cx="278" cy="248.2" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
-<text x="278" y="272.2" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">−60</text>
+<text x="278" y="270.2" dx="-10" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">−60</text>
 <circle cx="343" cy="313" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>
 <text x="343" y="337" font-size="15" text-anchor="middle" font-weight="620" fill="#315a9f">−150</text>
 <circle cx="408" cy="284.2" r="4.8" fill="#315a9f" stroke="white" stroke-width="1.4"/>

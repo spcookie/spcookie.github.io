@@ -1,19 +1,20 @@
 ---
+import { Icon } from "astro-icon/components";
+import sharp from "sharp";
+import { renderSVG } from "uqr";
+
 interface Props {
-	title: string;
 	url: string;
-	description?: string;
 }
 
-const { title, url, description } = Astro.props;
+const { url } = Astro.props;
+const qqHref = `https://connect.qq.com/widget/shareqq/index.html?url=${encodeURIComponent(url)}`;
 
-const tweetText = description ? `${title} — ${description}` : title;
-const twitterHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
-	tweetText,
-)}&url=${encodeURIComponent(url)}`;
-const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
-	url,
-)}`;
+// Keep a four-module quiet zone and generate the QR locally at build time.
+const qr = await sharp(Buffer.from(renderSVG(url, { border: 4, ecc: "M" })))
+	.png({ palette: true, colours: 2 })
+	.toBuffer();
+const wechatQr = `data:image/png;base64,${qr.toString("base64")}`;
 ---
 
 <div class="share" data-pagefind-ignore>
@@ -21,55 +22,28 @@ const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?url=${enco
 	<div class="share-buttons">
 		<a
 			class="share-btn"
-			href={twitterHref}
+			href={qqHref}
 			target="_blank"
-			rel="noopener"
-			aria-label="分享到 X"
+			rel="noopener noreferrer"
+			aria-label="分享到 QQ"
 		>
-			<svg
-				aria-hidden="true"
-				focusable="false"
-				width="14"
-				height="14"
-				viewBox="0 0 24 24"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="1.8"
-				stroke-linecap="round"
-				stroke-linejoin="round"
-			>
-				<path d="M4 4l7.5 9.5L4.5 20H7l5.5-5.5L17 20h3l-7.8-9.9L19.5 4H17l-4.8 5.2L8 4H4z"></path>
+			<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M12 1.5c-4.6 0-7 3.8-7.2 9C3.5 12.7 2 16 2.6 17.2c.4.7 1.6-.2 2.6-1.2.3 1.3 1.1 2.5 2.1 3.3-2.1.5-3.1 1.3-2.6 2 .7 1.2 5.4 1.2 7.3.1 1.9 1.1 6.6 1.1 7.3-.1.5-.7-.5-1.5-2.6-2 1-.8 1.8-2 2.1-3.3 1 1 2.2 1.9 2.6 1.2.6-1.2-.9-4.5-2.2-6.7C19 5.3 16.6 1.5 12 1.5Z" />
 			</svg>
-			<span>X</span>
+			<span>QQ</span>
 		</a>
 
-		<a
+		<button
 			class="share-btn"
-			href={linkedinHref}
-			target="_blank"
-			rel="noopener"
-			aria-label="分享到 LinkedIn"
+			type="button"
+			aria-label="分享到微信"
+			aria-haspopup="dialog"
+			aria-controls="wechat-share"
+			data-share-wechat
 		>
-			<svg
-				aria-hidden="true"
-				focusable="false"
-				width="14"
-				height="14"
-				viewBox="0 0 24 24"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="1.8"
-				stroke-linecap="round"
-				stroke-linejoin="round"
-			>
-				<rect x="3" y="3" width="18" height="18" rx="2"></rect>
-				<line x1="8" y1="10" x2="8" y2="17"></line>
-				<circle cx="8" cy="7" r="0.6" fill="currentColor"></circle>
-				<path d="M12 17v-4a2 2 0 0 1 4 0v4"></path>
-				<line x1="12" y1="10" x2="12" y2="17"></line>
-			</svg>
-			<span>LinkedIn</span>
-		</a>
+			<Icon name="mdi:wechat" size={17} aria-hidden="true" />
+			<span>微信</span>
+		</button>
 
 		<button
 			class="share-btn share-copy"
@@ -96,6 +70,20 @@ const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?url=${enco
 			<span class="share-copy-label">复制链接</span>
 		</button>
 	</div>
+
+	<dialog id="wechat-share" aria-labelledby="wechat-title" aria-describedby="wechat-hint">
+		<form method="dialog">
+			<h2 id="wechat-title">分享到微信</h2>
+			<img src={wechatQr} width="208" height="208" alt="本篇文章的微信分享二维码" />
+			<p id="wechat-hint">用微信扫一扫，打开文章后<br />点右上角「···」分享给朋友。</p>
+			<div class="share-buttons">
+				<button type="button" class="share-btn share-copy" data-share-copy data-url={url}>
+					<span class="share-copy-label">复制链接</span>
+				</button>
+				<button class="share-btn" type="submit">关闭</button>
+			</div>
+		</form>
+	</dialog>
 </div>
 
 <style>
@@ -158,6 +146,46 @@ const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?url=${enco
 		border-color: hsl(var(--theme-accent));
 	}
 
+	#wechat-share {
+		margin: auto;
+		width: min(300px, 92vw);
+		padding: 0;
+		border: 1px solid var(--hairline);
+		border-radius: 12px;
+		background: var(--paper);
+		color: hsl(var(--theme-text));
+		box-shadow: 0 24px 90px #10090038;
+	}
+	#wechat-share::backdrop {
+		background: rgb(23 16 9 / 45%);
+		backdrop-filter: blur(3px);
+	}
+	#wechat-share form {
+		display: grid;
+		justify-items: center;
+		gap: 16px;
+		padding: 24px;
+		text-align: center;
+	}
+	#wechat-title {
+		margin: 0;
+		font: 600 18px/1.4 var(--font-sans);
+	}
+	#wechat-share img {
+		max-width: 100%;
+		height: auto;
+		border-radius: 6px;
+	}
+	#wechat-hint {
+		margin: 0;
+		color: hsl(var(--theme-text-muted));
+		font: 14px/1.7 var(--font-sans);
+	}
+	#wechat-share .share-btn {
+		font-size: 13px;
+		padding: 7px 16px;
+	}
+
 	@media (max-width: 420px) {
 		.share { gap: 10px; }
 		.share-btn { padding: 4px 8px; font-size: 10.5px; }
@@ -165,6 +193,12 @@ const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?url=${enco
 </style>
 
 <script>
+	const wechat = document.querySelector<HTMLDialogElement>("#wechat-share")!;
+	document.querySelector("[data-share-wechat]")!.addEventListener("click", () => wechat.showModal());
+	wechat.addEventListener("click", (event) => {
+		if (event.target === wechat) wechat.close();
+	});
+
 	document.querySelectorAll<HTMLButtonElement>("[data-share-copy]").forEach((btn) => {
 		const label = btn.querySelector<HTMLElement>(".share-copy-label");
 		const original = label?.textContent ?? "复制链接";

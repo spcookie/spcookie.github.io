@@ -2,26 +2,26 @@
 <title>2025 年 1 月 1 日，00:10 未平仓数量比零点更少，名义价值却更高</title>
 <rect width="512" height="384" fill="#ffffff"/>
 <text x="20" y="26" font-size="17" text-anchor="start" font-weight="650" fill="#183539">相对零点的 OI 变化</text>
-<text x="492" y="26" font-size="14" text-anchor="end" font-weight="500" fill="#506366">BTCUSDT 永续 · UTC</text>
+<text x="492" y="26" font-size="14" text-anchor="end" font-weight="500" fill="#506366">币安 BTCUSDT 永续 · UTC</text>
 <rect x="275" y="43" width="106" height="302" rx="4" fill="#fef4e7"/>
-<text x="20" y="64" font-size="15" text-anchor="start" font-weight="550" fill="#506366">合约数量（BTC）</text>
+<text x="20" y="64" font-size="15" text-anchor="start" font-weight="550" fill="#506366">持仓数量变化（BTC）</text>
 <path d="M18 164 L495 164" fill="none" stroke="#506366" stroke-width="1"/>
 <text x="80" y="156" font-size="16" text-anchor="middle" font-weight="650" fill="#506366">0</text>
-<rect x="181" y="150.56924" width="46" height="13.430759999999992" rx="0" fill="#057366"/>
+<rect x="181" y="150.56924" width="46" height="13.43076" rx="0" fill="#057366"/>
 <text x="204" y="142.56924" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+15.989</text>
-<rect x="305" y="164" width="46" height="0.9618000000000109" rx="0" fill="#b83d36"/>
+<rect x="305" y="164" width="46" height="0.9618" rx="0" fill="#b83d36"/>
 <text x="328" y="187" font-size="16" text-anchor="middle" font-weight="650" fill="#b83d36">−1.145</text>
-<rect x="429" y="80.86604000000001" width="46" height="83.13395999999999" rx="0" fill="#057366"/>
-<text x="452" y="72.86604000000001" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+98.969</text>
-<text x="20" y="226" font-size="15" text-anchor="start" font-weight="550" fill="#506366">名义价值（百万 USDT）</text>
+<rect x="429" y="80.86604" width="46" height="83.13396" rx="0" fill="#057366"/>
+<text x="452" y="72.86604" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+98.969</text>
+<text x="20" y="226" font-size="15" text-anchor="start" font-weight="550" fill="#506366">名义价值变化（百万 USDT）</text>
 <path d="M18 326 L495 326" fill="none" stroke="#506366" stroke-width="1"/>
 <text x="80" y="318" font-size="16" text-anchor="middle" font-weight="650" fill="#506366">0</text>
-<rect x="181" y="273.47" width="46" height="52.52999999999997" rx="0" fill="#057366"/>
-<text x="204" y="265.47" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+10.506</text>
-<rect x="305" y="307.89" width="46" height="18.110000000000014" rx="0" fill="#057366"/>
-<text x="328" y="299.89" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+3.622</text>
-<rect x="429" y="241.505" width="46" height="84.495" rx="0" fill="#057366"/>
-<text x="452" y="233.505" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+16.899</text>
+<rect x="181" y="273.47020" width="46" height="52.52980" rx="0" fill="#057366"/>
+<text x="204" y="265.47020" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+10.506</text>
+<rect x="305" y="307.89083" width="46" height="18.10917" rx="0" fill="#057366"/>
+<text x="328" y="299.89083" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+3.622</text>
+<rect x="429" y="241.50529" width="46" height="84.49471" rx="0" fill="#057366"/>
+<text x="452" y="233.50529" font-size="16" text-anchor="middle" font-weight="650" fill="#057366">+16.899</text>
 <text x="80" y="365" font-size="15" text-anchor="middle" font-weight="600" fill="#506366">00:00</text>
 <text x="204" y="365" font-size="15" text-anchor="middle" font-weight="600" fill="#506366">00:05</text>
 <text x="328" y="365" font-size="15" text-anchor="middle" font-weight="600" fill="#945418">00:10</text>

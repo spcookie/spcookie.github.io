@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="684" viewBox="0 0 512 456" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">收回价值区后放弃交易</title>
+<desc id="desc">05:10、05:15 两根收盘回到价值区，05:20 试算往返成本 206.16，大于到 POC 的毛价差 78.88 USDT。</desc>
+<rect width="512" height="456" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">收回价值区，还剩多少空间？</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">BTC 现货 · UTC 开盘时刻</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="16" y="65" font-size="14" fill="#315a9f" font-weight="650" text-anchor="start">成交价（USDT）</text>
+<text x="495" y="65" font-size="13" fill="#506366" font-weight="500" text-anchor="end">前一小时的分布已固定</text>
+<rect x="67" y="107.5" width="426" height="93" rx="0" fill="#e6f5f0"/>
+<rect x="67" y="107.5" width="426" height="15.5" rx="0" fill="#b1e2d8"/>
+<text x="59" y="282" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,500</text>
+<path d="M67 278L493 278" stroke="#dde7e7" stroke-width="1.25"/>
+<text x="59" y="251" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,550</text>
+<path d="M67 247L493 247" stroke="#dde7e7" stroke-width="1.25"/>
+<text x="59" y="220" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,600</text>
+<path d="M67 216L493 216" stroke="#b83d36" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="59" y="204.5" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,625</text>
+<path d="M67 200.5L493 200.5" stroke="#315a9f" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="59" y="158" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,700</text>
+<path d="M67 154L493 154" stroke="#dde7e7" stroke-width="1.25"/>
+<text x="59" y="127" font-size="12.5" fill="#506366" font-weight="500" text-anchor="end">93,750</text>
+<path d="M67 123L493 123" stroke="#057366" stroke-width="1.25" stroke-dasharray="4 3"/>
+<text x="490" y="119" font-size="12.5" fill="#057366" font-weight="650" text-anchor="end">POC 下沿</text>
+<text x="490" y="196.5" font-size="12.5" fill="#315a9f" font-weight="650" text-anchor="end">VAL</text>
+<text x="490" y="212" font-size="12.5" fill="#b83d36" font-weight="650" text-anchor="end">保护线</text>
+<path d="M101 224.37L101 248.612" stroke="#057366" stroke-width="1.8"/>
+<rect x="89.5" y="224.376" width="23" height="20.2" rx="1" fill="#057366"/>
+<text x="101" y="300" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">05:00</text>
+<path d="M171 202.67L171 227.656" stroke="#b83d36" stroke-width="1.8"/>
+<rect x="159.5" y="224.37" width="23" height="3.286" rx="1" fill="#b83d36"/>
+<text x="171" y="300" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">05:05</text>
+<path d="M241 166.4L241 227.656" stroke="#057366" stroke-width="1.8"/>
+<rect x="229.5" y="192.13" width="23" height="35.526" rx="1" fill="#057366"/>
+<text x="241" y="300" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">05:10</text>
+<path d="M311 171.899L311 207.01" stroke="#057366" stroke-width="1.8"/>
+<rect x="299.5" y="171.899" width="23" height="20.231" rx="1" fill="#057366"/>
+<text x="311" y="300" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">05:15</text>
+<path d="M381 111.536L381 171.906" stroke="#057366" stroke-width="1.8"/>
+<rect x="369.5" y="135.4" width="23" height="36.506" rx="1" fill="#057366"/>
+<text x="381" y="300" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">05:20</text>
+<path d="M346 78L346 278" stroke="#975316" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="311" y="146" font-size="13" fill="#975316" font-weight="650" text-anchor="middle">第 2 次</text>
+<text x="241" y="146" font-size="13" fill="#975316" font-weight="650" text-anchor="middle">第 1 次</text>
+<text x="381" y="87" font-size="13" fill="#506366" font-weight="500" text-anchor="middle">事后</text>
+<path d="M15 319L497 319" stroke="#dde7e7" stroke-width="1"/>
+<text x="17" y="344" font-size="14" fill="#183539" font-weight="650" text-anchor="start">每 BTC 试算</text>
+<text x="496" y="344" font-size="13" fill="#506366" font-weight="500" text-anchor="end">按 93,671.12 估算 · USDT</text>
+<text x="17" y="372" font-size="14" fill="#183539" font-weight="500" text-anchor="start">到目标的价差</text>
+<rect x="122" y="358" width="100.966" height="18" rx="2" fill="#057366"/>
+<text x="230.966" y="372" font-size="14" fill="#057366" font-weight="650" text-anchor="start">78.88</text>
+<text x="17" y="402" font-size="14" fill="#183539" font-weight="500" text-anchor="start">预估往返成本</text>
+<rect x="122" y="388" width="263.889" height="18" rx="2" fill="#b83d36"/>
+<text x="393.889" y="402" font-size="14" fill="#b83d36" font-weight="650" text-anchor="start">206.16</text>
+<text x="17" y="437" font-size="14" fill="#975316" font-weight="620" text-anchor="start">成本比目标价差高 127.28 USDT，放弃这一次。</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="768" height="462" viewBox="0 0 512 308" role="img" aria-labelledby="title desc" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">同样的买卖量，三种不同的 CVD 影线</title>
+<desc id="desc">三根累计差蜡烛都开在零、收在负六十。先卖后买最低负一百八十，七笔成交最高正三十、最低负一百五十，先买后卖最高正一百二十。单位为手。</desc>
+<rect width="512" height="308" fill="#fff"/>
+<g font-size="15" fill="#183539" font-weight="600">
+<text x="19" y="27">柱内 CVD（手）</text>
+<text x="493" y="27" fill="#506366" text-anchor="end" font-weight="450">主动买 120 · 主动卖 180</text>
+</g>
+<path d="M52 57H493 M52 94.2H493 M52 205.8H493 M52 243H493" stroke="#dfe8e8" stroke-dasharray="3 3"/>
+<path d="M52 131.4H493 M52 168.6H493" stroke="#829899"/>
+<g text-anchor="end" font-size="14" fill="#506366">
+<text x="45" y="62">+120</text>
+<text x="45" y="99.2">+60</text>
+<text x="45" y="136.4">0</text>
+<text x="45" y="173.6">−60</text>
+<text x="45" y="210.8">−120</text>
+<text x="45" y="248">−180</text>
+</g>
+<g stroke="#b83d36" stroke-width="2.6">
+<path d="M120 168.6V243 M269 112.8V224.4 M418 57V131.4"/>
+</g>
+<g fill="#b83d36">
+<rect x="99" y="131.4" width="42" height="37.2"/>
+<rect x="248" y="131.4" width="42" height="37.2"/>
+<rect x="397" y="131.4" width="42" height="37.2"/>
+<circle cx="120" cy="243" r="3.2"/>
+<circle cx="269" cy="112.8" r="3.2"/>
+<circle cx="269" cy="224.4" r="3.2"/>
+<circle cx="418" cy="57" r="3.2"/>
+</g>
+<g font-size="15" font-weight="600" fill="#183539">
+<text x="131" y="239">−180</text>
+<text x="280" y="117.8">+30</text>
+<text x="280" y="229.4">−150</text>
+<text x="429" y="53">+120</text>
+<g text-anchor="middle">
+<text x="120" y="277">先卖后买</text>
+<text x="269" y="277">上一课的七笔</text>
+<text x="418" y="277">先买后卖</text>
+</g>
+</g>
+</svg>

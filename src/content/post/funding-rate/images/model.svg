@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="711" viewBox="0 0 512 474" role="img" aria-labelledby="title desc" xml:lang="zh-CN" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="title">收到相同资金费的两笔现货与永续配对</title>
+<desc id="desc">两笔都收到 18 USDT。第一笔价差赚 6，扣费后净得 11.94。第二笔价差亏 12，扣费后净亏 6.07。</desc>
+<rect width="512" height="474" fill="#ffffff"/>
+<text x="15" y="26" font-size="16" fill="#183539" font-weight="650" text-anchor="start">空头收到资金费，组合仍可能亏损</text>
+<text x="496" y="26" font-size="13" fill="#506366" font-weight="500" text-anchor="end">模拟 · USDT</text>
+<path d="M14 40L498 40" stroke="#dde7e7" stroke-width="1"/>
+<text x="16" y="67" font-size="14" fill="#506366" font-weight="500" text-anchor="start">两笔都持有 0.1 BTC 现货和等量永续空仓</text>
+<text x="16" y="100" font-size="15" fill="#315a9f" font-weight="640" text-anchor="start">A　价差从 100 缩到 40</text>
+<text x="495" y="100" font-size="15" fill="#057366" font-weight="670" text-anchor="end">净额 +11.94</text>
+<path d="M165 115L165 227" stroke="#506366" stroke-width="1"/>
+<text x="165" y="244" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">0</text>
+<path d="M237 115L237 227" stroke="#dde7e7" stroke-width="1"/>
+<text x="237" y="244" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">6</text>
+<path d="M309 115L309 227" stroke="#dde7e7" stroke-width="1"/>
+<text x="309" y="244" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">12</text>
+<path d="M381 115L381 227" stroke="#dde7e7" stroke-width="1"/>
+<text x="381" y="244" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">18</text>
+<path d="M453 115L453 227" stroke="#dde7e7" stroke-width="1"/>
+<text x="453" y="244" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">24</text>
+<text x="16" y="137" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">实收资金费</text>
+<rect x="165" y="120" width="216" height="24" rx="2" fill="#057366"/>
+<text x="273" y="137" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">+18.00</text>
+<path d="M381 144L381 158" stroke="#506366" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="16" y="175" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">两腿价差</text>
+<rect x="381" y="158" width="72" height="24" rx="2" fill="#057366"/>
+<text x="417" y="175" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">+6.00</text>
+<path d="M453 182L453 196" stroke="#506366" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="16" y="213" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">手续费</text>
+<rect x="308.246" y="196" width="144.754" height="24" rx="2" fill="#b83d36"/>
+<text x="380.623" y="213" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">−12.06</text>
+<circle cx="308.246" cy="208" r="4" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="16" y="280" font-size="15" fill="#315a9f" font-weight="640" text-anchor="start">B　价差从 100 扩到 220</text>
+<text x="495" y="280" font-size="15" fill="#b83d36" font-weight="670" text-anchor="end">净额 −6.07</text>
+<path d="M165 295L165 407" stroke="#506366" stroke-width="1"/>
+<text x="165" y="424" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">0</text>
+<path d="M237 295L237 407" stroke="#dde7e7" stroke-width="1"/>
+<text x="237" y="424" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">6</text>
+<path d="M309 295L309 407" stroke="#dde7e7" stroke-width="1"/>
+<text x="309" y="424" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">12</text>
+<path d="M381 295L381 407" stroke="#dde7e7" stroke-width="1"/>
+<text x="381" y="424" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">18</text>
+<path d="M453 295L453 407" stroke="#dde7e7" stroke-width="1"/>
+<text x="453" y="424" font-size="12" fill="#506366" font-weight="500" text-anchor="middle">24</text>
+<text x="16" y="317" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">实收资金费</text>
+<rect x="165" y="300" width="216" height="24" rx="2" fill="#057366"/>
+<text x="273" y="317" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">+18.00</text>
+<path d="M381 324L381 338" stroke="#506366" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="16" y="355" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">两腿价差</text>
+<rect x="237" y="338" width="144" height="24" rx="2" fill="#b83d36"/>
+<text x="309" y="355" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">−12.00</text>
+<path d="M237 362L237 376" stroke="#506366" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="16" y="393" font-size="13.5" fill="#183539" font-weight="500" text-anchor="start">手续费</text>
+<rect x="92.203" y="376" width="144.797" height="24" rx="2" fill="#b83d36"/>
+<text x="164.602" y="393" font-size="13" fill="#fff" font-weight="600" text-anchor="middle">−12.07</text>
+<circle cx="92.203" cy="388" r="4" fill="#183539" stroke="white" stroke-width="1.4"/>
+<text x="16" y="457" font-size="13" fill="#506366" font-weight="500" text-anchor="start">从 0 开始逐项加减。黑点是最后的余额，图中保留两位小数。</text>
+</svg>
