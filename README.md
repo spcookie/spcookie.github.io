@@ -51,7 +51,7 @@ draft: true
 ```
 
 - 首页和文章列表优先放置最多三篇标有 `pinned: true` 的文章，同组按时间倒序排列。标签页、普通文章的上下篇和 RSS 保持时间顺序。草稿只出现在开发模式。
-- [Tocbot](https://github.com/tscanlin/tocbot) 自动收录二至四级标题。文章目录默认收起，点击“文章目录”即可展开。宽屏时目录固定在右侧并跟随阅读位置，窄屏时位于正文上方。超过 20 项时自动折叠子目录，可用箭头手动展开。关闭 JavaScript 后仍可使用基础目录链接。没有相应标题时隐藏目录。
+- [Tocbot](https://github.com/tscanlin/tocbot) 自动收录二至四级标题。文章目录默认收起。视口宽度达到 1160px 时，右侧刻度标出当前章节，悬停可预览，点击可跳转，预览卡右上角的列表按钮可展开完整目录。窄屏时点击正文上方的“文章目录”展开，跳转后自动收起。超过 20 项时自动折叠子目录，可用箭头手动展开。关闭 JavaScript 后仍可使用基础目录链接。没有相应标题时隐藏目录。
 - 提示框使用 `:::note[提示]` 开头、单独一行 `:::` 结束。也支持 `tip`、`warning`、`important` 和 `caution`。
 - 代码高亮与复制使用 Expressive Code。流程图用语言为 `mermaid` 的代码块，数学公式使用 KaTeX，任务列表用 Markdown 的 `- [x]`。
 - 折叠内容用 `<details>` 和 `<summary>`。可参考 [时间线与流程图](src/content/post/concurrent-lock-writing.md) 和 [折叠示例](src/content/post/compress-test.md)。

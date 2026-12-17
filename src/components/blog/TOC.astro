@@ -1,5 +1,6 @@
 ---
 import type { MarkdownHeading } from "astro";
+import TOCGutter from "./TOCGutter.astro";
 
 interface Props {
 	headings: MarkdownHeading[];
@@ -9,7 +10,7 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 ---
 
 {entries.length > 0 && (
-	<details class="toc" data-post-toc data-pagefind-ignore>
+	<details class="toc" id="article-outline" data-post-toc data-pagefind-ignore>
 		<summary>文章目录</summary>
 		<nav aria-label="文章目录">
 			{/* Tocbot replaces these plain links when JavaScript is available. */}
@@ -17,9 +18,11 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 		</nav>
 	</details>
 )}
+{entries.length > 0 && <TOCGutter entries={entries} />}
 
 <script>
 	import tocbot from "tocbot";
+	import { initGutter } from "./toc-gutter";
 
 	const toc = document.querySelector<HTMLDetailsElement>("[data-post-toc]");
 	const nav = toc?.querySelector("nav");
@@ -65,10 +68,13 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 			link.before(toggle);
 		}
 
-		// Expose Tocbot's own active and collapsed states to screen readers.
+		const syncGutter = initGutter(toc, nav, desktop);
+		// Use the same active heading for the full outline and the chapter marks.
 		function syncAria() {
+			const active = nav?.querySelector<HTMLAnchorElement>(".is-active-link");
 			nav?.querySelector("[aria-current]")?.removeAttribute("aria-current");
-			nav?.querySelector(".is-active-link")?.setAttribute("aria-current", "location");
+			active?.setAttribute("aria-current", "location");
+			syncGutter?.(active);
 			for (const list of lists) {
 				list.parentElement?.querySelector("button")?.setAttribute(
 					"aria-expanded", String(!list.classList.contains("is-collapsed")),
@@ -148,17 +154,21 @@ const entries = Astro.props.headings.filter(({ depth, slug }) => depth >= 2 && d
 		outline-offset: -2px;
 	}
 	@media (min-width: 1160px) {
+		.toc[data-gutter]:not([open]) { display: none; }
 		.toc {
 			position: fixed;
-			top: 12vh;
-			left: calc(50% + 382px);
-			width: min(252px, 50% - 402px);
+			top: 50%;
+			transform: translateY(-50%);
+			right: 20px;
+			width: min(264px, 50% - 374px);
+			z-index: 92;
 			font-size: 13px;
 			border: none;
 			margin: 0;
 			padding: 0;
 		}
-		.toc nav { max-height: calc(88vh - 138px); }
+		.toc summary { font-weight: 500; letter-spacing: 0.04em; }
+		.toc nav { max-height: min(60dvh, max(96px, 100dvh - 210px)); }
 		.toc a { padding-block: 5px; }
 		.toc button { padding: 0 6px; }
 	}

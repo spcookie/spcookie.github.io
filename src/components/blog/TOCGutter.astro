@@ -1,0 +1,135 @@
+---
+import type { MarkdownHeading } from "astro";
+import { Icon } from "astro-icon/components";
+import { getChapters } from "./toc-gutter";
+
+interface Props {
+	entries: MarkdownHeading[];
+}
+
+const chapters = getChapters(Astro.props.entries);
+---
+
+<nav class="post-gutter" aria-label="章节导航" data-pagefind-ignore hidden style={`--count: ${chapters.length}`}>
+	{chapters.map(({ slug, text }) => (
+		<a class="mark" href={`#${encodeURIComponent(slug)}`}><span class="sr-only">{text}</span></a>
+	))}
+	<div class="preview" inert>
+		<a class="peek-target" href={`#${encodeURIComponent(chapters[0].slug)}`}>
+			<span class="peek-title">{chapters[0].text}</span>
+			<span class="peek-desc"></span>
+		</a>
+		<button class="peek-index" type="button" title="展开完整目录" aria-label="展开完整目录" aria-controls="article-outline">
+			<Icon name="mdi:format-list-bulleted" size={16} aria-hidden="true" />
+		</button>
+	</div>
+</nav>
+
+<style>
+	.post-gutter { display: none; }
+	@media screen and (min-width: 1160px) {
+		.post-gutter:not([hidden]) {
+			position: fixed;
+			top: 50%;
+			right: 0;
+			transform: translateY(-50%);
+			z-index: 92;
+			display: flex;
+			flex-direction: column;
+			font: 13px/1.55 var(--font-sans);
+			color: hsl(var(--theme-text));
+			--step: min(12px, 56dvh / var(--count));
+		}
+		.mark {
+			display: flex;
+			align-items: center;
+			justify-content: flex-end;
+			height: var(--step);
+			width: 56px;
+			padding-right: 20px;
+		}
+		.mark::after {
+			content: "";
+			height: 2px;
+			width: 6px;
+			border-radius: 3px;
+			background: hsl(var(--theme-text) / 0.23);
+		}
+		.mark[aria-current]::after {
+			width: 13px;
+			background: hsl(var(--theme-accent) / 0.88);
+		}
+		.previewing .mark::after {
+			width: var(--bar);
+			background: hsl(var(--theme-text) / var(--alpha));
+		}
+		.previewing .mark[aria-current]::after {
+			background: hsl(var(--theme-accent));
+			width: max(12px, var(--bar));
+		}
+		.preview {
+			position: absolute;
+			right: 100%;
+			top: calc((var(--index, 0) + 0.5) * var(--step));
+			transform: translateY(-50%);
+			/* Leave 20px between the preview and the centered 40rem article. */
+			width: min(270px, 50vw - 20rem - 76px);
+			opacity: 0;
+			visibility: hidden;
+			background: var(--paper);
+			padding: 11px 13px 12px;
+			border-radius: 12px;
+			border: 1px solid hsl(var(--theme-text) / 0.09);
+			box-shadow: 0 4px 18px hsl(25deg 18% 8% / 0.075), 0 1px 3px hsl(25deg 18% 8% / 0.035);
+		}
+		.previewing .preview { visibility: visible; opacity: 1; }
+		.peek-target { display: block; }
+		.peek-title, .peek-desc {
+			display: -webkit-box;
+			-webkit-line-clamp: 2;
+			-webkit-box-orient: vertical;
+			overflow: hidden;
+			overflow-wrap: anywhere;
+		}
+		.peek-title {
+			padding-right: 26px;
+			font-size: 13.5px;
+			line-height: 21px;
+			font-weight: 550;
+		}
+		.peek-target:hover .peek-title { color: hsl(var(--theme-accent)); }
+		.peek-desc {
+			font-size: 12.5px;
+			line-height: 1.6;
+			margin-top: 4px;
+			color: hsl(var(--theme-text) / 0.66);
+		}
+		.peek-desc:empty { display: none; }
+		.peek-index {
+			position: absolute;
+			top: 5px;
+			right: 6px;
+			display: grid;
+			place-items: center;
+			width: 32px;
+			height: 32px;
+			border-radius: 7px;
+			color: hsl(var(--theme-text) / 0.62);
+			cursor: pointer;
+		}
+		.peek-index:is(:hover, :focus-visible) {
+			color: hsl(var(--theme-accent));
+			background: var(--accent-soft);
+		}
+		:focus-visible { outline: 2px solid hsl(var(--theme-accent)); outline-offset: 2px; }
+		.mark:focus-visible { outline-offset: -1px; border-radius: 3px; }
+		@media (pointer: coarse) {
+			.post-gutter:not([hidden]) { --step: min(44px, 56dvh / var(--count)); }
+			.peek-index { height: 40px; width: 40px; top: 1px; right: 1px; }
+		}
+		@media (prefers-reduced-motion: no-preference) {
+			.mark::after { transition: width 130ms ease-out, background-color 130ms ease-out; }
+			.preview { transition: opacity 95ms ease-out, visibility 95ms; }
+		}
+	}
+</style>

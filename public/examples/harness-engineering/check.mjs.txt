@@ -22,12 +22,20 @@ try {
       step = '首次进入'
       assert.equal(await isOpen(), false, '目录应收起')
       // 博客的静态链接在脚本加载前也能跳转，但还没有窄屏收起行为。
-      if (await page.locator('.post-article').count()) {
+      const isBlog = await page.locator('.post-article').count() > 0
+      if (isBlog) {
         step = '等待博客交互目录就绪'
         await toc.locator('a.toc-link').first().waitFor({ state: 'attached' })
       }
       step = '展开目录'
-      await toc.locator('summary').click()
+      const desktop = width >= 1160
+      if (isBlog && desktop) {
+        const gutter = page.locator('.post-gutter')
+        await gutter.locator('.mark').first().hover()
+        await gutter.getByRole('button', { name: '展开完整目录', exact: true }).click()
+      } else {
+        await toc.locator('summary').click()
+      }
       assert.equal(await isOpen(), true, '目录应展开')
       step = '跳转到验收条件'
       await toc.getByRole('link', { name: '验收条件', exact: true }).click()
@@ -41,10 +49,9 @@ try {
         return box.top >= 0 && box.bottom <= innerHeight && box.height > 0
       })
       step = '跳转后的目录'
-      const expected = width >= 1160
       const actual = await isOpen()
       const state = open => open ? '展开' : '收起'
-      assert.equal(actual, expected, `预期${state(expected)}，实际${state(actual)}`)
+      assert.equal(actual, desktop, `预期${state(desktop)}，实际${state(actual)}`)
       console.log(`PASS ${width}  到达验收条件，目录${state(actual)}`)
     } catch (error) {
       process.exitCode = 1
