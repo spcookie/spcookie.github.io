@@ -1,0 +1,61 @@
+import assert from 'node:assert/strict'
+import { mkdtemp } from 'node:fs/promises'
+import { chromium } from 'playwright'
+
+// 默认测试同目录下的练习页，也可以传入本教程的本地预览网址。
+const url = process.argv[2] ?? new URL('./toc.html', import.meta.url).href
+const browser = await chromium.launch()
+let evidence
+try {
+  for (const width of [390, 1159, 1160, 1440]) {
+    const page = await browser.newPage({
+      viewport: { width, height: 844 },
+      reducedMotion: 'reduce',
+    })
+    page.setDefaultTimeout(5000)
+    const toc = page.locator('[data-post-toc]')
+    const isOpen = () => toc.evaluate(el => el.open)
+    let step = '打开页面'
+    try {
+      const response = await page.goto(url, { waitUntil: 'domcontentloaded' })
+      if (response) assert.ok(response.ok(), `HTTP ${response.status()}`)
+      step = '首次进入'
+      assert.equal(await isOpen(), false, '目录应收起')
+      // 博客的静态链接在脚本加载前也能跳转，但还没有窄屏收起行为。
+      if (await page.locator('.post-article').count()) {
+        step = '等待博客交互目录就绪'
+        await toc.locator('a.toc-link').first().waitFor({ state: 'attached' })
+      }
+      step = '展开目录'
+      await toc.locator('summary').click()
+      assert.equal(await isOpen(), true, '目录应展开')
+      step = '跳转到验收条件'
+      await toc.getByRole('link', { name: '验收条件', exact: true }).click()
+      await page.waitForFunction(() => {
+        const h = document.querySelector('h2:target')
+        if (h?.id !== '验收条件') return false
+        const title = h.cloneNode(true)
+        title.querySelector('.heading-anchor')?.remove()
+        if (title.textContent.trim() !== '验收条件') return false
+        const box = h.getBoundingClientRect()
+        return box.top >= 0 && box.bottom <= innerHeight && box.height > 0
+      })
+      step = '跳转后的目录'
+      const expected = width >= 1160
+      const actual = await isOpen()
+      const state = open => open ? '展开' : '收起'
+      assert.equal(actual, expected, `预期${state(expected)}，实际${state(actual)}`)
+      console.log(`PASS ${width}  到达验收条件，目录${state(actual)}`)
+    } catch (error) {
+      process.exitCode = 1
+      console.error(`FAIL ${width}  ${step}  ${error.message.split('\n')[0]}`)
+      evidence ??= await mkdtemp('toc-fail-')
+      await page.screenshot({ path: `${evidence}/${width}.png` })
+    } finally {
+      await page.close()
+    }
+  }
+} finally {
+  await browser.close()
+}
+if (evidence) console.error(`失败截图保存在 ${evidence}/`)

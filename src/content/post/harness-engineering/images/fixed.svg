@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="930" height="435" viewBox="0 0 620 290" role="img" aria-labelledby="title">
+  <title id="title">两条判断都从 1160 px 开始</title>
+  <style>text{font:600 22px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;text-anchor:middle}</style>
+  <rect width="620" height="290" fill="#fcf9f1"/>
+  <g fill="#26434e">
+    <text x="75" y="46">视口宽度</text>
+    <text x="219" y="46">1159</text><text x="368" y="46" fill="#066858">1160</text><text x="517" y="46">1161</text>
+    <text x="75" y="111">目录位置</text><text x="75" y="181">点击后</text>
+  </g>
+  <rect x="148" y="73" width="142" height="60" rx="5" fill="#e4edf3"/>
+  <text x="219" y="111" fill="#335969">文首</text>
+  <rect x="297" y="73" width="142" height="60" rx="5" fill="#d4ede5"/>
+  <text x="368" y="111" fill="#006050">侧栏</text>
+  <rect x="446" y="73" width="142" height="60" rx="5" fill="#d4ede5"/>
+  <text x="517" y="111" fill="#006050">侧栏</text>
+  <rect x="148" y="143" width="142" height="60" rx="5" fill="#e4edf3"/>
+  <text x="219" y="181" fill="#335969">收起</text>
+  <rect x="297" y="143" width="142" height="60" rx="5" fill="#d4ede5"/>
+  <text x="368" y="181" fill="#006050">展开</text>
+  <rect x="446" y="143" width="142" height="60" rx="5" fill="#d4ede5"/>
+  <text x="517" y="181" fill="#006050">展开</text>
+  <rect x="294" y="68" width="148" height="140" rx="8" fill="none" stroke="#066858" stroke-width="3" />
+  <path d="M368 209v18" stroke="#066858" stroke-width="2.5"/>
+  <text x="310" y="262" fill="#066858">两条判断都从 1160 px 开始</text>
+</svg>

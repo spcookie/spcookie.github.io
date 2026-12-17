@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 288" width="930" height="432" role="img" aria-labelledby="title">
+  <title id="title">在 1160 像素宽的练习页，标题大约占据顶部 46 像素，完全落在高 95 像素的遮挡层内。标题的位置检测仍能通过。</title>
+  <style>
+    text{font:20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-size:22px;font-weight:650}
+  </style>
+  <rect width="620" height="288" fill="#fcf9f1"/>
+  <text class="h" x="203" y="40">脚本测到的位置</text>
+  <text class="h" x="470" y="40">读者看到的画面</text>
+  <g fill="#fff" stroke="#94a9a9" stroke-width="1.5">
+    <path d="M84 65h237v154H84z"/><path d="M351 65h237v154H351z"/>
+  </g>
+  <rect x="84" y="65.4" width="237" height="46" fill="#d2ede4"/>
+  <text x="201" y="96" class="h" style="fill:#02675a">验收条件</text>
+  <path d="M84 65H69M84 111H69M84 160H69" stroke="#5f7475" stroke-width="2"/>
+  <path d="M84 111H321M84 160H321" stroke="#a48261" stroke-dasharray="5 5" stroke-width="1.5"/>
+  <text x="42" y="72">0</text><text x="42" y="118">46</text><text x="42" y="167">95</text><text x="42" y="210">px</text>
+  <rect x="351" y="65" width="237" height="95" fill="#284751"/>
+  <text x="469" y="119" style="fill:#fff">遮挡层高 95 px</text>
+  <path d="M105 179H300M105 198H235M372 179H567M372 198H502" stroke="#cedcd8" stroke-width="7" stroke-linecap="round"/>
+  <text x="203" y="259" style="fill:#036c5c">标题在视口内</text>
+  <text x="470" y="259" style="fill:#a54226">标题完全被盖住</text>
+</svg>

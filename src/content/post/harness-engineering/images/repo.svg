@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="930" height="534" viewBox="0 0 620 356" role="img" aria-labelledby="title">
+  <title id="title">仓库里五种信息各有存放位置，AGENTS.md 导航，项目文档保留意图，技能描述步骤，脚本检查行为，CI 决定何时自动执行</title>
+  <style>
+    text{font:20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#24404a}
+    .file{font:600 20px ui-monospace,Menlo,Consolas,monospace}
+    .topic{font-weight:650;fill:#07695d}
+  </style>
+  <rect width="620" height="356" fill="#fcf9f1"/>
+  <path d="M28 31Q28 26 33 26H55L64 34H102Q107 34 107 39V58H28Z" fill="#d5b466"/>
+  <text x="127" y="52" style="font-size:23px;font-weight:650">仓库根目录</text>
+  <path d="M49 58V315H83M49 99H83M49 153H83M49 207H83M49 261H83" fill="none" stroke="#8aa39e" stroke-width="2"/>
+  <path d="M80 123H591M80 177H591M80 231H591M80 285H591" stroke="#dadfd8"/>
+  <g class="file">
+    <text class="file" x="94" y="106">AGENTS.md</text>
+    <text class="file" x="94" y="160">docs/</text>
+    <text class="file" x="94" y="214">.agents/skills/</text>
+    <text class="file" x="94" y="268">check.mjs</text>
+    <text class="file" x="94" y="322">.github/workflows/</text>
+  </g>
+  <g>
+    <text class="topic" x="340" y="106">入口</text><text x="408" y="106">先读什么、跑什么</text>
+    <text class="topic" x="340" y="160">设计</text><text x="408" y="160">为什么选这个断点</text>
+    <text class="topic" x="340" y="214">步骤</text><text x="408" y="214">怎样复现和留证</text>
+    <text class="topic" x="340" y="268">断言</text><text x="408" y="268">什么情况算失败</text>
+    <text class="topic" x="340" y="322">执行</text><text x="408" y="322">何时自动重跑</text>
+  </g>
+</svg>

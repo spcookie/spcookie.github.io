@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 312" width="930" height="468" role="img" aria-labelledby="title" xml:lang="zh-CN">
+  <title id="title">选中验收条件后，1159 像素宽的页面收起目录，1160 像素宽的页面保留右侧目录</title>
+  <style>
+    text{font:20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233e48}
+    .w{font-size:23px;font-weight:650}.s{font-size:17px;font-weight:580}.t{fill:#096c60;font-weight:650}
+  </style>
+  <rect width="620" height="312" fill="#fcf9f1"/>
+  <g text-anchor="middle">
+    <text x="158" y="38" class="w">1159 px</text>
+    <text x="462" y="38" class="w">1160 px</text>
+  </g>
+  <g stroke="#546d74" stroke-width="1.6" fill="white">
+    <rect x="20" y="60" width="276" height="183" rx="8"/>
+    <rect x="324" y="60" width="276" height="183" rx="8"/>
+    <path d="M20 87H296M324 87H600"/>
+  </g>
+  <g fill="#a9c6c2">
+    <circle cx="35" cy="74" r="4"/><circle cx="49" cy="74" r="4"/><circle cx="63" cy="74" r="4"/>
+    <circle cx="339" cy="74" r="4"/><circle cx="353" cy="74" r="4"/><circle cx="367" cy="74" r="4"/>
+  </g>
+  <g fill="#e1eeeb">
+    <rect x="43" y="103" width="98" height="31" rx="3"/>
+    <rect x="341" y="103" width="98" height="31" rx="3"/>
+  </g>
+  <text x="52" y="126" class="t">验收条件</text>
+  <text x="350" y="126" class="t">验收条件</text>
+  <g fill="none" stroke="#c6d1d2" stroke-width="7" stroke-linecap="round">
+    <path d="M48 151H267M48 171H252M48 191H271M48 211H171"/>
+    <path d="M346 151H452M346 171H436M346 191H449M346 211H417"/>
+  </g>
+  <path d="M469 101V220" stroke="#bed3cd" stroke-width="1.5"/>
+  <text x="480" y="125" class="s">文章目录</text>
+  <path d="M563 120l6 -6 6 6" fill="none" stroke="#244550" stroke-width="2"/>
+  <path d="M479 150H550M479 201H557" stroke="#d6dfdf" stroke-width="5"/>
+  <rect x="470" y="161" width="117" height="28" fill="#dff1e7"/>
+  <path d="M470 161v28" stroke="#168574" stroke-width="3"/>
+  <text x="480" y="181" class="s t">验收条件</text>
+  <g text-anchor="middle">
+    <text x="158" y="283">跳转后收起目录</text>
+    <text x="462" y="283" class="t">右侧目录保持展开</text>
+  </g>
+</svg>

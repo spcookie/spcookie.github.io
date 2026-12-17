@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="930" height="519" viewBox="0 0 620 346" role="img" aria-labelledby="title">
+  <title id="title">两个调查任务并行，汇总给一个人修改。同一版本再分别进行浏览器复测和变更审查。</title>
+  <style>
+    text{font:20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .head{font-weight:680;font-size:21px}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#48696c"/></marker>
+  </defs>
+  <rect width="620" height="346" fill="#fcf9f1"/>
+  <g fill="#e1edf2" stroke="#a5bfc9">
+    <rect x="22" y="20" width="274" height="82" rx="9"/>
+    <rect x="324" y="20" width="274" height="82" rx="9"/>
+  </g>
+  <text class="head" x="159" y="54">调查 A · 布局</text><text x="159" y="83">侧栏何时出现？</text>
+  <text class="head" x="461" y="54">调查 B · 交互</text><text x="461" y="83">谁关掉了目录？</text>
+  <g stroke="#48696c" stroke-width="2.4" fill="none" marker-end="url(#arrow)">
+    <path d="M159 102v20h72v24"/><path d="M461 102v20h-72v24"/>
+    <path d="M231 197v24h-72v20"/><path d="M389 197v24h72v20"/>
+  </g>
+  <rect x="97" y="151" width="426" height="47" rx="8" fill="#254b54"/>
+  <text class="head" x="310" y="182" style="fill:white">主任务修改一处，固定待验版本</text>
+  <g fill="#dcefe6" stroke="#88b5a3">
+    <rect x="22" y="246" width="274" height="80" rx="9"/>
+    <rect x="324" y="246" width="274" height="80" rx="9"/>
+  </g>
+  <text class="head" x="159" y="279">浏览器复测</text><text x="159" y="308">四个视口都对吗？</text>
+  <text class="head" x="461" y="279">变更审查</text><text x="461" y="308">有没有改松断言？</text>
+</svg>

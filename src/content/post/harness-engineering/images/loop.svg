@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 324" width="930" height="486" role="img" aria-labelledby="t">
+  <title id="t">人定义目标，Codex 修改页面，浏览器执行独立检查。失败带着证据返回，成功交给人验收</title>
+  <style>
+    text{font:20px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;text-anchor:middle;fill:#233f47}
+    .label{font-weight:650;font-size:22px}.err{fill:#a34428}.ok{fill:#046955}
+  </style>
+  <defs>
+    <marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#40636a"/></marker>
+    <marker id="back" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#ac4a2e"/></marker>
+  </defs>
+  <rect width="620" height="324" fill="#fbf8f0"/>
+  <rect x="22" y="27" width="170" height="94" rx="12" fill="#f4ead0" stroke="#cfb474"/>
+  <rect x="225" y="27" width="170" height="94" rx="12" fill="#e0eef3" stroke="#82afbf"/>
+  <rect x="428" y="27" width="170" height="94" rx="12" fill="#e4f2ec" stroke="#6da997"/>
+  <g class="label"><text class="label" x="107" y="65">人定标准</text><text class="label" x="310" y="65">Codex 修改</text><text class="label" x="513" y="65">浏览器实测</text></g>
+  <text x="107" y="98">宽屏保持展开</text><text x="310" y="98">读文件、改条件</text><text x="513" y="98">点击后查状态</text>
+  <g fill="none" stroke="#40636a" stroke-width="2.4" marker-end="url(#end)">
+    <path d="M192 74h28"/><path d="M395 74h28"/><path d="M513 121V233"/>
+  </g>
+  <path d="M513 158H311V126" stroke="#ac4a2e" stroke-width="2.4" fill="none" marker-end="url(#back)"/>
+  <circle cx="513" cy="158" r="4" fill="#40636a"/>
+  <text x="383" y="149" class="err">失败</text>
+  <text x="550" y="205" class="ok">通过</text>
+  <path d="M310 159V192" stroke="#b87e61" stroke-width="2" stroke-dasharray="4 5"/>
+  <rect x="22" y="193" width="372" height="105" rx="10" fill="#f8e7dd"/>
+  <text x="208" y="234" class="label err">1160 px 时目录收起了</text>
+  <text x="208" y="269" class="err">保留截图，核对布局和脚本</text>
+  <rect x="428" y="238" width="170" height="60" rx="10" fill="#096e60"/>
+  <text x="513" y="276" class="label" style="fill:#fff">交给人复核</text>
+</svg>
