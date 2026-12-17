@@ -2,14 +2,12 @@ import { existsSync, globSync, readFileSync, writeFileSync } from "node:fs";
 import { join, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildScopes, canonical } from "../lib/stats-path.js";
-
-// This plain-text ownership token is served verbatim, outside the blog layout.
-export const verificationFile = "google7daa8542710d8273.html";
+import { verificationFiles } from "./verification-files.mjs";
 
 export function listPages(dist) {
 	const pages = {};
 	for (const file of globSync("**/*.html", { cwd: dist }).sort()) {
-		if (file === verificationFile) continue;
+		if (verificationFiles.includes(file)) continue;
 		const path = canonical(`/${file.split(sep).join("/")}`);
 		if (!path || Object.hasOwn(pages, path)) throw new Error(`Invalid or duplicate route: ${file}`);
 		if (path === "/404.html" || path === "/404/") continue;

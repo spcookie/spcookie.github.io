@@ -6,10 +6,9 @@ import pages from "../lib/stats-pages.json" with { type: "json" };
 import { remoteImageSize } from "../src/plugins/remote-image-sizes.ts";
 import { readPosts } from "../src/utils/sitemap.ts";
 import config from "../vercel.json" with { type: "json" };
-import { verificationFile } from "./stats-pages.mjs";
+import { checkVerificationFiles } from "./verification-files.mjs";
 
-assert.deepEqual(readFileSync(join("dist", verificationFile)), readFileSync(join("public", verificationFile)));
-assert.ok(!Object.hasOwn(pages, `/${verificationFile}`));
+checkVerificationFiles(process.cwd(), pages);
 
 for (const [oldPath, destination] of Object.entries(legacyPosts)) {
 	for (const source of [oldPath, oldPath.slice(0, -1)]) {
