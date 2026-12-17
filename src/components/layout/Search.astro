@@ -6,7 +6,7 @@
 	aria-controls="site-search"
 	aria-keyshortcuts="Control+K Meta+K /"
 	title="搜索文章（⌘ K、Ctrl K 或 /）"
-	hidden
+	disabled
 >
 	<svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17">
 		<circle cx="8.5" cy="8.5" r="6" />
@@ -67,7 +67,14 @@
 	button, select {
 		cursor: pointer;
 	}
-	#open-search:not([hidden]) {
+	/* Reserve the button's space until its keyboard and click handlers load. */
+	#open-search:disabled {
+		visibility: hidden;
+	}
+	@media (scripting: none) {
+		#open-search:disabled { display: none; }
+	}
+	#open-search {
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
@@ -226,7 +233,7 @@
 	kbd:last-of-type:not(:first-child) { margin-left: 12px; }
 	#search-results:empty + .key-hints { display: none; }
 	@media (max-width: 720px) {
-		#open-search:not([hidden]) { width: 42px; min-height: 42px; }
+		#open-search { width: 42px; min-height: 42px; }
 		#open-search span, .key-hints, #close-search kbd { display: none; }
 		#close-search svg { display: block; }
 		dialog {

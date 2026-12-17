@@ -43,7 +43,7 @@ const totalCount = page.total;
 
 <PageLayout meta={meta}>
 	<section class="writing" aria-labelledby="writing-label">
-		<div class="section-label" id="writing-label">文章 · {totalCount} 篇</div>
+		<h1 class="section-label" id="writing-label">文章 · {totalCount} 篇</h1>
 		<div class="timeline">
 			<PostList posts={page.data} showPinned={page.currentPage === 1} />
 		</div>

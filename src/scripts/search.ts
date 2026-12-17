@@ -130,7 +130,7 @@ function openSearch() {
 	query.select();
 }
 
-trigger.hidden = false;
+trigger.disabled = false;
 trigger.addEventListener("click", openSearch);
 element("close-search").addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", (event) => {

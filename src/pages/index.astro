@@ -7,7 +7,7 @@ import PageLayout from "@/layouts/Base.astro";
 import { siteConfig } from "@/site-config";
 import { formatRailDate, formatStampDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
-import { Schema } from "astro-seo-schema";
+import Schema from "@/components/Schema.astro";
 
 const [allPosts, showcase] = await Promise.all([getAllPosts(), getShowcase()]);
 const allPostsByDate = sortForListing(allPosts);
@@ -18,35 +18,22 @@ const rest = timelinePosts.slice(1);
 const archiveCount = allPosts.length;
 
 const profile = siteConfig.profile;
-const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
+const meta = {
+	title: "软件开发、AI 编程与交易笔记",
+	description: `${siteConfig.author}的个人博客，分享 Codex 编程教程、ICT 价格行为与订单流读图笔记，也记录 Java 开发、Linux 常用命令和 Kubernetes 部署。`,
+};
 ---
 
-<PageLayout meta={{ title: "首页", description: siteConfig.description }}>
+<PageLayout meta={meta}>
 	<Schema
 		slot="head"
 		item={{
 			"@context": "https://schema.org",
-			"@type": "BreadcrumbList",
-			itemListElement: [
-				{
-					"@type": "ListItem",
-					position: 1,
-					name: "首页",
-					item: siteUrl("/"),
-				},
-				{
-					"@type": "ListItem",
-					position: 2,
-					name: "关于",
-					item: siteUrl("/about"),
-				},
-				{
-					"@type": "ListItem",
-					position: 3,
-					name: "文章",
-					item: siteUrl("/posts"),
-				},
-			],
+			"@type": "WebSite",
+			name: siteConfig.title,
+			url: absoluteUrl("/", Astro.site),
+			inLanguage: siteConfig.lang,
+			description: meta.description,
 		}}
 	/>
 	<section class="hero">
@@ -75,7 +62,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 	</section>
 
 	<section class="writing" aria-labelledby="writing-label">
-		<div class="section-label" id="writing-label">文章</div>
+		<h2 class="section-label" id="writing-label">文章</h2>
 		<div class="timeline">
 			{
 				featured && (
@@ -88,10 +75,10 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 						</div>
 						<div class="post-body">
 							<div class="post-stamp">{featured.data.pinned ? "置顶" : "最新"} · {formatStampDate(getPostSortDate(featured))}</div>
-							<h2 class="post-title">
+							<h3 class="post-title">
 								<a class="post-cardlink" data-astro-prefetch href={getPostHref(featured)}>
 									{featured.data.title}</a>{featured.data.externalUrl && <ExternalIcon />}
-							</h2>
+							</h3>
 							<p class="post-excerpt">{featured.data.description}</p>
 							{!!featured.data.tags?.length && (
 								<div class="post-meta">
@@ -117,7 +104,7 @@ const siteUrl = (path: string) => absoluteUrl(path, Astro.site);
 
 	{showcase.length > 0 && (
 		<section class="work" aria-labelledby="work-label">
-			<div class="section-label" id="work-label">项目</div>
+			<h2 class="section-label" id="work-label">项目</h2>
 			<ul class="work-list">
 				{showcase.map((item, idx) => (
 					<li style={`--i: ${idx + 1}`}>

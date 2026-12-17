@@ -12,7 +12,7 @@ function toDate(value: unknown): Date | undefined {
 	return Number.isNaN(date.getTime()) ? undefined : date;
 }
 
-function readPosts(): { id: string; frontmatter: Record<string, unknown> }[] {
+export function readPosts(): { id: string; frontmatter: Record<string, unknown> }[] {
 	const posts: { id: string; frontmatter: Record<string, unknown> }[] = [];
 	for (const file of fs.readdirSync(POST_DIR, { encoding: "utf8", recursive: true })) {
 		if (!/\.mdx?$/.test(file)) continue;

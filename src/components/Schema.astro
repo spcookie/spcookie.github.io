@@ -1,0 +1,14 @@
+---
+import type { SchemaProps } from "astro-seo-schema";
+import type { Thing } from "schema-dts";
+
+type Props = SchemaProps<Thing>;
+// Script text doesn't decode HTML entities. Escape "<" in JSON so even a
+// literal closing script tag is safe and the original text round-trips.
+const json = JSON.stringify(Astro.props.item)
+	.replaceAll("<", "\\u003c")
+	// The HTML minifier also collapses whitespace inside JSON-LD strings.
+	.replaceAll("  ", "\\u0020\\u0020");
+---
+
+<script type="application/ld+json" set:html={json} />

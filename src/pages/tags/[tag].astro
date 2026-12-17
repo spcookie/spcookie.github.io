@@ -21,9 +21,12 @@ interface Props {
 
 const { posts, tag } = Astro.props;
 const count = posts.length;
+const titles = posts.slice(0, 2).map(({ data }) => `《${data.title}》`).join("、");
 
 const meta = {
-	description: `所有带有「${tag}」标签的文章。`,
+	description: count === 1
+		? `「${tag}」标签下的文章${titles}。`
+		: `「${tag}」标签下共 ${count} 篇文章，包括${titles}。`,
 	title: `标签 · #${tag}`,
 };
 ---
@@ -35,9 +38,9 @@ const meta = {
 			<span class="sep" aria-hidden="true">/</span>
 			<span class="current" aria-current="page">#{tag}</span>
 		</nav>
-		<div class="section-label" id="tag-label">
+		<h1 class="section-label" id="tag-label">
 			#{tag} · {count} 篇文章
-		</div>
+		</h1>
 		<div class="timeline">
 			<PostList posts={posts} />
 		</div>

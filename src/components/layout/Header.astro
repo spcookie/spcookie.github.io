@@ -27,7 +27,7 @@ const navIcons: Record<string, string> = {
 ---
 
 <header class="site-header" id="main-header">
-	<a href={withBase("/")} class="wordmark">{wordmark}</a>
+	<a href={withBase("/")} class="wordmark">{isActive("/") ? <h1>{wordmark}</h1> : wordmark}</a>
 	<div class="header-right">
 		<nav class="nav" aria-label="主导航">
 			{

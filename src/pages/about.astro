@@ -3,7 +3,7 @@ import { getEntry, render } from "astro:content";
 import PageLayout from "@/layouts/Base.astro";
 import { siteConfig } from "@/site-config";
 import { absoluteUrl } from "@/utils/path";
-import { Schema } from "astro-seo-schema";
+import Schema from "@/components/Schema.astro";
 
 const entry = await getEntry("page", "about");
 if (!entry) throw new Error("Missing src/content/page/about.md");
@@ -33,6 +33,7 @@ const avatarUrl = profile?.avatar ? absoluteUrl(profile.avatar, Astro.site) : un
 		item={{
 			"@context": "https://schema.org",
 			"@type": "ProfilePage",
+			url: absoluteUrl("/about/", Astro.site),
 			mainEntity: {
 				"@type": "Person",
 				name: authorName,
@@ -60,7 +61,7 @@ const avatarUrl = profile?.avatar ? absoluteUrl(profile.avatar, Astro.site) : un
 		}}
 	/>
 	<section class="about" aria-labelledby="about-label">
-		<div class="section-label" id="about-label">关于</div>
+		<h1 class="section-label" id="about-label">关于</h1>
 		<div class="bio">
 			<Content />
 		</div>

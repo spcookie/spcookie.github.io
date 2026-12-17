@@ -17,7 +17,7 @@ import { formatBylineDate, formatEyebrowDate } from "@/utils/date";
 import { absoluteUrl, withBase } from "@/utils/path";
 
 import BaseLayout from "./Base.astro";
-import { Schema } from "astro-seo-schema";
+import Schema from "@/components/Schema.astro";
 
 interface Props {
 	post: CollectionEntry<"post">;
@@ -31,7 +31,9 @@ const {
 	data: { coverImage, description, ogImage, publishDate, title, updatedDate, tags, draft },
 	id: slug,
 } = post;
-const socialImage = ogImage ?? `/og-image/${slug}.png`;
+const socialImage = ogImage
+	? { src: ogImage }
+	: { src: `/og-image/${slug}.png`, generatedTitle: title };
 const articleDate = publishDate.toISOString();
 const articleModified = updatedDate?.toISOString();
 const { headings, remarkPluginFrontmatter } = await render(post);
@@ -48,7 +50,7 @@ const { hasMath, hasMermaid } = remarkPluginFrontmatter as { hasMath?: boolean; 
 const authorName = siteConfig.profile?.name ?? siteConfig.author;
 const comments = siteConfig.comments;
 const postUrl = absoluteUrl(`/posts/${slug}/`, Astro.site);
-const socialImageAbsolute = absoluteUrl(socialImage, Astro.site);
+const socialImageAbsolute = absoluteUrl(socialImage.src, Astro.site);
 
 // "Posts · Month YYYY"
 const eyebrowDate = formatEyebrowDate(publishDate);
@@ -100,10 +102,13 @@ const giscusThemes = import.meta.env.PROD
 			datePublished: articleDate,
 			dateModified: articleModified,
 			url: postUrl,
+			mainEntityOfPage: postUrl,
+			inLanguage: siteConfig.lang,
 			image: socialImageAbsolute,
 			author: {
 				"@type": "Person",
 				name: authorName,
+				url: absoluteUrl("/about/", Astro.site),
 			},
 			description: description,
 		}}
@@ -727,11 +732,17 @@ const giscusThemes = import.meta.env.PROD
 		border: 1px solid var(--hairline);
 		background: var(--paper);
 	}
-	@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
-		.post-article img[loading="lazy"]:not([data-in]) {
+	/* Natural image dimensions exclude the two 1px borders. */
+	.post-article img.natural-size {
+		box-sizing: content-box;
+		max-width: calc(100% - 2px);
+	}
+	/* Off-screen images must still be visible when the article is printed. */
+	@media screen and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+		.post-article img[loading="lazy"][data-in="0"] {
 			opacity: 0;
 		}
-		.post-article img[loading="lazy"][data-in] {
+		.post-article img[loading="lazy"][data-in="1"] {
 			opacity: 1;
 			transition: opacity 360ms ease;
 		}
@@ -896,7 +907,7 @@ const giscusThemes = import.meta.env.PROD
 <script>
 	const scrollBtn = document.getElementById("to-top-btn") as HTMLButtonElement | null;
 	const heroEl = document.getElementById("blog-hero") as HTMLDivElement | null;
-	if (scrollBtn && heroEl) {
+	if (scrollBtn && heroEl && typeof IntersectionObserver === "function") {
 		new IntersectionObserver((entries) => {
 			entries.forEach((entry) => {
 				scrollBtn.dataset.show = (!entry.isIntersecting).toString();
@@ -923,7 +934,7 @@ const giscusThemes = import.meta.env.PROD
 	const lazyImgs = document.querySelectorAll<HTMLImageElement>(
 		'.post-article img[loading="lazy"]',
 	);
-	if (lazyImgs.length && "IntersectionObserver" in window) {
+	if (lazyImgs.length && typeof IntersectionObserver === "function") {
 		const io = new IntersectionObserver(
 			(entries) => {
 				entries.forEach((e) => {
@@ -935,7 +946,11 @@ const giscusThemes = import.meta.env.PROD
 			},
 			{ rootMargin: "120px 0px" },
 		);
-		for (const img of lazyImgs) io.observe(img);
+		// Leave native lazy images visible if the script or observer is unavailable.
+		for (const img of lazyImgs) {
+			io.observe(img);
+			if (!img.complete) img.dataset.in = "0";
+		}
 	}
 
 	const slugify = (s: string) =>

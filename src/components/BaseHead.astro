@@ -13,14 +13,16 @@ const {articleDate, articleModified, description, noindex, ogImage, title} = Ast
 const titleSeparator = "|";
 const siteTitle = `${title} ${titleSeparator} ${siteConfig.title}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const socialImageURL = absoluteUrl(ogImage ?? "/og-image/_site.png", Astro.site);
+const siteCard = "/og-image/_site.png";
+const socialImageURL = absoluteUrl(ogImage?.src ?? siteCard, Astro.site);
+// Custom images may share the generated cards' directory but differ in format and size.
+const cardTitle = !ogImage || ogImage.src === siteCard ? siteConfig.title : ogImage.generatedTitle;
 
 const analytics = siteConfig.analytics;
 const gaId = analytics?.googleAnalyticsId;
 const goatcounter = analytics?.goatcounterUrl;
 ---
 
-<meta charset="utf-8"/>
 <meta name="baidu-site-verification" content="codeva-DxwyaU9viZ"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>{siteTitle}</title>
@@ -56,12 +58,19 @@ const goatcounter = analytics?.goatcounterUrl;
 <meta content={siteConfig.title} property="og:site_name"/>
 <meta content={siteConfig.ogLocale} property="og:locale"/>
 <meta content={socialImageURL} property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
+{cardTitle && (
+    <>
+        <meta content="image/png" property="og:image:type"/>
+        <meta content="1200" property="og:image:width"/>
+        <meta content="630" property="og:image:height"/>
+        <meta content={cardTitle} property="og:image:alt"/>
+        <meta content={cardTitle} name="twitter:image:alt"/>
+    </>
+)}
 {
     articleDate && (
     <>
-        <meta content={siteConfig.author} property="article:author"/>
+        <meta content={absoluteUrl("/about/", Astro.site)} property="article:author"/>
         <meta content={articleDate} property="article:published_time"/>
         {articleModified && <meta content={articleModified} property="article:modified_time"/>}
     </>
