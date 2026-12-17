@@ -58,7 +58,9 @@ draft: true
 
 ### 上传图片
 
-普通文章的图片保存在 Vercel 的公开存储 `spcookie-blog-images`，正文统一使用 `https://img.spcookie.top`。无需在仓库里建图片目录。正文中没有链接的图片支持点击放大。
+普通文章的图片保存在 Vercel 的公开存储 `spcookie-blog-images`，正文统一使用 `https://img.spcookie.top`。无需在仓库里建图片目录。
+
+点击正文中不带链接的图片会按需加载 [PhotoSwipe](https://photoswipe.com/)。可用滚轮或双指缩放，拖动查看细节，用方向键或左右滑动切图。图注优先取自 `figcaption`，没有图注时显示 `alt`。图解各步骤按正文顺序加入预览。
 
 #### 第一次使用
 

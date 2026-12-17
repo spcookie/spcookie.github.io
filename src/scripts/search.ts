@@ -158,7 +158,7 @@ document.addEventListener("keydown", (event) => {
 	) {
 		return;
 	}
-	if (document.querySelector("dialog[open]") && !dialog.open) return;
+	if (document.querySelector('dialog[open], [role="dialog"][aria-modal="true"]') && !dialog.open) return;
 	event.preventDefault();
 	openSearch();
 });

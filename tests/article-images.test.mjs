@@ -3,6 +3,7 @@ import { test } from "node:test";
 import { createMarkdownProcessor } from "@astrojs/markdown-remark";
 import rehypeUnwrapImages from "rehype-unwrap-images";
 import remarkDirective from "remark-directive";
+import { getSlide } from "../src/components/blog/article-gallery.ts";
 import { remarkAdmonitions } from "../src/plugins/remark-admonitions.ts";
 import { remarkArticleImages } from "../src/plugins/remark-article-images.ts";
 
@@ -11,6 +12,40 @@ const renderer = await createMarkdownProcessor({
 	rehypePlugins: [rehypeUnwrapImages],
 });
 const fileURL = new URL("../src/content/post/demo/index.md", import.meta.url);
+
+test("PhotoSwipe can enlarge lazy SVG steps without animating to a hidden tab", () => {
+	for (const src of ["/_astro/walk.svg", "/_image?href=walk&w=621&h=396&f=svg"]) {
+		const image = {
+			src,
+			alt: "图解",
+			getAttribute: (key) => ({ width: "621", height: "396" })[key],
+			closest: () => ({ querySelector: () => ({ textContent: " 观察 10:49 到 10:51。 " }) }),
+		};
+		const slide = getSlide(image, false);
+		assert.ok(slide.width > 621);
+		assert.equal(slide.width / slide.height, 621 / 396);
+		assert.equal(slide.caption, "观察 10:49 到 10:51。");
+		assert.equal(slide.element, undefined);
+		assert.equal(getSlide(image, true).element, image);
+	}
+});
+
+test("PhotoSwipe uses the selected source and intrinsic size of external images", () => {
+	const image = {
+		src: "https://img.spcookie.top/example.png",
+		alt: "集群结构",
+		getAttribute: (key) => key === "width" ? "360" : null,
+		closest: () => null,
+	};
+	const pending = getSlide(image, true);
+	assert.equal(pending.element, undefined);
+	assert.equal(pending.height, 0);
+	const currentSrc = "https://img.spcookie.top/example@2x.png";
+	const slide = getSlide({ ...image, currentSrc, naturalWidth: 1200, naturalHeight: 720 }, true);
+	assert.equal(slide.src, currentSrc);
+	assert.deepEqual([slide.width, slide.height], [1200, 720]);
+	assert.equal(slide.caption, image.alt);
+});
 
 test("Astro collects regular images and sized illustrations relative to the post", async () => {
 	const { code, metadata } = await renderer.render(

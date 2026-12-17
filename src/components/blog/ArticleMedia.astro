@@ -1,14 +1,6 @@
-<dialog id="photo-viewer" aria-label="查看大图">
-	<header>
-		<button type="button" data-step="-1" aria-label="上一张">←</button>
-		<span aria-live="polite"></span>
-		<button type="button" data-step="1" aria-label="下一张">→</button>
-		<button type="button" data-zoom>放大</button>
-		<button type="button" data-close autofocus>关闭</button>
-	</header>
-	<div class="photo-stage"></div>
-	<p></p>
-</dialog>
+---
+import "photoswipe/style.css";
+---
 
 <script>
 	const article = document.querySelector(".post-article")!;
@@ -56,32 +48,23 @@
 		select(Math.max(0, figures.findIndex((figure) => figure.hasAttribute("data-selected"))));
 	});
 
-	const viewer = document.querySelector<HTMLDialogElement>("#photo-viewer")!;
-	const stage = viewer.querySelector<HTMLElement>(".photo-stage")!;
-	const zoom = viewer.querySelector<HTMLButtonElement>("[data-zoom]")!;
 	const images = [...article.querySelectorAll<HTMLImageElement>("img:not(a img)")];
-	const preview = new Image();
-	stage.append(preview);
-	let index = 0;
-	function setZoom(on: boolean) {
-		stage.classList.toggle("magnified", on);
-		zoom.textContent = on ? "适应窗口" : "放大";
-		stage.scrollTo(0, 0);
-	}
-	function show(next: number) {
-		index = (next + images.length) % images.length;
-		const image = images[index];
-		preview.src = image.currentSrc || image.src;
-		preview.alt = image.alt;
-		viewer.querySelector("p")!.textContent = image.closest("figure")?.querySelector("figcaption")?.textContent || image.alt;
-		viewer.querySelector("span")!.textContent = `${index + 1} / ${images.length}`;
-		setZoom(false);
-		if (!viewer.open) viewer.showModal();
+	let opening = false;
+	async function show(index: number) {
+		if (opening || document.querySelector(".pswp--open")) return;
+		opening = true;
+		try {
+			const { openGallery } = await import("./article-gallery");
+			if (!document.querySelector("dialog[open]")) openGallery(images, index);
+		} finally {
+			opening = false;
+		}
 	}
 
 	images.forEach((image, i) => {
 		image.tabIndex = 0;
 		image.setAttribute("role", "button");
+		image.setAttribute("aria-haspopup", "dialog");
 		image.setAttribute("aria-label", `放大图片 · ${image.alt || i + 1}`);
 		image.addEventListener("click", () => show(i));
 		image.addEventListener("keydown", (event) => {
@@ -91,26 +74,11 @@
 			}
 		});
 	});
-	viewer.querySelectorAll<HTMLButtonElement>("[data-step]").forEach((button) => {
-		button.hidden = images.length < 2;
-		button.addEventListener("click", () => show(index + Number(button.dataset.step)));
-	});
-	viewer.addEventListener("keydown", (event) => {
-		if (event.key === "ArrowLeft") show(index - 1);
-		if (event.key === "ArrowRight") show(index + 1);
-	});
-	viewer.addEventListener("click", (event) => {
-		if (event.target === viewer || event.target === stage) viewer.close();
-	});
-	viewer.querySelector("[data-close]")!.addEventListener("click", () => viewer.close());
-	const toggle = () => setZoom(!stage.classList.contains("magnified"));
-	zoom.addEventListener("click", toggle);
-	preview.addEventListener("click", toggle);
 </script>
 
 <style is:global>
 	@media screen {
-		:root[data-theme="dark"] :is(.post-cover, .post-article, .photo-stage) img {
+		:root[data-theme="dark"] :is(.post-cover, .post-article, .pswp) img {
 			filter: brightness(90%);
 		}
 	}
@@ -136,26 +104,74 @@
 		border-color: currentColor;
 	}
 	.post-article .figure-tabs button:focus-visible { outline-offset: -3px; }
-	html:has(#photo-viewer[open]) { overflow: hidden; }
-	#photo-viewer {
-		margin: auto;
-		background: var(--paper);
-		color: hsl(var(--theme-text));
-		border: 1px solid var(--hairline);
-		width: min(95vw, 1200px);
-		max-height: 95dvh;
-		font: 14px/1.6 var(--font-sans);
+	html:has(.pswp--open) { overflow: hidden; }
+	.pswp.pswp--open {
+		--pswp-bg: #131110;
+		--pswp-icon-color: #fbf6ec;
+		backdrop-filter: blur(5px);
+		font-family: var(--font-sans);
 	}
-	#photo-viewer[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
-	#photo-viewer::backdrop { background: rgb(17 13 9 / 80%); }
-	#photo-viewer header { display: flex; align-items: center; padding: 6px; }
-	#photo-viewer button { cursor: pointer; min-height: 44px; min-width: 40px; padding: 0 .8em; }
-	#photo-viewer button:hover { color: hsl(var(--theme-accent)); }
-	#photo-viewer [data-zoom] { margin-left: auto; }
-	#photo-viewer p { text-align: center; padding: 12px; max-height: 18dvh; overflow: auto; }
-	.photo-stage { overflow: auto; max-height: 68dvh; }
-	.photo-stage img { display: block; margin: auto; width: 100%; height: 100%; max-height: 68dvh; object-fit: contain; cursor: zoom-in; }
-	.photo-stage.magnified img { width: max(180%, 1050px); max-width: none; height: auto; max-height: none; cursor: zoom-out; }
+	.pswp .gallery-icon {
+		display: block;
+		width: 22px;
+		height: 22px;
+		margin: auto;
+		fill: none;
+		stroke: var(--pswp-icon-color);
+		stroke-width: 1.65;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+		pointer-events: none;
+	}
+	.pswp .pswp__button:focus-visible {
+		outline: 2px solid var(--pswp-icon-color);
+		outline-offset: -5px;
+	}
+	.pswp .pswp__counter { font-variant-numeric: tabular-nums; }
+	.pswp--zoomed-in .pswp__top-bar {
+		background: linear-gradient(rgb(19 17 16 / 72%), rgb(19 17 16 / 50%) 60%, transparent);
+	}
+	@media (min-width: 900px) {
+		.pswp__button--arrow .gallery-icon { width: 30px; height: 30px; }
+		.pswp--zoomed-in .pswp__button--arrow .gallery-icon {
+			filter: drop-shadow(0 0 2px #131110) drop-shadow(0 0 1px #131110);
+		}
+	}
+	/* Keep the arrows beside the counter when the image fills the viewport width. */
+	@media (max-width: 899px) {
+		.pswp .pswp__counter {
+			width: 72px;
+			margin-inline: 52px 44px;
+			text-align: center;
+		}
+		.pswp .pswp__button--arrow {
+			visibility: visible;
+			top: 0;
+			margin: 0;
+			width: 44px;
+			height: 60px;
+			z-index: 11;
+		}
+		.pswp .pswp__button--arrow--prev { left: 8px; }
+		.pswp .pswp__button--arrow--next { left: 124px; right: auto; }
+		.pswp .pswp__top-bar .pswp__button { width: 44px; }
+	}
+	.pswp .pswp__caption {
+		position: absolute;
+		inset-inline: 0;
+		bottom: max(20px, env(safe-area-inset-bottom));
+		margin-inline: auto;
+		width: min(52rem, 100% - 36px);
+		max-height: min(25dvh, 112px);
+		overflow: auto;
+		color: var(--pswp-icon-color);
+		text-align: center;
+		text-wrap: balance;
+		font-size: 14px;
+		line-height: 1.6;
+	}
+	.pswp.pswp--zoomed-in .pswp__caption { opacity: 0; pointer-events: none; }
+
 	@media print {
 		.figure-tabs [role="tablist"] { display: none !important; }
 		.figure-tabs figure[hidden] { display: block !important; }
