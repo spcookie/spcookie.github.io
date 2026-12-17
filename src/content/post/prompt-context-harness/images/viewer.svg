@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 494" width="930" height="741">
+  <title id="title">SWE-agent 使用 GPT-4 Turbo 时，查看 30 行、100 行和整份文件的解决率为 14.3%、18.0% 和 12.7%。关掉静态检查后为 15.0%</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.big{font-family:Georgia,"Times New Roman",serif}</style>
+  <rect x="0" y="0" width="620" height="494" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <text x="26" y="45" font-size="24" font-weight="700" fill="#2F302C" text-anchor="start">解决了多少道编程题？</text>
+  <text x="594" y="44" font-size="19" font-weight="550" fill="#645F56" text-anchor="end" class="mono">SWE-bench Lite</text>
+  <path d="M28 65H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="27" y="103" font-size="22" font-weight="650" fill="#2F302C" text-anchor="start">每次查看的代码量</text>
+  <text x="592" y="103" font-size="19" font-weight="550" fill="#645F56" text-anchor="end">解决率</text>
+  <text x="30" y="150" font-size="21" font-weight="550" fill="#2F302C" text-anchor="start">30 行</text>
+  <rect x="140" y="132" width="271.7" height="22" rx="3" fill="#395D79" stroke="none" stroke-width="1"/>
+  <text x="424.7" y="150" font-size="21" font-weight="700" fill="#395D79" text-anchor="start">14.3%</text>
+  <text x="30" y="198" font-size="21" font-weight="550" fill="#2F302C" text-anchor="start">100 行</text>
+  <rect x="140" y="180" width="342" height="22" rx="3" fill="#066A60" stroke="none" stroke-width="1"/>
+  <text x="495" y="198" font-size="21" font-weight="700" fill="#066A60" text-anchor="start">18.0%</text>
+  <text x="30" y="246" font-size="21" font-weight="550" fill="#2F302C" text-anchor="start">整个文件</text>
+  <rect x="140" y="228" width="241.3" height="22" rx="3" fill="#395D79" stroke="none" stroke-width="1"/>
+  <text x="394.3" y="246" font-size="21" font-weight="700" fill="#395D79" text-anchor="start">12.7%</text>
+  <path d="M28 274H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="27" y="313" font-size="22" font-weight="650" fill="#2F302C" text-anchor="start">编辑时的静态检查</text>
+  <text x="30" y="361" font-size="21" font-weight="550" fill="#2F302C" text-anchor="start">关闭</text>
+  <rect x="140" y="343" width="285" height="22" rx="3" fill="#395D79" stroke="none" stroke-width="1"/>
+  <text x="438" y="361" font-size="21" font-weight="700" fill="#395D79" text-anchor="start">15.0%</text>
+  <text x="30" y="409" font-size="21" font-weight="550" fill="#2F302C" text-anchor="start">开启</text>
+  <rect x="140" y="391" width="342" height="22" rx="3" fill="#066A60" stroke="none" stroke-width="1"/>
+  <text x="495" y="409" font-size="21" font-weight="700" fill="#066A60" text-anchor="start">18.0%</text>
+  <path d="M28 433H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="310" y="472" font-size="20" font-weight="520" fill="#645F56" text-anchor="middle">两组分别改变一项设置，共用同一个基准配置</text>
+</svg>

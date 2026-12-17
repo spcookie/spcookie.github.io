@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 440" width="930" height="660">
+  <title id="title">提示词、资料和反馈进入模型。Harness 按权限执行工具请求，再把结果送入下一轮上下文</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.big{font-family:Georgia,"Times New Roman",serif}</style>
+  <rect x="0" y="0" width="620" height="440" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <rect x="24" y="24" width="394" height="255" rx="9" fill="#FFFEF8" stroke="#066A60" stroke-width="1.8"/>
+  <text x="45" y="60" font-size="24" font-weight="700" fill="#066A60" text-anchor="start">本轮上下文</text>
+  <text x="396" y="59" font-size="19" font-weight="600" fill="#066A60" text-anchor="end" class="mono">Context</text>
+  <rect x="42" y="80" width="358" height="57" rx="5" fill="#F6E6BD" stroke="none" stroke-width="1"/>
+  <text x="56" y="116" font-size="21" font-weight="700" fill="#8C5917" text-anchor="start">提示词</text>
+  <text x="144" y="116" font-size="20" font-weight="500" fill="#2F302C" text-anchor="start">检查旧书签能否读到原文</text>
+  <text x="56" y="184" font-size="21" font-weight="700" fill="#066A60" text-anchor="start">资料</text>
+  <text x="144" y="184" font-size="20" font-weight="500" fill="#2F302C" text-anchor="start">旧书签对应 CAS 文章</text>
+  <path d="M47 204H394" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="56" y="244" font-size="21" font-weight="700" fill="#066A60" text-anchor="start">反馈</text>
+  <text x="144" y="244" font-size="20" font-weight="500" fill="#2F302C" text-anchor="start">上次读到的是 OAuth</text>
+  <path d="M418 141h41" fill="none" stroke="#2F302C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M452 135l7 6-7 6" fill="none" stroke="#2F302C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="530" cy="141" r="60" fill="#313C3C" stroke="none" stroke-width="1"/>
+  <text x="530" y="150" font-size="25" font-weight="650" fill="#FFFEF8" text-anchor="middle">模型</text>
+  <path d="M530 202V318" fill="none" stroke="#2F302C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M524 311l6 7 6-7" fill="none" stroke="#2F302C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="464" y="222" width="132" height="60" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <text x="530" y="246" font-size="20" font-weight="550" fill="#2F302C" text-anchor="middle">请求</text>
+  <text x="530" y="272" font-size="20" font-weight="550" fill="#2F302C" text-anchor="middle">运行检查</text>
+  <rect x="24" y="324" width="572" height="94" rx="8" fill="#E2ECF3" stroke="none" stroke-width="1"/>
+  <text x="44" y="361" font-size="23" font-weight="700" fill="#395D79" text-anchor="start" class="mono">Harness</text>
+  <text x="44" y="394" font-size="20" font-weight="550" fill="#2F302C" text-anchor="start">筛选结果</text>
+  <text x="249" y="394" font-size="20" font-weight="550" fill="#2F302C" text-anchor="start">执行脚本</text>
+  <text x="463" y="394" font-size="20" font-weight="550" fill="#2F302C" text-anchor="start">核对权限</text>
+  <path d="M450 386H350m7-6-7 6 7 6M230 386H137m7-6-7 6 7 6" fill="none" stroke="#395D79" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M108 324V287" fill="none" stroke="#066A60" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M102 294l6-7 6 7" fill="none" stroke="#066A60" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="130" y="309" font-size="19" font-weight="650" fill="#066A60" text-anchor="start">送入下一轮</text>
+</svg>

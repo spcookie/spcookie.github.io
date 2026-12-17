@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 464" width="930" height="696">
+  <title id="title">两种需求都能读到 CAS。原址返回 200 保留地址，永久跳转则会在浏览器里显示新地址。</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.big{font-family:Georgia,"Times New Roman",serif}</style>
+  <rect x="0" y="0" width="620" height="464" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <text x="26" y="44" font-size="25" font-weight="700" fill="#2F302C" text-anchor="start">点开这条旧书签以后</text>
+  <path d="M28 63H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="26" y="102" font-size="22" font-weight="600" fill="#645F56" text-anchor="start" class="mono">/posts/3952115d1ce8/</text>
+  <rect x="26" y="138" width="568" height="112" rx="7" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <path d="M26 186h568" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="48" cy="162" r="4" fill="#B66C4E" stroke="none" stroke-width="1"/>
+  <circle cx="63" cy="162" r="4" fill="#CBA35B" stroke="none" stroke-width="1"/>
+  <circle cx="78" cy="162" r="4" fill="#619484" stroke="none" stroke-width="1"/>
+  <text x="103" y="169" font-size="20" font-weight="550" fill="#645F56" text-anchor="start" class="mono">/posts/3952115d1ce8/</text>
+  <text x="574" y="169" font-size="20" font-weight="650" fill="#645F56" text-anchor="end">200</text>
+  <text x="46" y="229" font-size="24" font-weight="680" fill="#2F302C" text-anchor="start">CAS单点登录原理</text>
+  <text x="575" y="229" font-size="20" font-weight="600" fill="#645F56" text-anchor="end">原址提供文章</text>
+  <rect x="26" y="277" width="568" height="112" rx="7" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <path d="M26 325h568" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="48" cy="301" r="4" fill="#B66C4E" stroke="none" stroke-width="1"/>
+  <circle cx="63" cy="301" r="4" fill="#CBA35B" stroke="none" stroke-width="1"/>
+  <circle cx="78" cy="301" r="4" fill="#619484" stroke="none" stroke-width="1"/>
+  <text x="103" y="308" font-size="20" font-weight="550" fill="#066A60" text-anchor="start" class="mono">/posts/cas/</text>
+  <text x="574" y="308" font-size="20" font-weight="650" fill="#066A60" text-anchor="end">308 → 200</text>
+  <text x="46" y="368" font-size="24" font-weight="680" fill="#2F302C" text-anchor="start">CAS单点登录原理</text>
+  <text x="575" y="368" font-size="20" font-weight="600" fill="#066A60" text-anchor="end">永久跳转</text>
+  <text x="310" y="435" font-size="22" font-weight="580" fill="#2F302C" text-anchor="middle">读到同一篇文章，地址栏却不同</text>
+</svg>

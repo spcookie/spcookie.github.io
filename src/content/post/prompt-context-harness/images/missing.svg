@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 414" width="930" height="621">
+  <title id="title">带斜杠的规则漏了一条。逐条检查跳转和标题后，30 条中 29 条通过</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.big{font-family:Georgia,"Times New Roman",serif}</style>
+  <rect x="0" y="0" width="620" height="414" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <text x="24" y="45" font-size="23" font-weight="680" fill="#2F302C" text-anchor="start">带斜杠的规则漏了一条</text>
+  <text x="594" y="47" font-size="28" font-weight="700" fill="#A13C26" text-anchor="end" class="big">29/30</text>
+  <path d="M28 66H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="159" y="107" font-size="22" font-weight="650" fill="#2F302C" text-anchor="middle">末尾有 /</text>
+  <text x="461" y="107" font-size="22" font-weight="650" fill="#2F302C" text-anchor="middle">末尾没有 /</text>
+  <path d="M310 85V395" fill="none" stroke="#D7D0C3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 7"/>
+  <rect x="31" y="125" width="256" height="45" rx="6" fill="#EAE4D9" stroke="none" stroke-width="1"/>
+  <text x="159" y="155" font-size="19" font-weight="550" fill="#2F302C" text-anchor="middle" class="mono">…/3952115d1ce8/</text>
+  <path d="M159 170v54" fill="none" stroke="#A13C26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M153 217l6 7 6-7" fill="none" stroke="#A13C26" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="159" y="269" font-size="32" font-weight="700" fill="#A13C26" text-anchor="middle" class="mono">404</text>
+  <text x="159" y="307" font-size="21" font-weight="600" fill="#A13C26" text-anchor="middle">没有命中跳转规则</text>
+  <rect x="31" y="332" width="256" height="56" rx="7" fill="#F9E1D5" stroke="none" stroke-width="1"/>
+  <text x="159" y="368" font-size="22" font-weight="650" fill="#A13C26" text-anchor="middle">没有文章</text>
+  <rect x="333" y="125" width="256" height="45" rx="6" fill="#EAE4D9" stroke="none" stroke-width="1"/>
+  <text x="461" y="155" font-size="19" font-weight="550" fill="#2F302C" text-anchor="middle" class="mono">…/3952115d1ce8</text>
+  <path d="M461 170v51" fill="none" stroke="#066A60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M455 214l6 7 6-7" fill="none" stroke="#066A60" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="476" y="201" font-size="19" font-weight="650" fill="#066A60" text-anchor="mono">308</text>
+  <text x="461" y="254" font-size="20" font-weight="650" fill="#066A60" text-anchor="middle" class="mono">/posts/cas/</text>
+  <path d="M461 270v46" fill="none" stroke="#066A60" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M455 309l6 7 6-7" fill="none" stroke="#066A60" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="476" y="299" font-size="19" font-weight="650" fill="#066A60" text-anchor="mono">200</text>
+  <rect x="333" y="332" width="256" height="56" rx="7" fill="#D9EEE6" stroke="none" stroke-width="1"/>
+  <text x="461" y="368" font-size="22" font-weight="650" fill="#066A60" text-anchor="middle">CAS单点登录原理</text>
+</svg>

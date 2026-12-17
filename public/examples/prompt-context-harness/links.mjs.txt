@@ -1,0 +1,99 @@
+// 保存为 links.mjs。运行 node links.mjs route，或将 route 换成 page、missing、ok、body。
+// Node.js 24，无第三方依赖。只在本机回环地址上模拟 HTTP，不请求线上站点。
+import { once } from "node:events";
+import { createServer } from "node:http";
+
+// 2026-12-17 的固定样本。每行是旧路径、预期新路径、预期文章标题。
+// 用它搭一个初始正确的模拟站点。故障只注入站点副本，验收清单始终不变。
+const archive = [
+	["/posts/1cce6200ddcb/", "/posts/mockito/", "单元测试框架-Mockito"],
+	["/posts/28968116adb8/", "/posts/git-commit-emoji/", "Git提交的emoji表情使用指南"],
+	["/posts/3310dbe6d080/", "/posts/linux-manual/", "Linux常用命令手册"],
+	["/posts/345e66625033/", "/posts/k8s-note/", "k8s学习笔记"],
+	["/posts/3952115d1ce8/", "/posts/cas/", "CAS单点登录原理"],
+	["/posts/6466cfddc3ca/", "/posts/github-homepage-beautification/", "GitHub主页美化？"],
+	["/posts/660ecf982dba/", "/posts/understanding-gradle-kotlin-dsl/", "了解Gradle kotlin DSL"],
+	["/posts/6dc73fd53307/", "/posts/oauth-2-0/", "理解OAuth2.0"],
+	["/posts/960ca7d1680f/", "/posts/obtain-chatgpt/", "如何拥有自己的ChatGPT"],
+	["/posts/997e8d9e36c1/", "/posts/io-multiplexing/", "IO多路复用-select、poll、epoll机制与区别"],
+	["/posts/ae7871168a18/", "/posts/concurrent-lock-writing/", "当 SpringBoot、Redisson、PostgreSQL 一起给我上了一课"],
+	["/posts/b82882ecc69a/", "/posts/compress-test/", "小数据压缩阈值测试"],
+	["/posts/e1f61b08146e/", "/posts/minio-learning-notes/", "MinIO学习笔记"],
+	["/posts/f19f0b93ceb0/", "/posts/share-chinese-document-for-learning-spring/", "分享一个学习Spring的中文文档"],
+	["/trading/ict-price-action/", "/posts/ict-price-action/", "ICT 概念｜从一次扫低读懂价格行为"],
+];
+const cases = archive.flatMap(([old, path, title]) =>
+	[old, old.slice(0, -1)].map(source => ({ source, path, title })),
+);
+const routes = new Map(cases.map(row => [row.source, row.path]));
+const pages = new Map(archive.map(([, path, title]) => [path, title]));
+
+const scenario = process.argv[2] ?? "ok";
+const cas = "/posts/3952115d1ce8/";
+let casBody = "<p>本节介绍 CAS 中的 Service Ticket。</p>";
+switch (scenario) {
+	case "route":
+		routes.set(cas, "/posts/oauth-2-0/");
+		break;
+	case "page":
+		pages.set("/posts/cas/", pages.get("/posts/oauth-2-0/"));
+		break;
+	case "missing":
+		routes.delete(cas);
+		break;
+	case "body":
+		// 标题和路径都正确，正文却换了。现有三项检查均无法识别。
+		casBody = "<p>这是一份巧克力曲奇配方。</p>";
+		break;
+	case "ok":
+		break;
+	default:
+		console.error("用法：node links.mjs route | page | missing | ok | body");
+		process.exit(2);
+}
+
+const server = createServer(({ url }, res) => {
+	if (routes.has(url)) {
+		res.writeHead(308, { Location: routes.get(url) }).end();
+	} else if (pages.has(url)) {
+		res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
+		const body = url === "/posts/cas/" ? casBody : "";
+		res.end(`<h1>${pages.get(url)}</h1>${body}`);
+	} else {
+		res.writeHead(404).end();
+	}
+});
+
+server.listen(0, "127.0.0.1");
+await once(server, "listening");
+const base = `http://127.0.0.1:${server.address().port}`;
+let reachable = 0, redirected = 0, matched = 0;
+try {
+	for (const { source, path, title } of cases) {
+		// 分两次读，保留首跳。仅跟随模拟站点中已知的本地路径，最多一跳。
+		const first = await fetch(base + source, { redirect: "manual" });
+		const location = first.headers.get("location");
+		const final = first.status === 308 && pages.has(location)
+			? await fetch(base + location, { redirect: "manual" })
+			: first;
+		// 仅适用于上面生成的单个 h1，真实页面应通过 DOM 定位文章。
+		const heading = (await final.text()).match(/^<h1>([^<]+)<\/h1>/u)?.[1];
+		const ok = final.status === 200;
+		const pathOK = ok && first.status === 308 && location === path;
+		const titleOK = pathOK && heading === title;
+		if (ok) reachable++;
+		if (pathOK) redirected++;
+		if (titleOK) matched++;
+		else {
+			console.log(`FAIL ${source}`);
+			console.log(`  预期 308 → ${path} → 200 · ${title}`);
+			const trace = final === first ? `${first.status} · 无跳转`
+				: `${first.status} → ${location} → ${final.status} · ${heading ?? "无标题"}`;
+			console.log(`  实际 ${trace}`);
+		}
+	}
+	console.log(`${scenario}  共 ${cases.length} 条  仅看 200：${reachable}  加查跳转：${redirected}  再查标题：${matched}`);
+	if (matched !== cases.length) process.exitCode = 1;
+} finally {
+	server.close();
+}

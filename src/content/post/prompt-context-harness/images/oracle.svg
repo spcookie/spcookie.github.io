@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 476" width="930" height="714">
+  <title id="title">如果预期也从改错的配置里取，OAuth 和 OAuth 相等，错误会漏过。保留独立底稿才能核对 CAS。</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}.big{font-family:Georgia,"Times New Roman",serif}</style>
+  <rect x="0" y="0" width="620" height="476" rx="0" fill="#FCF8EF" stroke="none" stroke-width="1"/>
+  <text x="28" y="45" font-size="26" font-weight="700" fill="#2F302C" text-anchor="start">预期值从哪里来？</text>
+  <path d="M28 63H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="28" y="109" font-size="22" font-weight="650" fill="#2F302C" text-anchor="start">拿待测配置生成预期</text>
+  <rect x="28" y="143" width="160" height="89" rx="7" fill="#F9E1D5" stroke="none" stroke-width="1"/>
+  <text x="108" y="180" font-size="21" font-weight="650" fill="#A13C26" text-anchor="middle">改错的规则</text>
+  <text x="108" y="212" font-size="21" font-weight="600" fill="#A13C26" text-anchor="middle">→ OAuth</text>
+  <path d="M188 187h22v-35h33M210 187v35h33" fill="none" stroke="#645F56" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M236 146l7 6-7 6" fill="none" stroke="#645F56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="258" y="159" font-size="20" font-weight="520" fill="#645F56" text-anchor="start">预期</text>
+  <text x="326" y="159" font-size="22" font-weight="670" fill="#A13C26" text-anchor="start">OAuth</text>
+  <path d="M236 216l7 6-7 6" fill="none" stroke="#645F56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="258" y="229" font-size="20" font-weight="520" fill="#645F56" text-anchor="start">实测</text>
+  <text x="326" y="229" font-size="22" font-weight="670" fill="#A13C26" text-anchor="start">OAuth</text>
+  <path d="M426 152h13v70h-13m13-35h18" fill="none" stroke="#645F56" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="463" y="159" width="132" height="57" rx="6" fill="#F6E6BD" stroke="none" stroke-width="1"/>
+  <text x="529" y="196" font-size="22" font-weight="680" fill="#8C5917" text-anchor="middle">误判通过</text>
+  <text x="28" y="309" font-size="22" font-weight="650" fill="#2F302C" text-anchor="start">迁移前保留一份对照</text>
+  <rect x="28" y="327" width="160" height="50" rx="7" fill="#D9EEE6" stroke="none" stroke-width="1"/>
+  <text x="108" y="360" font-size="21" font-weight="650" fill="#066A60" text-anchor="middle">旧书签底稿</text>
+  <rect x="28" y="397" width="160" height="50" rx="7" fill="#F9E1D5" stroke="none" stroke-width="1"/>
+  <text x="108" y="430" font-size="21" font-weight="650" fill="#A13C26" text-anchor="middle">改错的规则</text>
+  <path d="M188 352h55M188 422h55" fill="none" stroke="#645F56" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M236 346l7 6-7 6" fill="none" stroke="#645F56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="258" y="359" font-size="20" font-weight="520" fill="#645F56" text-anchor="start">预期</text>
+  <text x="326" y="359" font-size="22" font-weight="670" fill="#066A60" text-anchor="start">CAS</text>
+  <path d="M236 416l7 6-7 6" fill="none" stroke="#645F56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+  <text x="258" y="429" font-size="20" font-weight="520" fill="#645F56" text-anchor="start">实测</text>
+  <text x="326" y="429" font-size="22" font-weight="670" fill="#A13C26" text-anchor="start">OAuth</text>
+  <path d="M426 352h13v70h-13m13-35h18" fill="none" stroke="#645F56" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="463" y="359" width="132" height="57" rx="6" fill="#F9E1D5" stroke="none" stroke-width="1"/>
+  <text x="529" y="396" font-size="22" font-weight="680" fill="#A13C26" text-anchor="middle">发现错链</text>
+  <path d="M28 265H592" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+</svg>
