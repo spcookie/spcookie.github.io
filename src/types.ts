@@ -73,7 +73,7 @@ export interface SiteMeta {
 	articleModified?: string | undefined;
 	description?: string;
 	noindex?: boolean;
-	ogImage?: string | undefined;
+	ogImage?: { src: string; generatedTitle?: string } | undefined;
 	title: string;
 }
 

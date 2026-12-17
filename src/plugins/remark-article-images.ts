@@ -3,6 +3,7 @@ import type {} from "mdast-util-directive";
 import { toString as mdastToString } from "mdast-util-to-string";
 import type { Plugin } from "unified";
 import { visit } from "unist-util-visit";
+import { remoteImageSize } from "./remote-image-sizes.ts";
 
 /** Keep the image in the Markdown tree so Astro resolves it relative to the post. */
 export const remarkArticleImages: Plugin<[], Root> = () => (tree, file) => {
@@ -50,5 +51,35 @@ export const remarkArticleImages: Plugin<[], Root> = () => (tree, file) => {
 			}
 		}
 		parent.children[index] = block;
+	});
+
+	let firstImage = true;
+	visit(tree, "image", (node) => {
+		const size = remoteImageSize(node.url);
+		if (size) {
+			node.data ??= {};
+			node.data.hProperties = {
+				className: ["natural-size"],
+				width: size[0],
+				height: size[1],
+				decoding: "async",
+				...(!firstImage && { loading: "lazy" }),
+				...node.data.hProperties,
+			};
+		}
+		firstImage = false;
+	});
+
+	// Older posts use standalone HTML for a smaller display width. Keep that
+	// width in CSS so PhotoSwipe gets intrinsic dimensions even before loading.
+	visit(tree, "html", (node) => {
+		const match = /^<img src="([^"]+)" alt="[^"]*" width="(\d+)" loading="lazy"\s*\/>$/.exec(node.value);
+		if (!match) return;
+		const size = remoteImageSize(match[1]);
+		if (!size) return;
+		node.value = node.value.replace(
+			/width="\d+"/,
+			`width="${size[0]}" height="${size[1]}" style="width: ${match[2]}px" decoding="async"`,
+		);
 	});
 };

@@ -58,6 +58,42 @@ test("Astro collects regular images and sized illustrations relative to the post
 	assert.doesNotMatch(code, /figcaption|::image/);
 });
 
+test("Known remote images reserve intrinsic space without rewriting sources or display widths", async () => {
+	const root = "https://img.spcookie.top/posts/cas/";
+	const first = `${root}cas-app1-2024-07-29.jpg`;
+	const small = `${root}cas-app1-2-2024-07-29.jpg`;
+	const last = `${root}cas-app2-2024-07-29.jpg`;
+	const { code, metadata } = await renderer.render(
+		`![cas-app1](${first})
+
+<img src="${small}" alt="再次访问" width="360" loading="lazy" />
+
+![cas-app2](${last})`,
+		{ fileURL },
+	);
+	const images = code.match(/<img [^>]+>/g);
+	assert.equal(images.length, 3);
+	assert.deepEqual(metadata.remoteImagePaths, []);
+	for (const [i, src] of [first, small, last].entries()) {
+		assert.ok(images[i].includes(`src="${src}"`));
+		assert.match(images[i], /decoding="async"/);
+		assert.equal(images[i].includes('loading="lazy"'), i !== 0);
+	}
+	assert.match(images[0], /width="2412" height="1491"/);
+	assert.match(images[1], /width="1302" height="1041"/);
+	assert.match(images[1], /width: 360px/);
+	assert.match(images[2], /width="1941" height="1491"/);
+});
+
+test("Unknown or third-party images do not inherit another image's dimensions", async () => {
+	const { code } = await renderer.render(
+		"![新图](https://img.spcookie.top/posts/cas/new.jpg)\n\n" +
+			"![示例](https://example.org/posts/cas/cas-app1-2024-07-29.jpg)",
+		{ fileURL },
+	);
+	assert.doesNotMatch(code, /width=|height=|loading=|decoding=/);
+});
+
 test("Stepped diagrams expose captions, tab names and the selected step to the viewer", async () => {
 	const { code, metadata } = await renderer.render(
 		`:::figure-tabs

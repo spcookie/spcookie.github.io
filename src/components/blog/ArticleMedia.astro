@@ -12,11 +12,22 @@ import "photoswipe/style.css";
 		bar.setAttribute("aria-label", "图解步骤");
 		group.prepend(bar);
 
+		// A figure with a caption must retain its native semantics. Enhance only
+		// the surrounding panel, leaving the image and caption together.
+		const panels = figures.map((figure, index) => {
+			const panel = document.createElement("div");
+			panel.id = `step-${groupIndex}-${index}-panel`;
+			panel.setAttribute("role", "tabpanel");
+			figure.replaceWith(panel);
+			panel.append(figure);
+			return panel;
+		});
+
 		function select(index: number) {
 			tabs.forEach((tab, i) => {
 				tab.tabIndex = i === index ? 0 : -1;
 				tab.setAttribute("aria-selected", String(i === index));
-				figures[i].hidden = i !== index;
+				panels[i].hidden = i !== index;
 			});
 		}
 
@@ -26,10 +37,8 @@ import "photoswipe/style.css";
 			tab.textContent = figure.dataset.tab ?? String(index + 1);
 			tab.type = "button";
 			tab.setAttribute("role", "tab");
-			figure.id ||= `${tab.id}-panel`;
-			figure.setAttribute("role", "tabpanel");
-			figure.setAttribute("aria-labelledby", tab.id);
-			tab.setAttribute("aria-controls", figure.id);
+			panels[index].setAttribute("aria-labelledby", tab.id);
+			tab.setAttribute("aria-controls", panels[index].id);
 			tab.addEventListener("click", () => select(index));
 			tab.addEventListener("keydown", (event) => {
 				const count = figures.length;
@@ -174,6 +183,9 @@ import "photoswipe/style.css";
 
 	@media print {
 		.figure-tabs [role="tablist"] { display: none !important; }
-		.figure-tabs figure[hidden] { display: block !important; }
+		/* Override the important [hidden] rule in Tailwind's base layer. */
+		@layer base {
+			.figure-tabs [role="tabpanel"][hidden] { display: block !important; }
+		}
 	}
 </style>
