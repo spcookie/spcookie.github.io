@@ -30,11 +30,38 @@ test("PhotoSwipe can enlarge lazy SVG steps without animating to a hidden tab", 
 	}
 });
 
+test("PhotoSwipe serializes rendered Mermaid diagrams as padded vector slides", () => {
+	const svg = {
+		getAttribute: (key) => (key === "viewBox" ? "-67 -10 1676 855" : null),
+		innerHTML: "<g><text>Turn</text></g>",
+		querySelector: (selector) => (selector === "title" ? { textContent: " 单轮状态机 " } : null),
+	};
+	const container = {
+		clientWidth: 680,
+		scrollWidth: 680,
+		querySelector: (selector) => (selector === "svg" ? svg : null),
+		closest: () => null,
+	};
+	const slide = getSlide(container, true);
+	assert.match(slide.src, /^data:image\/svg\+xml;charset=utf-8,/);
+	const xml = decodeURIComponent(slide.src.slice("data:image/svg+xml;charset=utf-8,".length));
+	assert.match(xml, /viewBox="-91 -34 1724 903"/);
+	assert.match(xml, /width="1724" height="903"/);
+	assert.match(xml, /fill="#fbf6ec"/);
+	assert.match(xml, /<g><text>Turn<\/text><\/g>/);
+	assert.deepEqual([slide.width, slide.height], [1724 * 4, 903 * 4]);
+	assert.equal(slide.caption, "单轮状态机");
+	assert.equal(slide.alt, "单轮状态机");
+	assert.equal(slide.element, container);
+	assert.equal(getSlide(container, false).element, undefined);
+	assert.equal(getSlide({ ...container, scrollWidth: 1280 }, true).element, undefined);
+});
+
 test("PhotoSwipe uses the selected source and intrinsic size of external images", () => {
 	const image = {
 		src: "https://img.spcookie.top/example.png",
 		alt: "集群结构",
-		getAttribute: (key) => key === "width" ? "360" : null,
+		getAttribute: (key) => (key === "width" ? "360" : null),
 		closest: () => null,
 	};
 	const pending = getSlide(image, true);

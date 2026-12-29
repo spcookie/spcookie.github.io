@@ -25,6 +25,15 @@
 		white-space: normal;
 	}
 
+	.post-article pre.mermaid[role="button"] {
+		cursor: zoom-in;
+	}
+
+	.post-article pre.mermaid[role="button"]:focus-visible {
+		outline: 2px solid hsl(var(--theme-accent));
+		outline-offset: 3px;
+	}
+
 	.post-article pre.mermaid svg {
 		display: block;
 		margin-inline: auto;

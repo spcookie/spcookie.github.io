@@ -3,7 +3,7 @@ import "photoswipe/style.css";
 ---
 
 <script>
-	const article = document.querySelector(".post-article")!;
+	const article = document.querySelector<HTMLElement>(".post-article")!;
 	article.querySelectorAll<HTMLElement>(".figure-tabs").forEach((group, groupIndex) => {
 		const figures = [...group.querySelectorAll<HTMLElement>("figure[data-tab]")];
 		if (figures.length < 2) return;
@@ -57,14 +57,18 @@ import "photoswipe/style.css";
 		select(Math.max(0, figures.findIndex((figure) => figure.hasAttribute("data-selected"))));
 	});
 
+	const MEDIA_SELECTOR = "img:not(a img), pre.mermaid[data-rendered]";
 	const images = [...article.querySelectorAll<HTMLImageElement>("img:not(a img)")];
 	let opening = false;
-	async function show(index: number) {
+	async function show(target: HTMLElement) {
 		if (opening || document.querySelector(".pswp--open")) return;
+		const items = [...article.querySelectorAll<HTMLElement>(MEDIA_SELECTOR)];
+		const index = items.indexOf(target);
+		if (index < 0) return;
 		opening = true;
 		try {
 			const { openGallery } = await import("./article-gallery");
-			if (!document.querySelector("dialog[open]")) openGallery(images, index);
+			if (!document.querySelector("dialog[open]")) openGallery(items, index);
 		} finally {
 			opening = false;
 		}
@@ -75,19 +79,35 @@ import "photoswipe/style.css";
 		image.setAttribute("role", "button");
 		image.setAttribute("aria-haspopup", "dialog");
 		image.setAttribute("aria-label", `放大图片 · ${image.alt || i + 1}`);
-		image.addEventListener("click", () => show(i));
-		image.addEventListener("keydown", (event) => {
-			if (event.key === "Enter" || event.key === " ") {
-				event.preventDefault();
-				show(i);
-			}
-		});
+	});
+
+	article.addEventListener("click", (event) => {
+		const origin = event.target instanceof Element ? event.target : null;
+		if (!origin || origin.closest("a")) return;
+		const target = origin.closest<HTMLElement>(MEDIA_SELECTOR);
+		if (!target || !article.contains(target)) return;
+		if (
+			target.matches("pre.mermaid") &&
+			event.target === target &&
+			(event.offsetX > target.clientWidth || event.offsetY > target.clientHeight)
+		) {
+			return;
+		}
+		show(target);
+	});
+
+	article.addEventListener("keydown", (event) => {
+		if (event.key !== "Enter" && event.key !== " ") return;
+		const target = event.target;
+		if (!(target instanceof HTMLElement) || !target.matches(MEDIA_SELECTOR)) return;
+		event.preventDefault();
+		show(target);
 	});
 </script>
 
 <style is:global>
 	@media screen {
-		:root[data-theme="dark"] :is(.post-cover, .post-article, .pswp) img {
+		:root[data-theme="dark"] :is(.post-cover, .post-article, .pswp) img:not([src^="data:image/svg+xml"]) {
 			filter: brightness(90%);
 		}
 	}

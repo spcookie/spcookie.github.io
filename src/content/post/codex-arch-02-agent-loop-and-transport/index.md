@@ -52,7 +52,7 @@ stateDiagram-v2
     }
 
     TurnConverged --> PostTurnHooks: 执行停止 Hook & 汇总本轮 Token 账单
-    StepLoop --> TurnAborted: 收到 Op::Interrupt 触发 CancellationToken
+    StepLoop --> TurnAborted: 收到 Op.Interrupt 触发 CancellationToken
     PostTurnHooks --> [*]
     TurnAborted --> [*]
 ```

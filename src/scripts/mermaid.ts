@@ -44,13 +44,22 @@ if (diagrams.length) {
 						noteTextColor: palette.text,
 					},
 					flowchart: { htmlLabels: false, curve: "linear" },
-					themeCSS: ".edgeLabel .label rect { opacity: 1; }",
+					themeCSS:
+						".edgeLabel .label rect { opacity: 1; } foreignObject { overflow: visible; } foreignObject div { word-break: keep-all; overflow-wrap: break-word; }",
 				});
+				let index = 0;
 				for (const [node, source] of sources) {
+					index += 1;
 					try {
 						const { svg } = await mermaid.render(`mermaid-diagram-${renderId++}`, source);
 						node.innerHTML = svg;
 						node.dataset.rendered = "true";
+						node.tabIndex = 0;
+						node.setAttribute("role", "button");
+						node.setAttribute("aria-haspopup", "dialog");
+						if (!node.hasAttribute("aria-label")) {
+							node.setAttribute("aria-label", `放大图表 · ${index}`);
+						}
 						const diagram = node.querySelector("svg");
 						if (diagram)
 							diagram.style.minWidth = `${Math.min(diagram.viewBox.baseVal.width * 0.7, 560)}px`;

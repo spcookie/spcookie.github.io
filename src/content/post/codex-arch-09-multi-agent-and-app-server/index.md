@@ -42,7 +42,7 @@ stateDiagram-v2
     PendingInit --> Running: 会话预热完成，投递首轮任务
     Running --> Completed: 正常收敛产出最终结果
     Running --> Errored: 采样或环境发生不可恢复错误
-    Running --> Interrupted: 收到 Op::InterruptAgent 在采样边界暂停
+    Running --> Interrupted: 收到 Op.InterruptAgent 在采样边界暂停
     Completed --> Running: 收到新邮件唤醒或 followup_task 追问
     Interrupted --> Running: resume_agent 恢复执行
     Completed --> ShutDown: close_agent / 父树级联关停

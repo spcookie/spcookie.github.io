@@ -4,7 +4,97 @@ function icon(shapes: string) {
 	return `<svg class="gallery-icon" aria-hidden="true" viewBox="0 0 20 20">${shapes}</svg>`;
 }
 
-export function getSlide(image: HTMLImageElement, isTrigger: boolean) {
+export type GalleryMedia = HTMLImageElement | HTMLElement;
+
+function parseViewBox(svg: SVGSVGElement) {
+	const base = svg.viewBox?.baseVal;
+	if (base && base.width > 0 && base.height > 0) {
+		return { x: base.x, y: base.y, width: base.width, height: base.height };
+	}
+	const parts = (svg.getAttribute?.("viewBox") ?? "")
+		.trim()
+		.split(/[\s,]+/)
+		.map(Number);
+	if (parts.length === 4 && parts[2] > 0 && parts[3] > 0 && parts.every(Number.isFinite)) {
+		return { x: parts[0], y: parts[1], width: parts[2], height: parts[3] };
+	}
+	const rect = svg.getBoundingClientRect?.();
+	return { x: 0, y: 0, width: rect?.width || 640, height: rect?.height || 360 };
+}
+
+function getMermaidSlide(container: HTMLElement, isTrigger: boolean) {
+	const svg = container.querySelector?.("svg") as SVGSVGElement | null;
+	if (!svg) {
+		return {
+			src: "",
+			alt: "",
+			width: 0,
+			height: 0,
+			element: undefined,
+			msrc: undefined,
+			caption: "",
+		};
+	}
+	const vb = parseViewBox(svg);
+	const pad = 24;
+	const x = vb.x - pad;
+	const y = vb.y - pad;
+	const width = Math.round(vb.width + pad * 2);
+	const height = Math.round(vb.height + pad * 2);
+	const dark = typeof document !== "undefined" && document.documentElement.dataset.theme === "dark";
+	const fill = dark ? "#1a1715" : "#fbf6ec";
+
+	let xml: string;
+	if (
+		typeof XMLSerializer !== "undefined" &&
+		typeof document !== "undefined" &&
+		typeof svg.cloneNode === "function"
+	) {
+		const clone = svg.cloneNode(true) as SVGSVGElement;
+		clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+		clone.setAttribute("viewBox", `${x} ${y} ${width} ${height}`);
+		clone.setAttribute("width", String(width));
+		clone.setAttribute("height", String(height));
+		clone.removeAttribute("style");
+		for (const fo of clone.querySelectorAll("foreignObject")) {
+			fo.setAttribute("overflow", "visible");
+		}
+		const bg = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+		bg.setAttribute("x", String(x));
+		bg.setAttribute("y", String(y));
+		bg.setAttribute("width", String(width));
+		bg.setAttribute("height", String(height));
+		bg.setAttribute("rx", "10");
+		bg.setAttribute("fill", fill);
+		clone.prepend(bg);
+		xml = new XMLSerializer().serializeToString(clone);
+	} else {
+		const body = svg.innerHTML ?? "";
+		xml = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${width} ${height}" width="${width}" height="${height}"><rect x="${x}" y="${y}" width="${width}" height="${height}" rx="10" fill="${fill}"/>${body}</svg>`;
+	}
+
+	const src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(xml)}`;
+	const scale = 4;
+	const clipped = container.clientWidth > 0 && container.scrollWidth > container.clientWidth + 2;
+	const caption =
+		container.closest?.("figure")?.querySelector?.("figcaption")?.textContent?.trim() ||
+		svg.querySelector?.("title")?.textContent?.trim() ||
+		"";
+
+	return {
+		src,
+		alt: caption || "流程图",
+		width: width * scale,
+		height: height * scale,
+		element: isTrigger && !clipped ? container : undefined,
+		msrc: src,
+		caption,
+	};
+}
+
+export function getSlide(media: GalleryMedia, isTrigger: boolean) {
+	if (!("src" in media)) return getMermaidSlide(media, isTrigger);
+	const image = media;
 	const src = image.currentSrc || image.src;
 	const width = image.naturalWidth || Number(image.getAttribute("width"));
 	const height = image.naturalHeight || Number(image.getAttribute("height"));
@@ -22,11 +112,12 @@ export function getSlide(image: HTMLImageElement, isTrigger: boolean) {
 	};
 }
 
-export function openGallery(images: HTMLImageElement[], index: number) {
-	const slides = images.map((image, i) => getSlide(image, i === index));
+export function openGallery(items: GalleryMedia[], index: number) {
+	const slides = items.map((item, i) => getSlide(item, i === index));
 	const gallery = new PhotoSwipe({
 		dataSource: slides,
 		index,
+		thumbSelector: "img, svg",
 		bgOpacity: 0.92,
 		wheelToZoom: true,
 		secondaryZoomLevel: ({ fit }) => fit * 2,
