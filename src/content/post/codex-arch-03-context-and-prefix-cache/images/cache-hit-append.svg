@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 340" width="930" height="510" role="img" aria-labelledby="ch">
+  <title id="ch">Codex 末尾追加增量帧做法：中途切换目录或权限模式时绝不触碰头部前缀，通过在历史末尾追加新环境标签保住 95% 以上缓存命中</title>
+  <style>
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18.5px}
+    .mono{font:600 14px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <rect width="620" height="340" fill="#fbf8f0"/>
+  <text x="310" y="36" class="h" style="fill:#046955">中途切换目录 / 调整沙箱策略：末尾追加增量帧（Prefix Cache 全命中）</text>
+
+  <rect x="24" y="58" width="572" height="148" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="310" y="86" style="fill:#046955;font-weight:650;font-size:17px">已缓存的不可变前缀（48,000 Tokens · 零重算复用 KV Cache）</text>
+
+  <rect x="40" y="104" width="122" height="82" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="101" y="138" class="mono">Tools +</text>
+  <text x="101" y="160" class="mono">Instructions</text>
+
+  <rect x="174" y="104" width="132" height="82" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="240" y="136" class="mono">旧 &lt;permissions&gt;</text>
+  <text x="240" y="160" style="font-size:13.5px;fill:#046955">原位保留不改！</text>
+
+  <rect x="318" y="104" width="132" height="82" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="384" y="136" class="mono">旧 &lt;cwd&gt; /root</text>
+  <text x="384" y="160" style="font-size:13.5px;fill:#046955">原位保留不改！</text>
+
+  <rect x="462" y="104" width="118" height="82" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="521" y="136" style="font-weight:600">前 15 步</text>
+  <text x="521" y="160" style="font-size:13.5px">推理与工具输出</text>
+
+  <rect x="24" y="224" width="572" height="94" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="310" y="252" style="font-weight:650">仅对末尾新增的 180 Tokens 做增量 Prefill 计算</text>
+  <text x="310" y="282" class="mono">+ developer("&lt;permissions&gt; 切换为 workspace-write")</text>
+  <text x="310" y="304" class="mono">+ user("&lt;environment_context&gt;&lt;cwd&gt;/root/web&lt;/cwd&gt;")</text>
+</svg>

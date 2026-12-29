@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="up">
+  <title id="up">Codex 两大基础行动原语：左侧 Unified Exec 通过限时 Yield 统一短命令与交互式长驻 PTY；右侧 apply_patch 用无行号四级模糊序列匹配消除改代码挫败率</title>
+  <style>
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .h{font-weight:650;font-size:18px;text-anchor:middle}
+    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="18" width="280" height="318" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="160" y="48" class="h">Unified Exec (统一 PTY 执行器)</text>
+
+  <rect x="36" y="66" width="248" height="68" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="48" y="92" style="font-weight:650">1. Shell 环境快照加速</text>
+  <text x="48" y="116" class="mono">shell_snapshot.rs 免重跑 rc</text>
+
+  <rect x="36" y="148" width="248" height="84" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="48" y="174" style="font-weight:650">2. 自适应限时让出 (Yield)</text>
+  <text x="48" y="197" style="font-size:14px">快命令：直接返回退出码与全文</text>
+  <text x="48" y="218" style="font-size:14px">慢进程/REPL：超时返回 session_id</text>
+
+  <rect x="36" y="246" width="248" height="72" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="48" y="272" style="font-weight:650">3. 双向交互与容量保护</text>
+  <text x="48" y="296" class="mono">write_stdin · 最多 64 并发 PTY</text>
+
+  <rect x="320" y="18" width="280" height="318" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="460" y="48" class="h">apply_patch (无行号补丁引擎)</text>
+
+  <rect x="336" y="66" width="248" height="68" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="348" y="92" style="font-weight:650">1. Freeform 语法 + 流式预览</text>
+  <text x="348" y="116" class="mono">streaming_parser 边吐字边画 Diff</text>
+
+  <rect x="336" y="148" width="248" height="84" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="348" y="174" style="font-weight:650">2. 四级渐进模糊寻址</text>
+  <text x="348" y="197" class="mono">seek_sequence: 精确 → 去行尾空白</text>
+  <text x="348" y="218" class="mono">→ 去两端空白 → Unicode 标点归一</text>
+
+  <rect x="336" y="246" width="248" height="72" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="348" y="272" style="font-weight:650">3. 路径级写权限精确预检</text>
+  <text x="348" y="296" style="font-size:14px">落盘前先提取全部受影响路径过审批</text>
+</svg>

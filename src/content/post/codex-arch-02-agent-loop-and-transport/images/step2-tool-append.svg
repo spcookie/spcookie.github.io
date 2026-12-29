@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="s2">
+  <title id="s2">Step 2 工具回填：Step 1 的全部上下文成为只读精确前缀命中缓存，末尾追加加密推理块、函数调用与工具输出进入下一轮采样</title>
+  <style>
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
+    .left{text-anchor:start}
+  </style>
+  <defs>
+    <marker id="m2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="20" width="320" height="316" rx="12" fill="#fffdf8" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="180" y="48" class="h">Step 2 请求载荷（精确前缀增长）</text>
+
+  <rect x="36" y="64" width="288" height="92" rx="8" fill="#e4f2ec" stroke="#6da997" stroke-dasharray="5 3"/>
+  <text x="180" y="96" style="fill:#046955;font-weight:650;font-size:17px">Step 1 完整前缀（只读不改）</text>
+  <text x="180" y="122" class="mono" style="fill:#046955">100% 命中服务端 Prefix Cache</text>
+  <text x="180" y="143" style="font-size:13.5px;fill:#046955">instructions + tools + input[0..3]</text>
+
+  <rect x="36" y="168" width="288" height="44" rx="7" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="48" y="195" class="mono left">+ input[4]: reasoning (密文复用)</text>
+
+  <rect x="36" y="220" width="288" height="44" rx="7" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="48" y="247" class="mono left">+ input[5]: function_call(call_1)</text>
+
+  <rect x="36" y="272" width="288" height="48" rx="7" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="48" y="301" class="mono left">+ input[6]: function_call_output</text>
+
+  <path d="M340 186h36" fill="none" stroke="#096e60" stroke-width="2.4" marker-end="url(#m2)"/>
+
+  <rect x="382" y="20" width="218" height="316" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="491" y="48" class="h">本步关键机制</text>
+
+  <rect x="398" y="70" width="186" height="76" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="491" y="98" style="font-weight:650">ZDR 零数据保留兼容</text>
+  <text x="491" y="124" style="font-size:14px">服务端解密 encrypted_content</text>
+
+  <rect x="398" y="160" width="186" height="76" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="491" y="188" style="font-weight:650">中途插话 (Steer) 注入点</text>
+  <text x="491" y="214" style="font-size:14px">在采样前吸收排队中的新输入</text>
+
+  <rect x="398" y="250" width="186" height="70" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="491" y="277" style="font-weight:650">原样回传粘性路由头</text>
+  <text x="491" y="303" class="mono">x-codex-turn-state</text>
+</svg>

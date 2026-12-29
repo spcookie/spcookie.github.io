@@ -1,0 +1,2 @@
+title: 从源码拆解 Agent 架构：Codex CLI 深度剖析
+description: 以最新 OpenAI Codex CLI（60 万行 Rust 源码）为工程样本，按渐进式架构逐层拆解异步协议、Agent Loop、前缀缓存、工具与 Code Mode、三端原生沙箱、Guardian 审批、两阶段长期记忆、MCP/Skills 扩展与多智能体控制面。

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="s3">
+  <title id="s3">Step K 收敛与下一轮 Turn：当模型只输出 assistant 消息而不再请求工具时当前 Turn 终止，下一轮继续在末尾追加</title>
+  <style>
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <defs>
+    <marker id="m3" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="22" width="268" height="236" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="154" y="52" class="h">Turn 1 终止判定</text>
+  <rect x="38" y="70" width="232" height="68" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="154" y="98" class="mono">needs_follow_up == false</text>
+  <text x="154" y="122" style="font-size:14.5px">无新工具调用 · 无在途 Steer</text>
+
+  <rect x="38" y="152" width="232" height="86" rx="8" fill="#096e60"/>
+  <text x="154" y="182" style="fill:#fff;font-weight:650">输出 assistant 最终答复</text>
+  <text x="154" y="208" style="fill:#d9f5ee;font-size:14.5px">结算 Token · 发出 TurnComplete</text>
+  <text x="154" y="228" style="fill:#d9f5ee;font-size:13.5px">清空本轮 x-codex-turn-state</text>
+
+  <path d="M288 140h38" fill="none" stroke="#40636a" stroke-width="2.4" marker-end="url(#m3)"/>
+
+  <rect x="332" y="22" width="268" height="236" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="466" y="52" class="h">Turn 2 启动（同一 Thread）</text>
+  <rect x="350" y="70" width="232" height="52" rx="8" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="466" y="101" style="fill:#046955;font-weight:600">Turn 1 全部历史前缀</text>
+
+  <rect x="350" y="132" width="232" height="48" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="466" y="161" class="mono">+ assistant("已修复并测通")</text>
+
+  <rect x="350" y="190" width="232" height="48" rx="8" fill="#e0eef3" stroke="#82afbf"/>
+  <text x="466" y="219" class="mono">+ user("再补一条边界单测")</text>
+
+  <rect x="20" y="278" width="580" height="56" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="310" y="312" style="fill:#a34428;font-weight:600">安全阀：进入新采样前先检查 auto_compact_limit，窗口逼近上限时自动触发 Compaction 瘦身</text>
+</svg>

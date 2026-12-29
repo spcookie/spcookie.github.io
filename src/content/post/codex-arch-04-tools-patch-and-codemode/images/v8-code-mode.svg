@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 348" width="930" height="522" role="img" aria-labelledby="tc2">
+  <title id="tc2">Codex V8 Code Mode：模型通过 Freeform Lark 语法一次编写 JS 编排代码，在隔离 V8 Cell 内循环并发调用多个嵌套工具，仅将精炼结论回传主上下文</title>
+  <style>
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18.5px}
+    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    .ok{fill:#046955}
+  </style>
+  <defs>
+    <marker id="at2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="348" fill="#fbf8f0"/>
+  <text x="310" y="36" class="h ok">Codex V8 Code Mode：1 次采样编写代码，沙箱内闭环编排多工具</text>
+
+  <rect x="20" y="60" width="146" height="190" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="93" y="90" class="h">主模型采样</text>
+  <text x="93" y="122" class="mono">Freeform 语法</text>
+  <text x="93" y="146" style="font-size:14px">免 JSON 转义直出</text>
+  <text x="93" y="170" style="font-size:14px">一段异步 JS 脚本</text>
+  <rect x="34" y="192" width="118" height="42" rx="7" fill="#096e60"/>
+  <text x="93" y="218" style="fill:#fff;font-weight:650">仅 1 轮往返!</text>
+
+  <rect x="198" y="60" width="224" height="190" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="310" y="88" class="h ok">V8 隔离沙箱 (code-mode-runtime)</text>
+  <rect x="214" y="102" width="192" height="62" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="310" y="127" class="mono">await tools.mcp_x(...)</text>
+  <text x="310" y="150" style="font-size:13.5px">在 V8 内存里直接过滤 75KB JSON</text>
+  <rect x="214" y="174" width="192" height="60" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="310" y="199" style="font-weight:600">长任务自动让出控制权</text>
+  <text x="310" y="221" class="mono">CellId + wait 工具续等</text>
+
+  <rect x="454" y="60" width="146" height="190" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="527" y="88" class="h">ToolOrchestrator</text>
+  <text x="527" y="124" style="font-size:14px">每次嵌套调用依然</text>
+  <text x="527" y="148" style="font-size:14px">严格经过同一套</text>
+  <text x="527" y="176" class="mono">execpolicy +</text>
+  <text x="527" y="198" class="mono">Sandbox + 审批!</text>
+
+  <g fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#at2)">
+    <path d="M166 128h26"/>
+    <path d="M422 128h26"/>
+    <path d="M454 182h-26"/>
+    <path d="M198 202h-26"/>
+  </g>
+
+  <rect x="20" y="268" width="580" height="60" rx="10" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="310" y="295" class="ok" style="font-weight:650">收益：75KB 中间噪声留在 V8 堆内销毁，只把 300 字节精炼结果回填主对话上下文！</text>
+  <text x="310" y="317" style="font-size:14px">支持进程外 gRPC 隔离与 V8JitMode::Disabled（无 JIT 硬化模式）防引擎漏洞利用</text>
+</svg>

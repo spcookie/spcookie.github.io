@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="lb2">
+  <title id="lb2">Linux 沙箱建桥阶段二：关闭控制通道并挂载 seccomp-bpf 过滤器后启动目标命令，所有流量只能走隔离环回口经宿主机桥接至代理做先审后查 DNS 校验</title>
+  <style>
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18px}
+    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    .err{fill:#a34428}
+  </style>
+  <defs>
+    <marker id="sb2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="20" width="272" height="252" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="156" y="48" class="h" style="fill:#065f4e">沙箱内受限进程树</text>
+
+  <rect x="38" y="66" width="236" height="68" rx="8" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="156" y="92" class="err" style="font-weight:650">no_new_privs + seccomp-bpf</text>
+  <text x="156" y="116" class="err" style="font-size:13.8px">封死新建 AF_UNIX 套接字与提权</text>
+
+  <rect x="38" y="148" width="236" height="106" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="156" y="176" style="font-weight:650">用户命令 (如 curl / npm)</text>
+  <text x="156" y="202" class="mono">HTTP_PROXY=127.0.0.1:PORT</text>
+  <text x="156" y="228" style="font-size:13.5px">直连外网因无网卡直接 ENETUNREACH</text>
+
+  <rect x="328" y="20" width="272" height="252" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="464" y="48" class="h">宿主机代理审计闭环</text>
+
+  <rect x="346" y="66" width="236" height="72" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="464" y="94" class="mono">HostProxyBridge accept()</text>
+  <text x="464" y="118" style="font-size:13.8px">从移交的沙箱 FD 接出字节流并转发</text>
+
+  <rect x="346" y="152" width="236" height="102" rx="8" fill="#096e60"/>
+  <text x="464" y="180" style="fill:#fff;font-weight:650">codex-network-proxy</text>
+  <text x="464" y="206" style="fill:#d9f5ee;font-size:14px">1. 先核对域名 deny / allow 规则</text>
+  <text x="464" y="228" style="fill:#d9f5ee;font-size:14px">2. 未知域名挂起交由人工/AI 审批</text>
+  <text x="464" y="247" style="fill:#fde68a;font-size:13px;font-weight:600">3. 放行后才发起真实 DNS 解析!</text>
+
+  <path d="M274 202h46v-98h20" fill="none" stroke="#096e60" stroke-width="2.4" marker-end="url(#sb2)"/>
+  <path d="M464 138v10" fill="none" stroke="#096e60" stroke-width="2.4" marker-end="url(#sb2)"/>
+
+  <rect x="20" y="290" width="580" height="48" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="310" y="320" class="err" style="font-weight:600">防 DNS 隧道铁律：绝不在域名获批前做 DNS 查询，堵死将机密编码进子域名的旁路外泄</text>
+</svg>

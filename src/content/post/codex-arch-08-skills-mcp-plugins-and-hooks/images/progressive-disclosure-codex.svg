@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="pd2">
+  <title id="pd2">Codex 渐进式披露机制：启动仅注入百字级 Skill 摘要目录并实施 MCP Schema 8KB 单工具预算上限，按 $skill 或显式引用在采样边界即时展开正文与所需服务</title>
+  <style>
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18px}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    .ok{fill:#046955}
+  </style>
+  <defs>
+    <marker id="mpd" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="344" fill="#fbf8f0"/>
+  <text x="310" y="36" class="h ok">Codex 做法：三级渐进式能力披露（Progressive Disclosure）</text>
+
+  <rect x="20" y="60" width="176" height="192" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="108" y="88" class="h ok">L1 · 轻量目录索引</text>
+  <rect x="34" y="104" width="148" height="130" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="108" y="132" class="mono">SkillMetadata</text>
+  <text x="108" y="156" style="font-size:13.8px">仅含 name + 一句简介</text>
+  <text x="108" y="182" class="mono ok">~600 Tokens</text>
+  <text x="108" y="208" style="font-size:13px">零全文阻塞 · 极稳前缀</text>
+
+  <rect x="222" y="60" width="176" height="192" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="310" y="88" class="h">L2 · 按需激活展开</text>
+  <rect x="236" y="104" width="148" height="130" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="310" y="132" class="mono">$skill / 隐式匹配</text>
+  <text x="310" y="156" style="font-size:13.8px">命中时才读取完整</text>
+  <text x="310" y="180" class="mono">SKILL.md + 脚本</text>
+  <text x="310" y="208" style="font-size:13px">自动拉起关联 MCP 依赖</text>
+
+  <rect x="424" y="60" width="176" height="192" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="512" y="88" class="h">L3 · 预算与共享池</text>
+  <rect x="438" y="104" width="148" height="130" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="512" y="132" class="mono">单工具 ≤ 8KB</text>
+  <text x="512" y="156" class="mono">总预算 ≤ 64KB</text>
+  <text x="512" y="182" style="font-size:13.5px">Weak 指针跨会话共享</text>
+  <text x="512" y="208" class="mono">parent_socket 复用</text>
+
+  <path d="M196 156h20" fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#mpd)"/>
+  <path d="M398 156h20" fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#mpd)"/>
+
+  <rect x="20" y="270" width="580" height="54" rx="10" fill="#096e60"/>
+  <text x="310" y="303" style="fill:#fff;font-weight:600">核心哲学：让模型“知道有这项能力”只需 20 个 Token；“学会怎么操作它”留到真正动手那一刻</text>
+</svg>

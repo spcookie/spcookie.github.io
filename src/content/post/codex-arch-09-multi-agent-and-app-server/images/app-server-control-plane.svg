@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="as2">
+  <title id="as2">App-Server 全平台统一控制面：通过 JSON-RPC 2.0 双向契约同时支撑 IDE 插件、桌面端、CI 脚本，支持运行中途断线重连补齐与远程 Exec-Server 沙箱中继</title>
+  <style>
+    text{font:15px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18px}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <defs>
+    <marker id="ma2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="18" width="176" height="62" rx="9" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="108" y="44" style="font-weight:650">VS Code / Cursor 插件</text>
+  <text x="108" y="66" class="mono">stdio / UDS 传输</text>
+
+  <rect x="222" y="18" width="176" height="62" rx="9" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="310" y="44" style="font-weight:650">Codex Desktop 桌面端</text>
+  <text x="310" y="66" class="mono">app-server-daemon</text>
+
+  <rect x="424" y="18" width="176" height="62" rx="9" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="512" y="44" style="font-weight:650">自动化 SDK / codex exec</text>
+  <text x="512" y="66" class="mono">强类型 TS / Rust 绑定</text>
+
+  <g fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#ma2)">
+    <path d="M108 80v28"/>
+    <path d="M310 80v28"/>
+    <path d="M512 80v28"/>
+  </g>
+
+  <rect x="20" y="114" width="580" height="128" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="310" y="142" class="h">codex-app-server (JSON-RPC 2.0 双向版本化契约 · 170+ 路由)</text>
+
+  <rect x="36" y="158" width="172" height="68" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="122" y="183" style="font-weight:650">正向控制与流式通知</text>
+  <text x="122" y="206" class="mono">thread/* · turn/* · item/*</text>
+
+  <rect x="224" y="158" width="172" height="68" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="310" y="183" style="font-weight:650">反向 RPC 人类审批卡点</text>
+  <text x="310" y="206" class="mono">requestApproval</text>
+
+  <rect x="412" y="158" width="172" height="68" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="498" y="183" style="font-weight:650">运行中途热重连回放</text>
+  <text x="498" y="206" style="font-size:13px">补齐未完结项 + 近 2 万字输出</text>
+
+  <rect x="20" y="260" width="580" height="76" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="310" y="288" class="h" style="fill:#065f4e">本地执行 vs 远程计算分离：codex-exec-server</text>
+  <text x="310" y="316" style="font-size:14.5px">内核编排与最终环境解耦：既可在本地跑沙箱，也可通过 exec-server 协议把文件读写与命令中继到远端开发机/容器</text>
+</svg>

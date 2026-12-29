@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 350" width="930" height="525" role="img" aria-labelledby="t1">
+  <title id="t1">阶段一：紧耦合同步 while 循环把终端读写、模型请求与命令执行绑在同一线程，导致阻塞、难取消且无法多端复用</title>
+  <style>
+    text{font:18px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:20px}
+    .mono{font:600 16px ui-monospace,Menlo,Consolas,monospace}
+    .err{fill:#a34428}
+    .left{text-anchor:start}
+  </style>
+  <defs>
+    <marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
+    </marker>
+  </defs>
+  <rect width="620" height="350" fill="#fbf8f0"/>
+  <rect x="22" y="20" width="576" height="126" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="310" y="48" class="h">单线程同步 while 循环（玩具级 Agent）</text>
+
+  <rect x="40" y="66" width="118" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="99" y="92" class="mono">readline()</text>
+  <text x="99" y="114" style="font-size:15px">阻塞读输入</text>
+
+  <rect x="182" y="66" width="124" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="244" y="92" class="mono">POST /chat</text>
+  <text x="244" y="114" style="font-size:15px">同步等全文</text>
+
+  <rect x="330" y="66" width="124" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="392" y="92" class="mono">sh -c cmd</text>
+  <text x="392" y="114" style="font-size:15px">裸跑宿主机</text>
+
+  <rect x="478" y="66" width="102" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="529" y="92" class="mono">println!</text>
+  <text x="529" y="114" style="font-size:15px">直接写屏幕</text>
+
+  <g fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#a1)">
+    <path d="M158 96h19"/>
+    <path d="M306 96h19"/>
+    <path d="M454 96h19"/>
+  </g>
+
+  <rect x="22" y="168" width="278" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="40" y="196" class="h err left">1. 交互冻结与取消失灵</text>
+  <text x="40" y="224" class="err left" style="font-size:16px">推理或命令卡住时，界面无法滚动或插话</text>
+
+  <rect x="320" y="168" width="278" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="338" y="196" class="h err left">2. 审批挂起无处安放</text>
+  <text x="338" y="224" class="err left" style="font-size:16px">工具越界需人工确认时，调用栈被迫阻塞</text>
+
+  <rect x="22" y="256" width="278" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="40" y="284" class="h err left">3. 裸奔执行危及宿主机</text>
+  <text x="40" y="312" class="err left" style="font-size:16px">误删文件或后台残留孤儿进程无法兜底</text>
+
+  <rect x="320" y="256" width="278" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="338" y="284" class="h err left">4. 多端演进彻底锁死</text>
+  <text x="338" y="312" class="err left" style="font-size:16px">接 VS Code 或 CI 时必须把逻辑重写一遍</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="mp2">
+  <title id="mp2">跨会话两阶段长期记忆管线：Phase 1 并发提取空闲会话记忆入库；Phase 2 持全局锁同步本地 Git 记忆工作区并生成 Diff，驱动无网合并子智能体更新 MEMORY.md 与去污</title>
+  <style>
+    text{font:15px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:17.5px}
+    .mono{font:600 13.2px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <defs>
+    <marker id="mm" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="18" y="18" width="178" height="258" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="107" y="46" class="h">Phase 1 · 并行提取</text>
+  <rect x="30" y="64" width="154" height="64" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="107" y="89" style="font-weight:600">抢占空闲合格会话</text>
+  <text x="107" y="111" style="font-size:13px">排除子会话与活跃会话</text>
+  <rect x="30" y="140" width="154" height="118" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="107" y="166" style="font-weight:600">受控并发提炼入库</text>
+  <text x="107" y="192" class="mono">raw_memory</text>
+  <text x="107" y="214" class="mono">rollout_summary</text>
+  <text x="107" y="240" style="font-size:12.8px">写入 SQLite State DB</text>
+
+  <rect x="220" y="18" width="180" height="258" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="310" y="46" class="h">Git 基线差分工作区</text>
+  <rect x="232" y="64" width="156" height="64" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="310" y="89" style="font-weight:600">按 usage_count 优选</text>
+  <text x="310" y="111" style="font-size:13px">淘汰超期未用与污染会话</text>
+  <rect x="232" y="140" width="156" height="118" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="310" y="165" class="mono">~/.codex/memories/.git</text>
+  <text x="310" y="190" style="font-size:13px">按 thread_id 稳定序写文件</text>
+  <text x="310" y="214" style="font-weight:600;fill:#245566">生成增量/删除补丁：</text>
+  <text x="310" y="238" class="mono">workspace_diff.md</text>
+
+  <rect x="424" y="18" width="178" height="258" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="513" y="46" class="h" style="fill:#065f4e">Phase 2 · 全局合并</text>
+  <rect x="436" y="64" width="154" height="64" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="513" y="89" style="font-weight:600">单实例断网子智能体</text>
+  <text x="513" y="111" style="font-size:13px">无网络 · 禁审批 · 禁再委派</text>
+  <rect x="436" y="140" width="154" height="118" rx="8" fill="#096e60"/>
+  <text x="513" y="168" style="fill:#fff;font-weight:650">消费 Diff 更新产物</text>
+  <text x="513" y="194" class="mono" style="fill:#d9f5ee">MEMORY.md</text>
+  <text x="513" y="216" class="mono" style="fill:#d9f5ee">memory_summary.md</text>
+  <text x="513" y="240" style="fill:#fde68a;font-size:12.8px">清理 Diff 并重置 Git 基线</text>
+
+  <path d="M196 147h18" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mm)"/>
+  <path d="M400 147h18" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mm)"/>
+
+  <rect x="18" y="292" width="584" height="46" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="310" y="320" style="fill:#a34428;font-weight:600">污染自愈：若某旧会话被标为 polluted，下次同步时自动从选集中剔除，Git 删除 Diff 引导合并智能体洗净脏记忆</text>
+</svg>

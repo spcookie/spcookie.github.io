@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="ma1">
+  <title id="ma1">多智能体安全隔离三支柱：权限单调收窄交集（父权限与请求权限求交集）、Git Worktree 物理写目录隔离、以及专职独立 Verifier 交叉验收</title>
+  <style>
+    text{font:15px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18px}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+  </style>
+  <defs>
+    <marker id="mm1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="130" y="18" width="360" height="68" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="310" y="45" class="h">父会话 (Coordinator · workspace-write)</text>
+  <text x="310" y="70" class="mono">intersect_effective_permission_profiles(authority, req)</text>
+
+  <g fill="none" stroke="#40636a" stroke-width="2" marker-end="url(#mm1)">
+    <path d="M210 86l-96 36"/>
+    <path d="M310 86v36"/>
+    <path d="M410 86l96 36"/>
+  </g>
+
+  <rect x="18" y="128" width="182" height="148" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="109" y="156" class="h">Explorer 调研员</text>
+  <text x="109" y="180" class="mono">权限交集 → read-only</text>
+  <text x="109" y="206" style="font-size:13.8px">共享主工作区并发检索</text>
+  <text x="109" y="228" style="font-size:13.8px">物理上零误改文件可能</text>
+  <text x="109" y="254" class="mono" style="fill:#245566">复用 parent_socket MCP</text>
+
+  <rect x="219" y="128" width="182" height="148" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="310" y="156" class="h" style="fill:#065f4e">Worker 实现者</text>
+  <text x="310" y="180" class="mono">独立 Git Worktree</text>
+  <text x="310" y="206" style="font-size:13.8px">各自拥有独立检出目录</text>
+  <text x="310" y="228" style="font-size:13.8px">按 .worktreeinclude 同步</text>
+  <text x="310" y="254" class="mono" style="fill:#046955">并行编译测试互不踩踏</text>
+
+  <rect x="420" y="128" width="182" height="148" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="511" y="156" class="h" style="fill:#8f3921">Verifier 复核官</text>
+  <text x="511" y="180" class="mono">干净上下文盲测</text>
+  <text x="511" y="206" style="font-size:13.8px">不继承实现者的侥幸假设</text>
+  <text x="511" y="228" style="font-size:13.8px">独立跑边界用例与截图</text>
+  <text x="511" y="254" class="mono" style="fill:#a34428">有权一票否决打回重修</text>
+
+  <rect x="18" y="294" width="584" height="46" rx="10" fill="#233f47"/>
+  <text x="310" y="322" style="fill:#fff;font-weight:600">铁律：子智能体有效权限 = 父会话权限 ∩ 角色请求权限（Fail-Closed，绝不允许借派生子会话越权提权）</text>
+</svg>

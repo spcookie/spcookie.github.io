@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 350" width="930" height="525" role="img" aria-labelledby="t2">
+  <title id="t2">阶段二：SQ/EQ 异步双队列模式通过 Submission Queue 与 Event Queue 将任意客户端与无头 Agent Session 彻底解耦</title>
+  <style>
+    text{font:17px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:20px}
+    .mono{font:600 15px ui-monospace,Menlo,Consolas,monospace}
+    .ok{fill:#046955;font-weight:600}
+  </style>
+  <defs>
+    <marker id="af" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+    <marker id="ab" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#3b6978"/>
+    </marker>
+  </defs>
+  <rect width="620" height="350" fill="#fbf8f0"/>
+
+  <rect x="20" y="34" width="152" height="226" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="96" y="66" class="h">交互前端</text>
+  <text x="96" y="94" style="font-size:15px">TUI / Exec / RPC</text>
+  <rect x="34" y="114" width="124" height="54" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="96" y="137" class="mono">submit(op)</text>
+  <text x="96" y="157" style="font-size:14px">非阻塞投递意图</text>
+  <rect x="34" y="184" width="124" height="54" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="96" y="207" class="mono">next_event()</text>
+  <text x="96" y="227" style="font-size:14px">流式消费状态</text>
+
+  <rect x="208" y="54" width="204" height="72" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="310" y="81" class="ok">SQ · 提交队列 (tx_sub)</text>
+  <text x="310" y="107" class="mono">Box&lt;Submission&gt; · Op</text>
+
+  <rect x="208" y="168" width="204" height="72" rx="10" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="310" y="195" style="fill:#245566;font-weight:650">EQ · 事件队列 (rx_event)</text>
+  <text x="310" y="221" class="mono">Event { id, EventMsg }</text>
+
+  <rect x="448" y="34" width="152" height="226" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="524" y="66" class="h">无头 Session</text>
+  <text x="524" y="94" class="mono">CodexThread</text>
+  <rect x="462" y="114" width="124" height="54" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="524" y="137" style="font-size:15px;font-weight:600">Turn 采样与工具</text>
+  <text x="524" y="157" class="mono">CancellationToken</text>
+  <rect x="462" y="184" width="124" height="54" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="524" y="207" style="font-size:15px;font-weight:600">挂起等待审批</text>
+  <text x="524" y="227" class="mono">oneshot / id 关联</text>
+
+  <path d="M172 90h30" fill="none" stroke="#096e60" stroke-width="2.5" marker-end="url(#af)"/>
+  <path d="M412 90h30" fill="none" stroke="#096e60" stroke-width="2.5" marker-end="url(#af)"/>
+  <path d="M448 204h-30" fill="none" stroke="#3b6978" stroke-width="2.5" marker-end="url(#ab)"/>
+  <path d="M208 204h-30" fill="none" stroke="#3b6978" stroke-width="2.5" marker-end="url(#ab)"/>
+
+  <rect x="20" y="280" width="580" height="50" rx="10" fill="#096e60"/>
+  <text x="310" y="311" style="fill:#fff;font-weight:600;font-size:17px">旁路通道：watch::Receiver&lt;AgentStatus&gt; 零拷贝观测实时存活状态，随时投递 Op::Interrupt</text>
+</svg>

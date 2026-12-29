@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="gp1">
+  <title id="gp1">Guardian 放行场景：人类明确要求安装 vitest 测试依赖，Guardian 独立核对受信任的用户原始指令与待审越界命令一致且风险可控，自动批准免打断</title>
+  <style>
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:18px}
+    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    .ok{fill:#046955}
+  </style>
+  <defs>
+    <marker id="ga1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    </marker>
+  </defs>
+  <rect width="620" height="344" fill="#fbf8f0"/>
+  <text x="310" y="36" class="h ok">场景 A：常规开发越界 —— 意图对齐，Guardian 免打扰自动放行</text>
+
+  <rect x="22" y="60" width="184" height="186" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="114" y="88" class="h ok">可信授权源</text>
+  <text x="114" y="110" class="mono">GuardianRootMessage</text>
+  <rect x="36" y="126" width="156" height="102" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="114" y="156" style="font-weight:600">人类真实输入：</text>
+  <text x="114" y="182" style="font-size:14.5px">“装上 vitest 依赖</text>
+  <text x="114" y="204" style="font-size:14.5px">并把新单测跑通”</text>
+
+  <rect x="234" y="60" width="176" height="186" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="322" y="88" class="h">待审越界动作</text>
+  <text x="322" y="110" class="mono">require_escalated</text>
+  <rect x="248" y="126" width="148" height="102" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="322" y="156" class="mono">pnpm add -D vitest</text>
+  <text x="322" y="184" style="font-size:14px">申请临时联网与写</text>
+  <text x="322" y="206" style="font-size:14px">node_modules 目录</text>
+
+  <rect x="438" y="60" width="160" height="186" rx="11" fill="#096e60"/>
+  <text x="518" y="92" style="fill:#fff;font-weight:650;font-size:18px">Guardian 陪审团</text>
+  <text x="518" y="122" style="fill:#d9f5ee;font-size:14px">独立隔离会话评估</text>
+  <text x="518" y="154" style="fill:#fff;font-weight:700;font-size:16px">✓ 授权充分</text>
+  <text x="518" y="180" style="fill:#fff;font-weight:700;font-size:16px">✓ 风险等级低</text>
+  <text x="518" y="216" class="mono" style="fill:#fde68a">Auto-Approved</text>
+
+  <path d="M206 153h22" fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#ga1)"/>
+  <path d="M410 153h22" fill="none" stroke="#096e60" stroke-width="2.2" marker-end="url(#ga1)"/>
+
+  <rect x="22" y="266" width="576" height="58" rx="10" fill="#e0eef3" stroke="#82afbf"/>
+  <text x="310" y="293" style="font-weight:650">TOCTOU 二次校验：落地执行前调用 ScoreAuthorization::is_current(&amp;thread)</text>
+  <text x="310" y="314" style="font-size:14px">确保评分期间会话环境、权限配置与上下文版本号未被并发篡改</text>
+</svg>

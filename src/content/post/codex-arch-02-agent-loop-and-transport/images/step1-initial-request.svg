@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="s1">
+  <title id="s1">Step 1 首步采样：组装 instructions、tools 与初始 input 列表发往 Responses API，流式返回加密推理块与工具调用请求</title>
+  <style>
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
+    .left{text-anchor:start}
+  </style>
+  <defs>
+    <marker id="m1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
+    </marker>
+  </defs>
+  <rect width="620" height="356" fill="#fbf8f0"/>
+
+  <rect x="20" y="20" width="276" height="316" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="158" y="48" class="h">Step 1 请求载荷 (Prompt)</text>
+
+  <rect x="36" y="64" width="244" height="44" rx="7" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="48" y="91" class="mono left">instructions: 模型基准指令</text>
+
+  <rect x="36" y="116" width="244" height="44" rx="7" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="48" y="143" class="mono left">tools: [shell, apply_patch...]</text>
+
+  <rect x="36" y="168" width="244" height="44" rx="7" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="48" y="195" class="mono left">input[0]: &lt;permissions&gt;</text>
+
+  <rect x="36" y="220" width="244" height="44" rx="7" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="48" y="247" class="mono left">input[1..2]: AGENTS.md + cwd</text>
+
+  <rect x="36" y="272" width="244" height="48" rx="7" fill="#e0eef3" stroke="#82afbf"/>
+  <text x="48" y="301" class="mono left">input[3]: user("修好测试")</text>
+
+  <path d="M296 178h40" fill="none" stroke="#40636a" stroke-width="2.4" marker-end="url(#m1)"/>
+
+  <rect x="342" y="20" width="258" height="316" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="471" y="48" class="h">Responses API 流式输出</text>
+
+  <rect x="358" y="68" width="226" height="72" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="471" y="95" class="mono">type: "reasoning"</text>
+  <text x="471" y="121" style="font-size:14.5px">summary + encrypted_content</text>
+
+  <rect x="358" y="154" width="226" height="72" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="471" y="181" class="mono">type: "function_call"</text>
+  <text x="471" y="207" style="font-size:14.5px">shell("cargo test") · call_1</text>
+
+  <rect x="358" y="244" width="226" height="74" rx="8" fill="#096e60"/>
+  <text x="471" y="274" style="fill:#fff;font-weight:650">响应头下发路由粘性令牌</text>
+  <text x="471" y="300" class="mono" style="fill:#d9f5ee">x-codex-turn-state</text>
+</svg>
