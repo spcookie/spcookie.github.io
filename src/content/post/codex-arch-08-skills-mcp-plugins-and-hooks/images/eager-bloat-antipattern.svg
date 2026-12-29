@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="pd1">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 364" width="1230" height="546" role="img" aria-labelledby="pd1">
   <title id="pd1">全量预加载反例：启动时把几十份团队 SOP 文档与上百个外部 MCP 工具 Schema 一次性塞入初始上下文，导致首轮耗尽数万 Token 且工具选择准确率骤降</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:20px}
+    .mono{font:600 15px ui-monospace,Menlo,Consolas,monospace}
     .err{fill:#a34428}
   </style>
-  <rect width="620" height="344" fill="#fbf8f0"/>
-  <text x="310" y="36" class="h err">反面设计：全量预加载（Eager Loading）—— 还没干活先烧掉 6 万 Token</text>
+  <rect width="820" height="364" fill="#fbf8f0"/>
+  <text x="410" y="40" class="h err">反面设计：全量预加载（Eager Loading）—— 还没干活先烧掉 6 万 Token</text>
 
-  <rect x="24" y="58" width="572" height="196" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="310" y="86" class="err" style="font-weight:650">首轮请求初始上下文（臃肿不堪，注意力严重稀释）</text>
+  <rect x="26" y="64" width="768" height="204" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="410" y="94" class="err" style="font-weight:650;font-size:17.5px">首轮请求初始上下文（臃肿不堪，注意力严重稀释）</text>
 
-  <rect x="40" y="104" width="168" height="130" rx="8" fill="#fff5f0" stroke="#c96442"/>
-  <text x="124" y="136" class="err" style="font-weight:650">120 个 MCP 工具</text>
-  <text x="124" y="162" class="mono err">~42,000 Tokens</text>
-  <text x="124" y="188" class="err" style="font-size:13.5px">含大量巨型嵌套 Schema</text>
-  <text x="124" y="210" class="err" style="font-size:13.5px">命名近似极易调错工具</text>
+  <rect x="46" y="114" width="228" height="134" rx="8" fill="#fff5f0" stroke="#c96442"/>
+  <text x="160" y="146" class="err" style="font-weight:650;font-size:17px">120 个外部 MCP 工具</text>
+  <text x="160" y="174" class="mono err">~42,000 Tokens</text>
+  <text x="160" y="202" class="err" style="font-size:14.5px">充斥巨型深层嵌套 Schema</text>
+  <text x="160" y="226" class="err" style="font-size:14.5px">名称相近极易调错工具</text>
 
-  <rect x="226" y="104" width="168" height="130" rx="8" fill="#fff5f0" stroke="#c96442"/>
-  <text x="310" y="136" class="err" style="font-weight:650">25 份团队 SOP 全文</text>
-  <text x="310" y="162" class="mono err">~24,000 Tokens</text>
-  <text x="310" y="188" class="err" style="font-size:13.5px">发版/排障/压测混作一团</text>
-  <text x="310" y="210" class="err" style="font-size:13.5px">本轮 95% 根本用不上</text>
+  <rect x="296" y="114" width="228" height="134" rx="8" fill="#fff5f0" stroke="#c96442"/>
+  <text x="410" y="146" class="err" style="font-weight:650;font-size:17px">25 份团队 SOP 全文</text>
+  <text x="410" y="174" class="mono err">~24,000 Tokens</text>
+  <text x="410" y="202" class="err" style="font-size:14.5px">发版/排障/压测混作一团</text>
+  <text x="410" y="226" class="err" style="font-size:14.5px">本轮任务 95% 根本用不上</text>
 
-  <rect x="412" y="104" width="168" height="130" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="496" y="148" style="font-weight:650">用户真实问题</text>
-  <text x="496" y="176" class="mono">仅 45 Tokens!</text>
-  <text x="496" y="204" style="font-size:13.5px">淹没在海量无关说明里</text>
+  <rect x="546" y="114" width="228" height="134" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="660" y="156" style="font-weight:650;font-size:17px">用户本轮真实问题</text>
+  <text x="660" y="186" class="mono">仅 45 Tokens！</text>
+  <text x="660" y="216" style="font-size:14.5px">彻底淹没在海量无关说明里</text>
 
-  <rect x="24" y="272" width="572" height="54" rx="10" fill="#a34428"/>
-  <text x="310" y="305" style="fill:#fff;font-weight:600">恶果：启动冷拉起十几个外部进程拖慢首响，任意一个 MCP 动态抖动即击穿整包缓存</text>
+  <rect x="26" y="286" width="768" height="58" rx="10" fill="#a34428"/>
+  <text x="410" y="321" style="fill:#fff;font-weight:650">双重恶果：冷启动拉起十几个外部进程拖垮首响，任意一个 MCP 动态抖动即击穿整包前缀缓存</text>
 </svg>

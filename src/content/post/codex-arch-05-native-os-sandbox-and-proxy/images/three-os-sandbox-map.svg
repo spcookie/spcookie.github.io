@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 364" width="930" height="546" role="img" aria-labelledby="os3">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 384" width="1230" height="576" role="img" aria-labelledby="os3">
   <title id="os3">统一 PermissionProfile 向三大操作系统内核沙箱的翻译映射：macOS Seatbelt SBPL、Linux bubblewrap 加 seccomp-bpf、Windows MXC</title>
   <style>
-    text{font:15px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19.5px}
+    .mono{font:600 14.2px ui-monospace,Menlo,Consolas,monospace}
   </style>
   <defs>
     <marker id="so" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
     </marker>
   </defs>
-  <rect width="620" height="364" fill="#fbf8f0"/>
+  <rect width="820" height="384" fill="#fbf8f0"/>
 
-  <rect x="64" y="18" width="492" height="72" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="310" y="46" class="h">统一权限契约：PermissionProfile + SandboxManager</text>
-  <text x="310" y="72" class="mono">config.toml [permissions.*] 递归表合并 ∩ requirements.toml 企业强制上限</text>
+  <rect x="66" y="20" width="688" height="78" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="410" y="50" class="h">统一权限契约：PermissionProfile + SandboxManager</text>
+  <text x="410" y="78" class="mono">config.toml [permissions.*] 递归表合并 ∩ requirements.toml 企业强制上限</text>
 
   <g fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#so)">
-    <path d="M160 90l-46 34"/>
-    <path d="M310 90v34"/>
-    <path d="M460 90l46 34"/>
+    <path d="M230 98l-80 36"/>
+    <path d="M410 98v36"/>
+    <path d="M590 98l80 36"/>
   </g>
 
-  <rect x="18" y="130" width="184" height="214" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="110" y="158" class="h">macOS</text>
-  <text x="110" y="182" class="mono">Seatbelt (SBPL)</text>
-  <rect x="30" y="198" width="160" height="130" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="110" y="224" class="mono">/usr/bin/sandbox-exec</text>
-  <text x="110" y="248" style="font-size:13.8px">(deny default) 默认全拒</text>
-  <text x="110" y="272" style="font-size:13.8px">-DWRITABLE_ROOT 注入</text>
-  <text x="110" y="296" style="font-size:13.8px">仅放行本地代理端口</text>
+  <rect x="20" y="140" width="248" height="222" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="144" y="170" class="h">macOS</text>
+  <text x="144" y="195" class="mono">Seatbelt (SBPL)</text>
+  <rect x="32" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="144" y="240" class="mono">/usr/bin/sandbox-exec</text>
+  <text x="144" y="266" style="font-size:13.8px">(deny default) 默认全拒</text>
+  <text x="144" y="292" style="font-size:13.8px">-DWRITABLE_ROOT 参数注入</text>
+  <text x="144" y="318" style="font-size:13.8px">仅放行本地代理监听端口</text>
 
-  <rect x="218" y="130" width="184" height="214" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="310" y="158" class="h" style="fill:#065f4e">Linux</text>
-  <text x="310" y="182" class="mono">bwrap + seccomp</text>
-  <rect x="230" y="198" width="160" height="130" rx="8" fill="#fffdf8" stroke="#6da997"/>
-  <text x="310" y="224" class="mono">codex-linux-sandbox</text>
-  <text x="310" y="248" style="font-size:13.8px">Mount/PID/IPC/Net 隔离</text>
-  <text x="310" y="272" style="font-size:13.8px">动态编译 BPF 滤系统调用</text>
-  <text x="310" y="296" style="font-size:13.8px">Unix FD 跨命名空间桥接</text>
+  <rect x="286" y="140" width="248" height="222" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="410" y="170" class="h" style="fill:#065f4e">Linux</text>
+  <text x="410" y="195" class="mono">bwrap + seccomp-bpf</text>
+  <rect x="298" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#6da997"/>
+  <text x="410" y="240" class="mono">codex-linux-sandbox</text>
+  <text x="410" y="266" style="font-size:13.8px">Mount/PID/IPC/Net 隔离</text>
+  <text x="410" y="292" style="font-size:13.8px">动态编译 BPF 滤系统调用</text>
+  <text x="410" y="318" style="font-size:13.8px">Unix FD 跨命名空间桥接</text>
 
-  <rect x="418" y="130" width="184" height="214" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="510" y="158" class="h" style="fill:#8f3921">Windows</text>
-  <text x="510" y="182" class="mono">MXC 原生隔离</text>
-  <rect x="430" y="198" width="160" height="130" rx="8" fill="#fffdf8" stroke="#d59b84"/>
-  <text x="510" y="224" class="mono">codex-mxc-sandbox</text>
-  <text x="510" y="248" style="font-size:13.8px">免管理员提权启动</text>
-  <text x="510" y="272" style="font-size:13.8px">零宿主机 ACL/防火墙残留</text>
-  <text x="510" y="296" style="font-size:13.8px">禁用剪贴板与输入注入</text>
+  <rect x="552" y="140" width="248" height="222" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="676" y="170" class="h" style="fill:#8f3921">Windows</text>
+  <text x="676" y="195" class="mono">MXC 原生进程隔离</text>
+  <rect x="564" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#d59b84"/>
+  <text x="676" y="240" class="mono">codex-mxc-sandbox</text>
+  <text x="676" y="266" style="font-size:13.8px">免管理员 UAC 提权启动</text>
+  <text x="676" y="292" style="font-size:13.8px">零宿主机 ACL/防火墙残留</text>
+  <text x="676" y="318" style="font-size:13.8px">禁用剪贴板与输入注入</text>
 </svg>

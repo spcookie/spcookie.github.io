@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 384" width="930" height="576" role="img" aria-labelledby="df">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 404" width="1230" height="606" role="img" aria-labelledby="df">
   <title id="df">Codex 四层审批与纵深防御漏斗：从 Shell AST 脱壳规范化、Starlark execpolicy 静态裁决、OS 沙箱试跑，到 Guardian AI 陪审团与人类 7 态兜底决策</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:17.5px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
-    .badge{fill:#fff;font-weight:700;font-size:14.5px}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:17px}
+    .mono{font:600 13.6px ui-monospace,Menlo,Consolas,monospace}
+    .badge{fill:#fff;font-weight:700;font-size:15px}
   </style>
   <defs>
     <marker id="fd" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
     </marker>
   </defs>
-  <rect width="620" height="384" fill="#fbf8f0"/>
+  <rect width="820" height="404" fill="#fbf8f0"/>
 
-  <rect x="30" y="16" width="560" height="68" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <rect x="44" y="30" width="110" height="40" rx="7" fill="#8c6d32"/>
-  <text x="99" y="55" class="badge">第 1 关：脱壳</text>
-  <text x="372" y="43" class="h">Shell 语法树拆解与命令规范化</text>
-  <text x="372" y="66" class="mono">拆解 bash -lc "cd x &amp;&amp; rm ..." 复合管道，提取全部真实子命令</text>
+  <rect x="20" y="18" width="780" height="72" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <rect x="36" y="34" width="128" height="40" rx="7" fill="#8c6d32"/>
+  <text x="100" y="59" class="badge">第 1 关：脱壳</text>
+  <text x="482" y="46" class="h">Shell 语法树拆解与命令规范化</text>
+  <text x="482" y="71" class="mono">拆解 bash -lc "cd x &amp;&amp; rm ..." 复合管道，提取全部真实子命令</text>
 
-  <path d="M310 84v14" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <path d="M410 90v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
 
-  <rect x="52" y="104" width="516" height="68" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <rect x="66" y="118" width="110" height="40" rx="7" fill="#3b6978"/>
-  <text x="121" y="143" class="badge">第 2 关：规则</text>
-  <text x="376" y="131" class="h">Starlark execpolicy 静态确定性裁决</text>
-  <text x="376" y="154" class="mono">最严优先：forbidden (秒拒) &gt; prompt (必审) &gt; allow (放行)</text>
+  <rect x="38" y="112" width="744" height="72" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <rect x="54" y="128" width="128" height="40" rx="7" fill="#3b6978"/>
+  <text x="118" y="153" class="badge">第 2 关：规则</text>
+  <text x="482" y="140" class="h">Starlark execpolicy 静态确定性裁决（含加载期内联单测）</text>
+  <text x="482" y="165" class="mono">最严优先聚合：forbidden (秒拒) &gt; prompt (必审) &gt; allow (放行)</text>
 
-  <path d="M310 172v14" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <path d="M410 184v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
 
-  <rect x="74" y="192" width="472" height="68" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <rect x="88" y="206" width="110" height="40" rx="7" fill="#096e60"/>
-  <text x="143" y="231" class="badge">第 3 关：沙箱</text>
-  <text x="374" y="219" class="h">OS 原生内核沙箱执行或检测越界诉求</text>
-  <text x="374" y="242" class="mono">界内操作零弹窗静默完成；越界请求或 SandboxDenial 转入第 4 关</text>
+  <rect x="56" y="206" width="708" height="72" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <rect x="72" y="222" width="128" height="40" rx="7" fill="#096e60"/>
+  <text x="136" y="247" class="badge">第 3 关：沙箱</text>
+  <text x="482" y="234" class="h">OS 原生内核沙箱执行或检测越界诉求</text>
+  <text x="482" y="259" style="font-size:14px">界内操作零弹窗静默完成；主动越界或触发 SandboxDenial 转入第 4 关</text>
 
-  <path d="M310 260v14" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <path d="M410 278v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
 
-  <rect x="96" y="280" width="428" height="86" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <rect x="110" y="298" width="116" height="50" rx="7" fill="#9c452b"/>
-  <text x="168" y="320" class="badge">第 4 关：陪审</text>
-  <text x="168" y="338" class="badge" style="font-size:12px;font-weight:500">AI + 人类兜底</text>
-  <text x="368" y="309" class="h" style="fill:#8f3921">Guardian 独立审查子会话 &amp; 人类 7 态审批</text>
-  <text x="368" y="333" style="font-size:14px">低风险且契合用户原意 → Guardian 自动放行保心流</text>
-  <text x="368" y="353" style="font-size:14px">高危或疑似注入 → 拦截告警 / 交人类拍板并可沉淀新规则</text>
+  <rect x="74" y="300" width="672" height="86" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <rect x="90" y="317" width="128" height="52" rx="7" fill="#9c452b"/>
+  <text x="154" y="340" class="badge">第 4 关：陪审</text>
+  <text x="154" y="359" class="badge" style="font-size:12.5px;font-weight:500">AI + 人类兜底</text>
+  <text x="482" y="328" class="h" style="fill:#8f3921">Guardian 独立审查子会话 &amp; 人类 7 态审批</text>
+  <text x="482" y="353" style="font-size:14.2px">低风险且契合人类原意 → Guardian 自动放行保心流</text>
+  <text x="482" y="374" style="font-size:14.2px">高危或疑似注入 → 阻断告警 / 交人类拍板并可沉淀新规则</text>
 </svg>

@@ -1,50 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 432" width="930" height="648" role="img" aria-labelledby="mb">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 456" width="1230" height="684" role="img" aria-labelledby="mb">
   <title id="mb">Codex CLI 全栈架构藏宝总图：完整串联多端宿主、App-Server 与 SQ/EQ 协议、Turn 循环与前缀缓存栈、工具与 V8 Code Mode、四层沙箱与 Guardian 防线、双存储与两阶段 Git 记忆、渐进扩展与多智能体留言板</title>
   <style>
-    text{font:14.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:700;font-size:16px}
-    .mono{font:600 12.8px ui-monospace,Menlo,Consolas,monospace}
-    .pill{fill:#fff;font-weight:700;font-size:13.5px}
+    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:700;font-size:16.8px}
+    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
   </style>
-  <rect width="620" height="432" fill="#fbf8f0"/>
+  <rect width="820" height="456" fill="#fbf8f0"/>
 
-  <rect x="18" y="14" width="584" height="54" rx="10" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="310" y="36" class="h">多端接入与统一控制面（第 01 / 09 篇）</text>
-  <text x="310" y="56" class="mono">codex-tui · codex-exec · IDE / Desktop ⇄ App-Server (JSON-RPC 2.0) ⇄ SQ / EQ 双队列</text>
+  <rect x="26" y="18" width="768" height="64" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="410" y="44" class="h">多端接入与统一控制面（第 01 / 09 篇）</text>
+  <text x="410" y="68" class="mono">codex-tui · codex-exec · IDE / Desktop ⇄ App-Server (JSON-RPC 2.0) ⇄ SQ / EQ 双队列</text>
 
-  <rect x="18" y="78" width="286" height="106" rx="10" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="161" y="102" class="h">执行循环与双模传输（第 02 篇）</text>
-  <text x="161" y="124" style="font-size:13.5px">Thread ⊃ Turn ⊃ Step · 采样边界 Steer</text>
-  <text x="161" y="146" class="mono">WebSocket 增量帧 + HTTP SSE 兜底</text>
-  <text x="161" y="168" style="font-size:13px">ZDR 密文推理复用 · x-codex-turn-state</text>
+  <rect x="26" y="96" width="372" height="110" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="212" y="124" class="h">执行循环与双模传输（第 02 篇）</text>
+  <text x="212" y="149" style="font-size:14.8px">Thread ⊃ Turn ⊃ Step · 采样边界 Steer</text>
+  <text x="212" y="173" class="mono">WebSocket 增量帧 + HTTP SSE 兜底</text>
+  <text x="212" y="195" style="font-size:14px">ZDR 密文推理复用 · x-codex-turn-state</text>
 
-  <rect x="316" y="78" width="286" height="106" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="459" y="102" class="h" style="fill:#065f4e">五层上下文与前缀缓存（第 03 篇）</text>
-  <text x="459" y="124" style="font-size:13.5px">System &gt; Tools &gt; 指令 &gt; Dev &gt; User</text>
-  <text x="459" y="146" class="mono">AGENTS.md 树状信任加载 (32KiB)</text>
-  <text x="459" y="168" style="font-size:13px">动态漂移一律追加尾部帧保 95% 缓存</text>
+  <rect x="422" y="96" width="372" height="110" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="608" y="124" class="h" style="fill:#065f4e">五层上下文与前缀缓存（第 03 篇）</text>
+  <text x="608" y="149" style="font-size:14.8px">System &gt; Tools &gt; 指令 &gt; Dev &gt; User</text>
+  <text x="608" y="173" class="mono">AGENTS.md 树状信任加载 (32 KiB)</text>
+  <text x="608" y="195" style="font-size:14px">状态漂移一律追加尾部帧保 95% 缓存</text>
 
-  <rect x="18" y="194" width="286" height="106" rx="10" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="161" y="218" class="h">行动工具与代码模式（第 04 篇）</text>
-  <text x="161" y="240" class="mono">RwLock&lt;()&gt; 读写批次并发门控</text>
-  <text x="161" y="262" style="font-size:13.5px">Unified Exec (自适应 PTY) · apply_patch</text>
-  <text x="161" y="284" style="font-size:13px">Freeform 语法 + V8 隔离沙箱 Code Mode</text>
+  <rect x="26" y="218" width="372" height="110" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="212" y="246" class="h">行动工具与代码模式（第 04 篇）</text>
+  <text x="212" y="271" class="mono">RwLock&lt;()&gt; 读写批次并发门控</text>
+  <text x="212" y="295" style="font-size:14.8px">Unified Exec (自适应 PTY) · apply_patch</text>
+  <text x="212" y="317" style="font-size:14px">Freeform 文法 + V8 隔离沙箱 Code Mode</text>
 
-  <rect x="316" y="194" width="286" height="106" rx="10" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="459" y="218" class="h" style="fill:#8f3921">四层纵深安全防线（第 05 / 06 篇）</text>
-  <text x="459" y="240" style="font-size:13.5px">Shell 脱壳 → Starlark execpolicy 自测规则</text>
-  <text x="459" y="262" class="mono">Seatbelt / bwrap+seccomp / MXC</text>
-  <text x="459" y="284" style="font-size:13px">防 DNS 泄密代理 · Guardian 证据隔离陪审</text>
+  <rect x="422" y="218" width="372" height="110" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="608" y="246" class="h" style="fill:#8f3921">四层纵深安全防线（第 05 / 06 篇）</text>
+  <text x="608" y="271" style="font-size:14.8px">Shell 脱壳 → Starlark execpolicy 自测规则</text>
+  <text x="608" y="295" class="mono">Seatbelt / bwrap+seccomp / MXC</text>
+  <text x="608" y="317" style="font-size:14px">先审后解 DNS 代理 · Guardian 证据隔离陪审</text>
 
-  <rect x="18" y="310" width="286" height="106" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="161" y="334" class="h" style="fill:#065f4e">状态、压缩与长期记忆（第 07 篇）</text>
-  <text x="161" y="356" class="mono">Rollout JSONL + SQLite State DB</text>
-  <text x="161" y="378" style="font-size:13.5px">加密 Compaction V2 + 近期保留预算</text>
-  <text x="161" y="400" style="font-size:13px">两阶段本地 .git 差分记忆合并与去污</text>
+  <rect x="26" y="340" width="372" height="98" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="212" y="366" class="h" style="fill:#065f4e">状态、压缩与长期记忆（第 07 篇）</text>
+  <text x="212" y="390" class="mono">Rollout JSONL + SQLite State DB</text>
+  <text x="212" y="412" style="font-size:14px">加密 Compaction V2 + 本地 .git 差分合并记忆</text>
 
-  <rect x="316" y="310" width="286" height="106" rx="10" fill="#233f47"/>
-  <text x="459" y="334" class="pill" style="font-size:15.5px">渐进扩展与多智能体军团（第 08 / 09 篇）</text>
-  <text x="459" y="356" style="fill:#cfe4e8;font-size:13.5px">Skills 按需展开 · 双向 MCP (8KB/64KB 预算)</text>
-  <text x="459" y="378" style="fill:#cfe4e8;font-size:13.5px">PreToolUse/Stop 确定性 Hooks · Plugins</text>
-  <text x="459" y="400" style="fill:#fde68a;font-size:13px">AgentGraph 权限交集 · 留言板 · Git Worktree</text>
+  <rect x="422" y="340" width="372" height="98" rx="11" fill="#233f47"/>
+  <text x="608" y="366" class="h" style="fill:#fff">渐进扩展与多智能体军团（第 08 / 09 篇）</text>
+  <text x="608" y="390" style="fill:#cfe4e8;font-size:14.2px">Skills 按需披露 · 双向 MCP · Pre/Stop Hooks</text>
+  <text x="608" y="412" style="fill:#fde68a;font-size:14px">AgentGraph 权限求交 · 共享留言板 · Worktree</text>
 </svg>

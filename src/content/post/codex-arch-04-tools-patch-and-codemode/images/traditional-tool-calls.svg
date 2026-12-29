@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 348" width="930" height="522" role="img" aria-labelledby="tc1">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 374" width="1230" height="561" role="img" aria-labelledby="tc1">
   <title id="tc1">传统逐轮 Function Calling：查 5 个接口或文件需经历 5 次模型采样往返，中间原始大数据全部永久挤占主对话上下文</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18.5px}
-    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:20px}
+    .mono{font:600 14.8px ui-monospace,Menlo,Consolas,monospace}
     .err{fill:#a34428}
   </style>
   <defs>
@@ -11,38 +11,38 @@
       <path d="M0 0L7 3.5 0 7Z" fill="#a34428"/>
     </marker>
   </defs>
-  <rect width="620" height="348" fill="#fbf8f0"/>
-  <text x="310" y="36" class="h err">传统逐轮 Tool Call：N 步串行采样 + 中间原始载荷撑爆上下文</text>
+  <rect width="820" height="374" fill="#fbf8f0"/>
+  <text x="410" y="38" class="h err">传统逐轮 Tool Call：N 步串行采样往返 + 中间原始载荷撑爆上下文</text>
 
-  <rect x="24" y="60" width="160" height="190" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="104" y="92" class="h">主模型采样</text>
-  <text x="104" y="122" style="font-size:14.5px">Step 1: 调列表工具</text>
-  <text x="104" y="150" style="font-size:14.5px">Step 2: 过滤调详情 A</text>
-  <text x="104" y="178" style="font-size:14.5px">Step 3: 再调详情 B</text>
-  <text x="104" y="206" style="font-size:14.5px">Step 4..6: 汇总比较</text>
-  <text x="104" y="234" class="mono err">6 次全量 Prefill</text>
+  <rect x="26" y="64" width="222" height="202" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="137" y="96" class="h">主模型反复采样</text>
+  <text x="137" y="128" style="font-size:15px">Step 1: 调列表查询工具</text>
+  <text x="137" y="156" style="font-size:15px">Step 2: 过滤后查详情 A</text>
+  <text x="137" y="184" style="font-size:15px">Step 3: 再查详情 B...</text>
+  <text x="137" y="214" style="font-size:15px">Step 4..6: 汇总做比较</text>
+  <text x="137" y="246" class="mono err">累计 6 次全量 Prefill</text>
 
-  <rect x="244" y="60" width="152" height="190" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="320" y="92" class="h err">主上下文膨胀</text>
-  <text x="320" y="126" class="mono err">+ 40KB 原始 JSON</text>
-  <text x="320" y="156" class="mono err">+ 35KB 详情日志</text>
-  <text x="320" y="186" class="mono err">+ 双重转义参数</text>
-  <text x="320" y="222" class="err" style="font-size:14px">永久驻留后续每轮历史</text>
+  <rect x="292" y="64" width="224" height="202" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="404" y="96" class="h err" style="font-size:18.5px">主对话上下文膨胀</text>
+  <text x="404" y="132" class="mono err">+ 40 KB 原始列表 JSON</text>
+  <text x="404" y="164" class="mono err">+ 35 KB 冗长详情日志</text>
+  <text x="404" y="196" class="mono err">+ 双重转义代码字符串</text>
+  <text x="404" y="236" class="err" style="font-size:14.2px;font-weight:600">永久驻留后续每一轮历史！</text>
 
-  <rect x="456" y="60" width="140" height="190" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="526" y="92" class="h">外部工具 / MCP</text>
-  <text x="526" y="136" class="mono">list_items()</text>
-  <text x="526" y="172" class="mono">get_detail(a)</text>
-  <text x="526" y="208" class="mono">get_detail(b)</text>
+  <rect x="560" y="64" width="234" height="202" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="677" y="96" class="h" style="font-size:18.5px">外部工具 / MCP 服务</text>
+  <text x="677" y="140" class="mono">list_items()</text>
+  <text x="677" y="180" class="mono">get_detail(id_a)</text>
+  <text x="677" y="220" class="mono">get_detail(id_b)</text>
 
-  <g fill="none" stroke="#a34428" stroke-width="2" marker-end="url(#at1)">
-    <path d="M184 126h54"/>
-    <path d="M396 126h54"/>
-    <path d="M456 184h-54"/>
-    <path d="M244 184h-54"/>
+  <g fill="none" stroke="#a34428" stroke-width="2.2" marker-end="url(#at1)">
+    <path d="M248 134h38"/>
+    <path d="M516 134h38"/>
+    <path d="M560 196h-38"/>
+    <path d="M292 196h-38"/>
   </g>
 
-  <rect x="24" y="268" width="572" height="60" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="310" y="295" class="err" style="font-weight:650">瓶颈：简单的数据循环过滤也要每次绕回云端大模型，既慢又加速触发 Compaction</text>
-  <text x="310" y="317" class="err" style="font-size:14px">且在 JSON 字符串里拼接多行脚本极易出现引号/换行转义语法错误</text>
+  <rect x="26" y="284" width="768" height="70" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="410" y="314" class="err" style="font-weight:650">核心瓶颈：简单的数据循环过滤也要每次绕回云端大模型，既拖慢延迟又加速耗尽窗口</text>
+  <text x="410" y="340" class="err" style="font-size:14.5px">同时在 JSON 字符串参数里嵌套多行脚本极易引发引号与换行转义错误</text>
 </svg>

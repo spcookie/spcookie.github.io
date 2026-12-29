@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 356" width="930" height="534" role="img" aria-labelledby="cp1">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 376" width="1230" height="564" role="img" aria-labelledby="cp1">
   <title id="cp1">会话内加密上下文压缩（compact_remote_v2）：当运行 Token 逼近窗口阈值时，将冗长历史提炼为含 encrypted_content 的 compaction 节点并精确保留近期工具与多媒体预算</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19.5px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
   </style>
   <defs>
     <marker id="mc" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
     </marker>
   </defs>
-  <rect width="620" height="356" fill="#fbf8f0"/>
+  <rect width="820" height="376" fill="#fbf8f0"/>
 
-  <rect x="20" y="20" width="256" height="316" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="148" y="48" class="h" style="fill:#8f3921">压缩前：逼近窗口红线</text>
+  <rect x="20" y="22" width="332" height="332" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="186" y="54" class="h" style="fill:#8f3921">压缩前：逼近上下文窗口红线</text>
 
-  <rect x="36" y="66" width="224" height="46" rx="7" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="148" y="94" class="mono">固定头部 (Tools + 指令)</text>
+  <rect x="38" y="72" width="296" height="48" rx="7" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="186" y="102" class="mono">固定头部 (Tools + 基准指令)</text>
 
-  <rect x="36" y="122" width="224" height="136" rx="7" fill="#fff5f0" stroke="#c96442"/>
-  <text x="148" y="164" style="font-weight:650;fill:#a34428">前 140 步陈旧轨迹</text>
-  <text x="148" y="190" style="font-size:14px;fill:#a34428">几十份已读文件全文</text>
-  <text x="148" y="214" style="font-size:14px;fill:#a34428">数千行过时编译报错日志</text>
-  <text x="148" y="240" class="mono" style="fill:#a34428">~175,000 Tokens</text>
+  <rect x="38" y="132" width="296" height="146" rx="7" fill="#fff5f0" stroke="#c96442"/>
+  <text x="186" y="168" style="font-weight:650;fill:#a34428">前 140 步陈旧执行轨迹</text>
+  <text x="186" y="196" style="font-size:14.8px;fill:#a34428">几十份已读过的源文件全文</text>
+  <text x="186" y="222" style="font-size:14.8px;fill:#a34428">数千行已过时的编译报错日志</text>
+  <text x="186" y="254" class="mono" style="fill:#a34428">累计 ~175,000 Tokens</text>
 
-  <rect x="36" y="268" width="224" height="50" rx="7" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="148" y="298" style="font-weight:600">最近几步活跃操作</text>
+  <rect x="38" y="290" width="296" height="48" rx="7" fill="#e0eef3" stroke="#82afbf"/>
+  <text x="186" y="320" style="font-weight:600">最近几步活跃推理与工具</text>
 
-  <path d="M276 178h62" fill="none" stroke="#096e60" stroke-width="2.6" marker-end="url(#mc)"/>
-  <text x="307" y="162" class="mono" style="fill:#046955;font-size:12.5px">/responses/</text>
-  <text x="307" y="198" class="mono" style="fill:#046955;font-size:12.5px">compact</text>
+  <path d="M352 188h108" fill="none" stroke="#096e60" stroke-width="2.6" marker-end="url(#mc)"/>
+  <text x="410" y="170" class="mono" style="fill:#046955;font-size:13px">/responses/</text>
+  <text x="410" y="210" class="mono" style="fill:#046955;font-size:13px">compact</text>
 
-  <rect x="344" y="20" width="256" height="316" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="472" y="48" class="h" style="fill:#065f4e">压缩后：轻装延续推理</text>
+  <rect x="468" y="22" width="332" height="332" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="634" y="54" class="h" style="fill:#065f4e">压缩后：轻装延续深层推理</text>
 
-  <rect x="360" y="66" width="224" height="46" rx="7" fill="#fffdf8" stroke="#6da997"/>
-  <text x="472" y="94" class="mono">固定头部 (Tools + 指令)</text>
+  <rect x="486" y="72" width="296" height="48" rx="7" fill="#fffdf8" stroke="#6da997"/>
+  <text x="634" y="102" class="mono">固定头部 (Tools + 基准指令)</text>
 
-  <rect x="360" y="122" width="224" height="84" rx="7" fill="#096e60"/>
-  <text x="472" y="150" class="mono" style="fill:#fff">type: "compaction"</text>
-  <text x="472" y="174" style="fill:#d9f5ee;font-size:13.8px">encrypted_content 潜层语义</text>
-  <text x="472" y="195" style="fill:#fde68a;font-size:13px">+ 结构化可读摘要</text>
+  <rect x="486" y="132" width="296" height="88" rx="7" fill="#096e60"/>
+  <text x="634" y="160" class="mono" style="fill:#fff">type: "compaction"</text>
+  <text x="634" y="186" style="fill:#d9f5ee;font-size:14.5px">encrypted_content 潜层隐状态</text>
+  <text x="634" y="208" style="fill:#fde68a;font-size:13.8px">+ 结构化可读历史摘要</text>
 
-  <rect x="360" y="216" width="224" height="54" rx="7" fill="#fffdf8" stroke="#6da997"/>
-  <text x="472" y="240" style="font-weight:600;font-size:14.5px">预算内保留项 (Retained)</text>
-  <text x="472" y="260" style="font-size:13px">近期关键工具输出 · 图片预算 · 在途信箱</text>
+  <rect x="486" y="230" width="296" height="58" rx="7" fill="#fffdf8" stroke="#6da997"/>
+  <text x="634" y="255" style="font-weight:650;font-size:15px">保留预算区 (Retained Budgets)</text>
+  <text x="634" y="277" style="font-size:13.8px">近期关键工具输出 · 图片预算 · 在途信箱</text>
 
-  <rect x="360" y="280" width="224" height="38" rx="7" fill="#f4ead0" stroke="#cfb474"/>
-  <text x="472" y="304" class="mono">WorldState 最新环境快照</text>
+  <rect x="486" y="298" width="296" height="40" rx="7" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="634" y="324" class="mono">WorldState 最新环境快照</text>
 </svg>

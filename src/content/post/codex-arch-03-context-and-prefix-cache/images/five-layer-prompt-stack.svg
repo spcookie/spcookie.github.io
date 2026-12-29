@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 382" width="930" height="573" role="img" aria-labelledby="p5">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 416" width="1230" height="624" role="img" aria-labelledby="p5">
   <title id="p5">Codex 初始请求的五层上下文解剖图：按权重从高到低依次排列服务端 system、确定性排序 tools、模型基准 instructions、developer 权限层与 user 聚合上下文碎片</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .tag{font-weight:700;font-size:15px;fill:#fff;text-anchor:middle}
-    .h{font-weight:650;font-size:16.5px}
-    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace;fill:#355661}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .tag{font-weight:700;font-size:15.8px;fill:#fff;text-anchor:middle}
+    .sub{font-weight:500;font-size:13.2px;fill:#fff;text-anchor:middle}
+    .h{font-weight:650;font-size:16.8px}
+    .mono{font:600 13.4px ui-monospace,Menlo,Consolas,monospace;fill:#355661}
   </style>
-  <rect width="620" height="382" fill="#fbf8f0"/>
+  <rect width="820" height="416" fill="#fbf8f0"/>
 
-  <rect x="20" y="16" width="114" height="54" rx="9" fill="#233f47"/>
-  <text x="77" y="40" class="tag">1. System</text>
-  <text x="77" y="59" class="tag" style="font-size:12.5px;font-weight:500">服务端托管</text>
-  <rect x="144" y="16" width="456" height="54" rx="9" fill="#eef2f0" stroke="#9eb3ae"/>
-  <text x="160" y="39" class="h">平台顶层安全边界与角色优先级契约</text>
-  <text x="160" y="59" class="mono">由 Responses API 服务端固定置顶注入</text>
+  <rect x="24" y="18" width="164" height="62" rx="10" fill="#233f47"/>
+  <text x="106" y="45" class="tag">1. System</text>
+  <text x="106" y="66" class="sub">服务端顶层托管</text>
+  <rect x="200" y="18" width="596" height="62" rx="10" fill="#eef2f0" stroke="#9eb3ae"/>
+  <text x="218" y="44" class="h">平台顶层安全边界与角色优先级契约</text>
+  <text x="218" y="67" class="mono">由 Responses API 服务端固定置顶注入</text>
 
-  <rect x="20" y="80" width="114" height="58" rx="9" fill="#096e60"/>
-  <text x="77" y="106" class="tag">2. Tools</text>
-  <text x="77" y="125" class="tag" style="font-size:12.5px;font-weight:500">严格稳定序</text>
-  <rect x="144" y="80" width="456" height="58" rx="9" fill="#e4f2ec" stroke="#6da997"/>
-  <text x="160" y="104" class="h">内置工具 + Freeform 语法工具 + 命名空间 MCP 工具</text>
-  <text x="160" y="126" class="mono">shell · apply_patch · exec(CodeMode) · mcp__srv__fn</text>
+  <rect x="24" y="92" width="164" height="64" rx="10" fill="#096e60"/>
+  <text x="106" y="120" class="tag">2. Tools</text>
+  <text x="106" y="141" class="sub">确定性字典排序</text>
+  <rect x="200" y="92" width="596" height="64" rx="10" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="218" y="119" class="h">内置工具 + Freeform 文法工具 + 命名空间 MCP 工具</text>
+  <text x="218" y="143" class="mono">shell · apply_patch · exec (Code Mode) · mcp__srv__fn</text>
 
-  <rect x="20" y="148" width="114" height="58" rx="9" fill="#3b6978"/>
-  <text x="77" y="174" class="tag">3. Instructions</text>
-  <text x="77" y="193" class="tag" style="font-size:12.5px;font-weight:500">模型专属提示</text>
-  <rect x="144" y="148" width="456" height="58" rx="9" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="160" y="172" class="h">随模型家族绑定的 Base Instructions（或自定义覆盖）</text>
-  <text x="160" y="194" class="mono">base_instructions.rs / model_instructions_file</text>
+  <rect x="24" y="168" width="164" height="64" rx="10" fill="#3b6978"/>
+  <text x="106" y="196" class="tag">3. Instructions</text>
+  <text x="106" y="217" class="sub">模型专属基准提示</text>
+  <rect x="200" y="168" width="596" height="64" rx="10" fill="#e0eef3" stroke="#82afbf"/>
+  <text x="218" y="195" class="h">随模型家族绑定的 Base Instructions（支持配置覆盖）</text>
+  <text x="218" y="219" class="mono">base_instructions.rs / model_instructions_file</text>
 
-  <rect x="20" y="216" width="114" height="64" rx="9" fill="#8c6d32"/>
-  <text x="77" y="244" class="tag">4. Developer</text>
-  <text x="77" y="263" class="tag" style="font-size:12.5px;font-weight:500">沙箱与治理</text>
-  <rect x="144" y="216" width="456" height="64" rx="9" fill="#f4ead0" stroke="#cfb474"/>
-  <text x="160" y="241" class="h">当前沙箱读写/网络边界声明 + 用户配置级开发者指令</text>
-  <text x="160" y="265" class="mono">&lt;permissions instructions&gt; + developer_instructions</text>
+  <rect x="24" y="244" width="164" height="68" rx="10" fill="#8c6d32"/>
+  <text x="106" y="274" class="tag">4. Developer</text>
+  <text x="106" y="295" class="sub">沙箱边界与治理</text>
+  <rect x="200" y="244" width="596" height="68" rx="10" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="218" y="272" class="h">当前沙箱读写/网络权限说明 + 用户本机开发者级指令</text>
+  <text x="218" y="297" class="mono">&lt;permissions instructions&gt; + developer_instructions</text>
 
-  <rect x="20" y="290" width="114" height="76" rx="9" fill="#9c452b"/>
-  <text x="77" y="322" class="tag">5. User 栈</text>
-  <text x="77" y="343" class="tag" style="font-size:12.5px;font-weight:500">结构化碎片</text>
-  <rect x="144" y="290" width="456" height="76" rx="9" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="160" y="315" class="h">分层 AGENTS.md + Skills 目录 + 环境快照 + 真实用户消息</text>
-  <text x="160" y="338" class="mono">ContextualUserFragment: user_instructions → &lt;environment_context&gt;</text>
-  <text x="160" y="357" class="mono">→ 长期记忆摘要 (memory.rs) → 用户本轮真实输入文本/图片</text>
+  <rect x="24" y="324" width="164" height="74" rx="10" fill="#9c452b"/>
+  <text x="106" y="357" class="tag">5. User 栈</text>
+  <text x="106" y="379" class="sub">结构化归因碎片</text>
+  <rect x="200" y="324" width="596" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="218" y="352" class="h">分层 AGENTS.md + Skills 摘要目录 + 环境快照 + 用户真实输入</text>
+  <text x="218" y="379" class="mono" style="font-size:12.6px">ContextualUserFragment: AGENTS.md → &lt;environment_context&gt; → 用户输入</text>
 </svg>

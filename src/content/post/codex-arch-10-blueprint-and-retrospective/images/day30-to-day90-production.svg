@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="rd2">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 368" width="1230" height="552" role="img" aria-labelledby="rd2">
   <title id="rd2">自研 Agent 演进第二阶段（Day 30 至 Day 90）：在不改动微内核契约的前提下，向外叠加 OS 沙箱与规则审批、窗口压缩与 Git 记忆、渐进式扩展与 JSON-RPC 控制面</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19.5px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
   </style>
   <defs>
     <marker id="mr2" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
     </marker>
   </defs>
-  <rect width="620" height="344" fill="#fbf8f0"/>
-  <text x="310" y="36" class="h" style="fill:#245566">阶段二（Day 30 → Day 90）：零内核重构，逐层插入生产级护甲与军团协同</text>
+  <rect width="820" height="368" fill="#fbf8f0"/>
+  <text x="410" y="40" class="h" style="fill:#245566;font-size:18px">阶段二（Day 30 → Day 90）：零微内核重构，逐层挂载生产级护甲与协同控制面</text>
 
-  <rect x="24" y="62" width="266" height="196" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="157" y="92" class="h">Day 30：安全防线与长时续航</text>
-  <rect x="40" y="108" width="234" height="60" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="157" y="133" style="font-weight:600">ToolOrchestrator 安全管线</text>
-  <text x="157" y="155" style="font-size:13.5px">OS 沙箱 + 代理 + 自测规则 + Stop Hook</text>
-  <rect x="40" y="180" width="234" height="60" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="157" y="205" style="font-weight:600">保留预算压缩 + Git 记忆合并</text>
-  <text x="157" y="227" style="font-size:13.5px">突破单次窗口限制 · 跨会话沉淀经验</text>
+  <rect x="20" y="66" width="362" height="208" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="201" y="98" class="h" style="font-size:18.5px">Day 30：纵深安全与长时续航</text>
+  <rect x="34" y="116" width="334" height="64" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="201" y="142" style="font-weight:650">ToolOrchestrator 统一安全管线</text>
+  <text x="201" y="166" style="font-size:13.8px">OS 沙箱 + 域名代理 + 自测规则 + Stop Hook</text>
+  <rect x="34" y="192" width="334" height="64" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="201" y="218" style="font-weight:650">保留预算压缩 + Git 差分长期记忆</text>
+  <text x="201" y="242" style="font-size:13.8px">突破单次窗口天花板 · 跨会话沉淀与去污</text>
 
-  <path d="M290 160h34" fill="none" stroke="#096e60" stroke-width="2.4" marker-end="url(#mr2)"/>
+  <path d="M382 170h48" fill="none" stroke="#096e60" stroke-width="2.5" marker-end="url(#mr2)"/>
 
-  <rect x="330" y="62" width="266" height="196" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="463" y="92" class="h" style="fill:#8f3921">Day 90：开放生态与全平台军团</text>
-  <rect x="346" y="108" width="234" height="60" rx="8" fill="#fffdf8" stroke="#d59b84"/>
-  <text x="463" y="133" style="font-weight:600">Skills 渐进披露 + V8 Code Mode</text>
-  <text x="463" y="155" style="font-size:13.5px">按需挂载 SOP · 治理百级 MCP 工具膨胀</text>
-  <rect x="346" y="180" width="234" height="60" rx="8" fill="#fffdf8" stroke="#d59b84"/>
-  <text x="463" y="205" style="font-weight:600">留言板多智能体 + JSON-RPC 服务</text>
-  <text x="463" y="227" style="font-size:13.5px">权限交集 + Worktree + 断线热重连</text>
+  <rect x="438" y="66" width="362" height="208" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="619" y="98" class="h" style="fill:#8f3921;font-size:18.5px">Day 90：开放生态与全平台军团</text>
+  <rect x="452" y="116" width="334" height="64" rx="8" fill="#fffdf8" stroke="#d59b84"/>
+  <text x="619" y="142" style="font-weight:650">Skills 渐进披露 + V8 Code Mode</text>
+  <text x="619" y="166" style="font-size:13.8px">按需挂载 SOP · 治理百级 MCP 工具膨胀</text>
+  <rect x="452" y="192" width="334" height="64" rx="8" fill="#fffdf8" stroke="#d59b84"/>
+  <text x="619" y="218" style="font-weight:650">留言板多智能体 + JSON-RPC 控制面</text>
+  <text x="619" y="242" style="font-size:13.8px">权限求交集 + Worktree + 断线热重连</text>
 
-  <rect x="24" y="276" width="572" height="50" rx="10" fill="#096e60"/>
-  <text x="310" y="307" style="fill:#fff;font-weight:600">水到渠成：因为 Day 1 就切断了 UI 耦合与直接 FS 调用，扩展到 IDE、云端和多智能体无需伤筋动骨</text>
+  <rect x="20" y="292" width="780" height="56" rx="10" fill="#096e60"/>
+  <text x="410" y="326" style="fill:#fff;font-weight:650;font-size:14.5px">水到渠成：因为 Day 1 就切断了 UI 耦合与直接磁盘调用，扩展到 IDE、云端与多智能体无需伤筋动骨</text>
 </svg>

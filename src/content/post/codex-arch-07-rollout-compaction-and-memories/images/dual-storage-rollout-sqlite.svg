@@ -1,42 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="ds">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 368" width="1230" height="552" role="img" aria-labelledby="ds">
   <title id="ds">Codex 双存储状态架构：左侧 Append-only Rollout JSONL 事件账本负责崩溃精确重建与分叉，右侧 SQLite State DB 负责元数据检索与后台记忆任务租约锁</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .h{font-weight:650;font-size:18px;text-anchor:middle}
-    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .h{font-weight:650;font-size:20px;text-anchor:middle}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
   </style>
-  <rect width="620" height="344" fill="#fbf8f0"/>
+  <rect width="820" height="368" fill="#fbf8f0"/>
 
-  <rect x="20" y="18" width="280" height="252" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="160" y="48" class="h">Rollout 事件账本 (JSONL)</text>
+  <rect x="26" y="20" width="370" height="266" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="211" y="52" class="h">Rollout 事件账本 (JSONL)</text>
 
-  <rect x="36" y="66" width="248" height="56" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="48" y="90" style="font-weight:650">只追加不可变日志 (Append-only)</text>
-  <text x="48" y="111" class="mono">sessions/YYYY/MM/DD/*.jsonl</text>
+  <rect x="46" y="70" width="330" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="64" y="96" style="font-weight:650">只追加不可变日志 (Append-only)</text>
+  <text x="64" y="119" class="mono">sessions/YYYY/MM/DD/*.jsonl</text>
 
-  <rect x="36" y="132" width="248" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="48" y="156" style="font-weight:650">记录全量因果帧</text>
-  <text x="48" y="179" style="font-size:13.8px">模型项 · 工具结果 · 压缩锚点 · 世界状态</text>
+  <rect x="46" y="142" width="330" height="60" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="64" y="168" style="font-weight:650">流式记录全量因果帧</text>
+  <text x="64" y="191" style="font-size:14.5px">模型输出 · 工具结果 · 压缩锚点 · 世界状态</text>
 
-  <rect x="36" y="202" width="248" height="52" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="48" y="225" style="font-weight:650">支撑 resume 与零拷贝 fork</text>
-  <text x="48" y="245" class="mono">rollout_reconstruction.rs</text>
+  <rect x="46" y="214" width="330" height="56" rx="8" fill="#fffdf8" stroke="#cfb474"/>
+  <text x="64" y="239" style="font-weight:650">支撑崩溃恢复 resume 与零拷贝 fork</text>
+  <text x="64" y="260" class="mono">rollout_reconstruction.rs</text>
 
-  <rect x="320" y="18" width="280" height="252" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="460" y="48" class="h">State DB 协调索引 (SQLite)</text>
+  <rect x="424" y="20" width="370" height="266" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="609" y="52" class="h">State DB 协调索引 (SQLite)</text>
 
-  <rect x="336" y="66" width="248" height="56" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="348" y="90" style="font-weight:650">毫秒级会话列表与状态查询</text>
-  <text x="348" y="111" style="font-size:13.8px">自动生成标题 · 累计 Token · 目录索引</text>
+  <rect x="444" y="70" width="330" height="60" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="462" y="96" style="font-weight:650">毫秒级会话列表与状态检索</text>
+  <text x="462" y="119" style="font-size:14.5px">自动会话标题 · 累计 Token · 工作目录索引</text>
 
-  <rect x="336" y="132" width="248" height="60" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="348" y="156" style="font-weight:650">分布式/多进程任务租约锁</text>
-  <text x="348" y="179" style="font-size:13.8px">Phase 1 抢占队列 · Phase 2 全局心跳锁</text>
+  <rect x="444" y="142" width="330" height="60" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="462" y="168" style="font-weight:650">多进程后台任务租约锁 (Job Lease)</text>
+  <text x="462" y="191" style="font-size:14.5px">Phase 1 并发抢占 · Phase 2 全局单写者锁</text>
 
-  <rect x="336" y="202" width="248" height="52" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="348" y="225" style="font-weight:650">记忆生命周期治理</text>
-  <text x="348" y="245" class="mono">usage_count · polluted 污染标记</text>
+  <rect x="444" y="214" width="330" height="56" rx="8" fill="#fffdf8" stroke="#82afbf"/>
+  <text x="462" y="239" style="font-weight:650">长期记忆生命周期治理</text>
+  <text x="462" y="260" class="mono">usage_count · polluted 污染标记</text>
 
-  <rect x="20" y="286" width="580" height="42" rx="9" fill="#e4f2ec" stroke="#6da997"/>
-  <text x="310" y="313" style="text-anchor:middle;font-weight:600;fill:#046955">职责分离：JSONL 保全顺序流式落盘零锁争用，SQLite 承担结构化查询与并发后台作业协调</text>
+  <rect x="26" y="302" width="768" height="48" rx="10" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="410" y="332" style="text-anchor:middle;font-weight:650;fill:#046955">职责分离：JSONL 保全顺序流式落盘零锁竞争，SQLite 承担结构化查询与并发后台任务协调</text>
 </svg>

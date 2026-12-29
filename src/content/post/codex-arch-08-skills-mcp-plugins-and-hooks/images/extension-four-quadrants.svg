@@ -1,37 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 370" width="930" height="555" role="img" aria-labelledby="eq4">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 388" width="1230" height="582" role="img" aria-labelledby="eq4">
   <title id="eq4">Codex 扩展生态五大构件职责矩阵：Skills 按需指导怎么做、双向 MCP 连接外部工具与对外赋能、Hooks 确定性拦截生命周期切点、Plugins 签名打包统一分发</title>
   <style>
-    text{font:15px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .h{font-weight:650;font-size:17.5px;text-anchor:middle}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .h{font-weight:650;font-size:19.5px;text-anchor:middle}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
   </style>
-  <rect width="620" height="370" fill="#fbf8f0"/>
+  <rect width="820" height="388" fill="#fbf8f0"/>
 
-  <rect x="20" y="18" width="280" height="126" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="160" y="46" class="h">Skills（渐进式流程手册）</text>
-  <text x="38" y="74" style="font-weight:600">解决：多步骤 SOP 总被漏步骤</text>
-  <text x="38" y="98" style="font-size:13.8px">载体：SKILL.md + 配套脚本/模板</text>
-  <text x="38" y="122" class="mono">codex-skills · 显式 $ 或隐式触发</text>
+  <rect x="26" y="20" width="370" height="132" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="211" y="50" class="h">Skills（渐进式流程手册）</text>
+  <text x="50" y="80" style="font-weight:650">解决痛点：多步骤复杂 SOP 总被漏步骤</text>
+  <text x="50" y="106" style="font-size:14.8px">载体形态：SKILL.md + 配套验收脚本/模板</text>
+  <text x="50" y="132" class="mono">codex-skills · 显式 $ 或隐式匹配唤醒</text>
 
-  <rect x="320" y="18" width="280" height="126" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="460" y="46" class="h">MCP（双向标准工具总线）</text>
-  <text x="338" y="74" style="font-weight:600">解决：读写外部工单/监控/数据库</text>
-  <text x="338" y="98" style="font-size:13.8px">Client 调外部服务 ｜ Server 对外暴露</text>
-  <text x="338" y="122" class="mono">codex-mcp · OAuth &amp; Elicitation</text>
+  <rect x="424" y="20" width="370" height="132" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
+  <text x="609" y="50" class="h">MCP（双向标准工具总线）</text>
+  <text x="448" y="80" style="font-weight:650">解决痛点：读写外部工单、监控或数据库</text>
+  <text x="448" y="106" style="font-size:14.8px">双向能力：Client 调外部 ｜ Server 对外暴露</text>
+  <text x="448" y="132" class="mono">codex-mcp · OAuth 鉴权 &amp; Elicitation</text>
 
-  <rect x="20" y="158" width="280" height="126" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="160" y="186" class="h" style="fill:#8f3921">Hooks（确定性生命周期切面）</text>
-  <text x="38" y="214" style="font-weight:600">解决：不靠模型自觉的硬性拦截/注入</text>
-  <text x="38" y="238" style="font-size:13.8px">PreToolUse 改参/否决 · Stop 验收门禁</text>
-  <text x="38" y="262" class="mono">codex-hooks · 脚本或 MCP 执行器</text>
+  <rect x="26" y="168" width="370" height="132" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="211" y="198" class="h" style="fill:#8f3921">Hooks（确定性生命周期切面）</text>
+  <text x="50" y="228" style="font-weight:650">解决痛点：不靠模型自觉的硬性门禁拦截</text>
+  <text x="50" y="254" style="font-size:14.8px">核心切点：PreToolUse 改参/否决 · Stop 验收</text>
+  <text x="50" y="280" class="mono">codex-hooks · 环境脚本与 MCP 执行器</text>
 
-  <rect x="320" y="158" width="280" height="126" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="460" y="186" class="h" style="fill:#065f4e">AGENTS.md（常驻项目地图）</text>
-  <text x="338" y="214" style="font-weight:600">解决：每轮都必须遵守的仓库底线</text>
-  <text x="338" y="238" style="font-size:13.8px">构建入口、目录职责与改动禁区</text>
-  <text x="338" y="262" class="mono">agents_md · 32KiB 分层树状合并</text>
+  <rect x="424" y="168" width="370" height="132" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
+  <text x="609" y="198" class="h" style="fill:#065f4e">AGENTS.md（常驻仓库地图）</text>
+  <text x="448" y="228" style="font-weight:650">解决痛点：每轮都必须遵守的仓库基础约定</text>
+  <text x="448" y="254" style="font-size:14.8px">核心内容：构建命令、目录导航与改动禁区</text>
+  <text x="448" y="280" class="mono">agents_md · 32 KiB 信任门控树状合并</text>
 
-  <rect x="20" y="298" width="580" height="54" rx="11" fill="#233f47"/>
-  <text x="310" y="323" style="fill:#fff;font-weight:650;text-anchor:middle;font-size:16.5px">Plugins（市场化分发容器 · codex-plugin / plugin-materialization）</text>
-  <text x="310" y="343" style="fill:#cfe4e8;text-anchor:middle;font-size:13.5px">经归档签名校验后，将 Skills + MCP 配置 + Bundled Hooks 一键物化装载进当前会话</text>
+  <rect x="26" y="314" width="768" height="56" rx="11" fill="#233f47"/>
+  <text x="410" y="339" style="fill:#fff;font-weight:650;text-anchor:middle;font-size:17px">Plugins（市场化签名分发容器 · codex-plugin / plugin-materialization）</text>
+  <text x="410" y="360" style="fill:#cfe4e8;text-anchor:middle;font-size:14px">经归档完整性校验后，将 Skills + MCP 配置 + Bundled Hooks 一键物化装载至活跃会话</text>
 </svg>

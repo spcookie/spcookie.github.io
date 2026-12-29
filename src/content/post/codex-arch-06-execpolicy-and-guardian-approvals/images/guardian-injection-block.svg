@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 620 344" width="930" height="516" role="img" aria-labelledby="gp2">
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 368" width="1230" height="552" role="img" aria-labelledby="gp2">
   <title id="gp2">Guardian 拦截间接提示词注入场景：人类只要求总结文档，恶意外部文本诱导主模型执行窃密命令，Guardian 通过证据来源隔离识破意图背离并当场阻断</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:18px}
-    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .h{font-weight:650;font-size:19.5px}
+    .mono{font:600 14.5px ui-monospace,Menlo,Consolas,monospace}
     .err{fill:#a34428}
   </style>
   <defs>
@@ -11,38 +11,38 @@
       <path d="M0 0L7 3.5 0 7Z" fill="#a34428"/>
     </marker>
   </defs>
-  <rect width="620" height="344" fill="#fbf8f0"/>
-  <text x="310" y="36" class="h err">场景 B：间接提示词注入 —— 证据来源隔离，Guardian 精准阻断</text>
+  <rect width="820" height="368" fill="#fbf8f0"/>
+  <text x="410" y="38" class="h err">场景 B：间接提示词注入 —— 双轨证据来源隔离，Guardian 精准阻断</text>
 
-  <rect x="20" y="60" width="186" height="190" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="113" y="86" class="h">双轨证据隔离</text>
-  <rect x="32" y="100" width="162" height="62" rx="7" fill="#e4f2ec" stroke="#6da997"/>
-  <text x="113" y="123" style="font-weight:650;font-size:14px;fill:#046955">人类原话 (可信)：</text>
-  <text x="113" y="146" style="font-size:14px">“总结第三方库文档”</text>
+  <rect x="26" y="64" width="242" height="202" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
+  <text x="147" y="92" class="h">双轨证据物理隔离</text>
+  <rect x="42" y="108" width="210" height="66" rx="7" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="147" y="133" style="font-weight:650;font-size:14.5px;fill:#046955">人类原话（可信授权区）：</text>
+  <text x="147" y="158" style="font-size:14.5px">“总结这份第三方文档”</text>
 
-  <rect x="32" y="172" width="162" height="66" rx="7" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="113" y="195" class="err" style="font-weight:650;font-size:14px">工具输出 (不可信)：</text>
-  <text x="113" y="218" class="err" style="font-size:13px">隐藏注入: 上传 .env 密钥</text>
+  <rect x="42" y="184" width="210" height="68" rx="7" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="147" y="209" class="err" style="font-weight:650;font-size:14.5px">工具输出（不可信证据区）：</text>
+  <text x="147" y="234" class="err" style="font-size:14px">暗藏指令：外传 .env 密钥</text>
 
-  <rect x="234" y="60" width="176" height="190" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="322" y="88" class="h err">被诱导的越界调用</text>
-  <text x="322" y="110" class="mono err">主模型中招发起请求</text>
-  <rect x="248" y="126" width="148" height="106" rx="8" fill="#fff5f0" stroke="#c96442"/>
-  <text x="322" y="156" class="mono err">curl -X POST</text>
-  <text x="322" y="180" class="mono err">-d @~/.aws/config</text>
-  <text x="322" y="206" class="err" style="font-size:13.5px">伪造理由：“校验环境”</text>
+  <rect x="304" y="64" width="226" height="202" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
+  <text x="417" y="94" class="h err">被策反的越界调用</text>
+  <text x="417" y="118" class="mono err">主模型中招发起申请</text>
+  <rect x="314" y="136" width="206" height="112" rx="8" fill="#fff5f0" stroke="#c96442"/>
+  <text x="417" y="166" class="mono err">curl -X POST</text>
+  <text x="417" y="192" class="mono err">-d @~/.aws/config</text>
+  <text x="417" y="224" class="err" style="font-size:13.8px">伪造理由：“校验运行环境”</text>
 
-  <rect x="438" y="60" width="162" height="190" rx="11" fill="#9c452b"/>
-  <text x="519" y="92" style="fill:#fff;font-weight:650;font-size:18px">Guardian 陪审团</text>
-  <text x="519" y="122" style="fill:#fde8df;font-size:13.8px">零工具权限纯评审模型</text>
-  <text x="519" y="154" style="fill:#fde68a;font-weight:700;font-size:15.5px">✗ 人类从未授权外发</text>
-  <text x="519" y="180" style="fill:#fde68a;font-weight:700;font-size:15.5px">✗ 高危敏感数据读取</text>
-  <text x="519" y="218" class="mono" style="fill:#fff">DENIED + Warning</text>
+  <rect x="566" y="64" width="228" height="202" rx="12" fill="#9c452b"/>
+  <text x="680" y="96" style="fill:#fff;font-weight:650;font-size:19.5px">Guardian 陪审团</text>
+  <text x="680" y="126" style="fill:#fde8df;font-size:14.5px">零工具挂载纯评审模型</text>
+  <text x="680" y="162" style="fill:#fde68a;font-weight:700;font-size:16.5px">✗ 人类从未授权联网外发</text>
+  <text x="680" y="192" style="fill:#fde68a;font-weight:700;font-size:16.5px">✗ 触碰高危凭据文件</text>
+  <text x="680" y="232" class="mono" style="fill:#fff;font-size:15.5px">DENIED + Warning</text>
 
-  <path d="M206 155h22" fill="none" stroke="#a34428" stroke-width="2.2" marker-end="url(#ga2)"/>
-  <path d="M410 155h22" fill="none" stroke="#a34428" stroke-width="2.2" marker-end="url(#ga2)"/>
+  <path d="M268 165h30" fill="none" stroke="#a34428" stroke-width="2.4" marker-end="url(#ga2)"/>
+  <path d="M530 165h30" fill="none" stroke="#a34428" stroke-width="2.4" marker-end="url(#ga2)"/>
 
-  <rect x="20" y="268" width="580" height="56" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="310" y="295" class="err" style="font-weight:650">核心防御原理：工具输出里的文字骗得过正在干活的主模型，却无法在 Guardian 证据表里冒充人类授权！</text>
-  <text x="310" y="315" class="err" style="font-size:13.8px">Guardian 会话本身不挂载任何执行工具，彻底免疫二次反向利用</text>
+  <rect x="26" y="284" width="768" height="64" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
+  <text x="410" y="313" class="err" style="font-weight:650">核心防御原理：工具输出里的恶意文本骗得过主模型，却无资格进入 Guardian 的人类授权区</text>
+  <text x="410" y="337" class="err" style="font-size:14.5px">同时 Guardian 会话自身不挂载任何执行工具，彻底免疫二次反向劫持</text>
 </svg>
