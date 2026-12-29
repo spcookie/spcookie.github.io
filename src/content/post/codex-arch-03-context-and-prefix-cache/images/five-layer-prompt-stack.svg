@@ -1,46 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 416" width="1230" height="624" role="img" aria-labelledby="p5">
-  <title id="p5">Codex 初始请求的五层上下文解剖图：按权重从高到低依次排列服务端 system、确定性排序 tools、模型基准 instructions、developer 权限层与 user 聚合上下文碎片</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 354" width="1020" height="531" role="img" aria-labelledby="p5">
+  <title id="p5">Codex 五层上下文栈：从顶层固定不变的 System 与排序 Tools，到底部结构化拼装的 User 上下文碎片</title>
   <style>
-    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .tag{font-weight:700;font-size:15.8px;fill:#fff;text-anchor:middle}
-    .sub{font-weight:500;font-size:13.2px;fill:#fff;text-anchor:middle}
-    .h{font-weight:650;font-size:16.8px}
-    .mono{font:600 13.4px ui-monospace,Menlo,Consolas,monospace;fill:#355661}
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .tag{font-weight:700;font-size:16px;fill:#fff;text-anchor:middle}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    .mid{text-anchor:middle}
   </style>
-  <rect width="820" height="416" fill="#fbf8f0"/>
+  <rect width="680" height="354" fill="#fcf9f1"/>
 
-  <rect x="24" y="18" width="164" height="62" rx="10" fill="#233f47"/>
-  <text x="106" y="45" class="tag">1. System</text>
-  <text x="106" y="66" class="sub">服务端顶层托管</text>
-  <rect x="200" y="18" width="596" height="62" rx="10" fill="#eef2f0" stroke="#9eb3ae"/>
-  <text x="218" y="44" class="h">平台顶层安全边界与角色优先级契约</text>
-  <text x="218" y="67" class="mono">由 Responses API 服务端固定置顶注入</text>
+  <!-- Left Stability Axis -->
+  <path d="M36 320V32" fill="none" stroke="#066a60" stroke-width="2.4"/>
+  <path d="M30 40l6-8 6 8" fill="none" stroke="#066a60" stroke-width="2.4"/>
+  <text x="36" y="22" class="mid" style="font-size:13px;font-weight:700;fill:#066a60">高缓存</text>
+  <text x="36" y="340" class="mid" style="font-size:13px;fill:#8c5917">会话态</text>
 
-  <rect x="24" y="92" width="164" height="64" rx="10" fill="#096e60"/>
-  <text x="106" y="120" class="tag">2. Tools</text>
-  <text x="106" y="141" class="sub">确定性字典排序</text>
-  <rect x="200" y="92" width="596" height="64" rx="10" fill="#e4f2ec" stroke="#6da997"/>
-  <text x="218" y="119" class="h">内置工具 + Freeform 文法工具 + 命名空间 MCP 工具</text>
-  <text x="218" y="143" class="mono">shell · apply_patch · exec (Code Mode) · mcp__srv__fn</text>
+  <!-- Layer 1 -->
+  <rect x="64" y="20" width="156" height="52" rx="8" fill="#233f47"/>
+  <text x="142" y="52" class="tag">1. System</text>
+  <rect x="232" y="20" width="426" height="52" rx="8" fill="#eef2f0" stroke="#9eb3ae"/>
+  <text x="250" y="52" style="font-weight:650">服务端固定安全边界</text>
+  <text x="640" y="51" class="mono" style="fill:#066a60;text-anchor:end">🔒 静态</text>
 
-  <rect x="24" y="168" width="164" height="64" rx="10" fill="#3b6978"/>
-  <text x="106" y="196" class="tag">3. Instructions</text>
-  <text x="106" y="217" class="sub">模型专属基准提示</text>
-  <rect x="200" y="168" width="596" height="64" rx="10" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="218" y="195" class="h">随模型家族绑定的 Base Instructions（支持配置覆盖）</text>
-  <text x="218" y="219" class="mono">base_instructions.rs / model_instructions_file</text>
+  <!-- Layer 2 -->
+  <rect x="64" y="84" width="156" height="52" rx="8" fill="#066a60"/>
+  <text x="142" y="116" class="tag">2. Tools</text>
+  <rect x="232" y="84" width="426" height="52" rx="8" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="250" y="116" class="mono">shell · apply_patch · mcp__*</text>
+  <text x="640" y="115" class="mono" style="fill:#066a60;text-anchor:end">🔒 字典序</text>
 
-  <rect x="24" y="244" width="164" height="68" rx="10" fill="#8c6d32"/>
-  <text x="106" y="274" class="tag">4. Developer</text>
-  <text x="106" y="295" class="sub">沙箱边界与治理</text>
-  <rect x="200" y="244" width="596" height="68" rx="10" fill="#f4ead0" stroke="#cfb474"/>
-  <text x="218" y="272" class="h">当前沙箱读写/网络权限说明 + 用户本机开发者级指令</text>
-  <text x="218" y="297" class="mono">&lt;permissions instructions&gt; + developer_instructions</text>
+  <!-- Layer 3 -->
+  <rect x="64" y="148" width="156" height="52" rx="8" fill="#395d79"/>
+  <text x="142" y="180" class="tag">3. Instructions</text>
+  <rect x="232" y="148" width="426" height="52" rx="8" fill="#e2ecf3" stroke="#82afbf"/>
+  <text x="250" y="180" style="font-weight:650">模型家族专属基准指令</text>
+  <text x="640" y="179" class="mono" style="fill:#066a60;text-anchor:end">🔒 静态</text>
 
-  <rect x="24" y="324" width="164" height="74" rx="10" fill="#9c452b"/>
-  <text x="106" y="357" class="tag">5. User 栈</text>
-  <text x="106" y="379" class="sub">结构化归因碎片</text>
-  <rect x="200" y="324" width="596" height="74" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="218" y="352" class="h">分层 AGENTS.md + Skills 摘要目录 + 环境快照 + 用户真实输入</text>
-  <text x="218" y="379" class="mono" style="font-size:12.6px">ContextualUserFragment: AGENTS.md → &lt;environment_context&gt; → 用户输入</text>
+  <!-- Layer 4 -->
+  <rect x="64" y="212" width="156" height="52" rx="8" fill="#8c6d32"/>
+  <text x="142" y="244" class="tag">4. Developer</text>
+  <rect x="232" y="212" width="426" height="52" rx="8" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="250" y="244" class="mono">&lt;permissions&gt; + 开发者配置</text>
+  <text x="640" y="243" class="mono" style="fill:#8c5917;text-anchor:end">↳ 变则追加</text>
+
+  <!-- Layer 5: User Visual Fragment Chips -->
+  <rect x="64" y="276" width="156" height="60" rx="8" fill="#9c452b"/>
+  <text x="142" y="312" class="tag">5. User 栈</text>
+  <rect x="232" y="276" width="426" height="60" rx="8" fill="#f8e7dd" stroke="#d59b84"/>
+  <g fill="#fffef8" stroke="#d59b84">
+    <rect x="242" y="290" width="104" height="32" rx="5"/>
+    <rect x="354" y="290" width="96" height="32" rx="5"/>
+    <rect x="458" y="290" width="84" height="32" rx="5"/>
+    <rect x="550" y="290" width="98" height="32" rx="5" fill="#e2ecf3" stroke="#82afbf"/>
+  </g>
+  <text x="294" y="311" class="mid mono">AGENTS.md</text>
+  <text x="402" y="311" class="mid mono">Skills 表</text>
+  <text x="500" y="311" class="mid mono">&lt;cwd&gt;</text>
+  <text x="599" y="311" class="mid" style="font-size:14px;font-weight:650">用户提问</text>
 </svg>

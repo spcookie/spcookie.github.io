@@ -1,41 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 374" width="1230" height="561" role="img" aria-labelledby="up">
-  <title id="up">Codex 两大基础行动原语：左侧 Unified Exec 通过限时 Yield 统一短命令与交互式长驻 PTY；右侧 apply_patch 用无行号四级模糊序列匹配消除改代码挫败率</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 326" width="1020" height="489" role="img" aria-labelledby="up">
+  <title id="up">左侧 Unified Exec 终端窗口通过限时 Yield 兼顾短命令与长驻交互式 PTY；右侧 apply_patch 代码差异窗口使用四级模糊序列寻址</title>
   <style>
-    text{font:15.2px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .h{font-weight:650;font-size:18.5px;text-anchor:middle}
-    .mono{font:600 13.8px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .mono{font:600 14px ui-monospace,Menlo,Consolas,monospace}
+    .mid{text-anchor:middle}
   </style>
-  <rect width="820" height="374" fill="#fbf8f0"/>
+  <defs>
+    <marker id="mup" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#395d79"/>
+    </marker>
+  </defs>
+  <rect width="680" height="326" fill="#fcf9f1"/>
 
-  <rect x="22" y="22" width="376" height="330" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="210" y="54" class="h">Unified Exec（统一 PTY 执行器）</text>
+  <!-- Left: Terminal PTY Window UI -->
+  <rect x="20" y="20" width="306" height="286" rx="9" fill="#fffef8" stroke="#82afbf" stroke-width="1.8"/>
+  <path d="M20 50H326" stroke="#d1e0e8" stroke-width="1.5"/>
+  <circle cx="38" cy="35" r="4" fill="#b66c4e"/><circle cx="52" cy="35" r="4" fill="#cba35b"/><circle cx="66" cy="35" r="4" fill="#619484"/>
+  <text x="86" y="40" class="mono" style="fill:#395d79">Unified Exec · PTY</text>
 
-  <rect x="38" y="74" width="344" height="72" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="54" y="102" style="font-weight:650">1. Shell 环境快照加速</text>
-  <text x="54" y="128" class="mono">shell_snapshot.rs 免重跑慢速 rc</text>
+  <rect x="36" y="66" width="274" height="36" rx="6" fill="#233f47"/>
+  <text x="50" y="89" class="mono" style="fill:#d9f5ee">$ exec_command (快照秒启)</text>
 
-  <rect x="38" y="160" width="344" height="90" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="54" y="188" style="font-weight:650">2. 自适应限时让出 (Yield)</text>
-  <text x="54" y="213" style="font-size:14.2px">短命令：当场返回退出码与完整输出</text>
-  <text x="54" y="236" style="font-size:14.2px">长进程/REPL：超时不杀，返回 session_id</text>
+  <!-- Yield fork -->
+  <path d="M173 102v24" fill="none" stroke="#395d79" stroke-width="2"/>
+  <path d="M173 126H98v24" fill="none" stroke="#395d79" stroke-width="2" marker-end="url(#mup)"/>
+  <path d="M173 126h75v24" fill="none" stroke="#395d79" stroke-width="2" marker-end="url(#mup)"/>
+  <rect x="121" y="113" width="104" height="22" rx="4" fill="#e2ecf3"/>
+  <text x="173" y="129" class="mid mono" style="font-size:12.5px;fill:#395d79">Yield 计时</text>
 
-  <rect x="38" y="264" width="344" height="70" rx="8" fill="#fffdf8" stroke="#82afbf"/>
-  <text x="54" y="292" style="font-weight:650">3. 双向按键交互与容量保护</text>
-  <text x="54" y="318" class="mono">write_stdin · 单会话上限 64 个 PTY</text>
+  <rect x="36" y="156" width="126" height="72" rx="7" fill="#e4f2ec" stroke="#6da997"/>
+  <text x="99" y="184" class="mid" style="font-weight:700;fill:#066a60">瞬时结束</text>
+  <text x="99" y="210" class="mid mono" style="font-size:13px;fill:#066a60">✓ Exit 0</text>
 
-  <rect x="422" y="22" width="376" height="330" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="610" y="54" class="h">apply_patch（无行号补丁引擎）</text>
+  <rect x="176" y="156" width="134" height="72" rx="7" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="243" y="184" class="mid" style="font-weight:700;fill:#8c5917">超时不杀</text>
+  <text x="243" y="210" class="mid mono" style="font-size:13px;fill:#8c5917">session_id</text>
 
-  <rect x="438" y="74" width="344" height="72" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="454" y="102" style="font-weight:650">1. Freeform 文法 + 流式 Diff 预览</text>
-  <text x="454" y="128" class="mono">streaming_parser 边吐字边渲染</text>
+  <rect x="36" y="244" width="274" height="44" rx="6" fill="#e2ecf3"/>
+  <text x="173" y="271" class="mid mono" style="fill:#24485c">write_stdin ⇄ 交互式会话 (≤64)</text>
 
-  <rect x="438" y="160" width="344" height="90" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="454" y="188" style="font-weight:650">2. 四级渐进模糊寻址 (seek_sequence)</text>
-  <text x="454" y="213" style="font-size:14.2px">精确匹配 → 忽略行尾空白 → 忽略两端空白</text>
-  <text x="454" y="236" style="font-size:14.2px">→ Unicode 弯引号与长破折号归一化</text>
+  <!-- Right: Code Diff Viewer UI -->
+  <rect x="354" y="20" width="306" height="286" rx="9" fill="#fffef8" stroke="#cfb474" stroke-width="1.8"/>
+  <path d="M354 50H660" stroke="#e8dec6" stroke-width="1.5"/>
+  <circle cx="372" cy="35" r="4" fill="#b66c4e"/><circle cx="386" cy="35" r="4" fill="#cba35b"/><circle cx="400" cy="35" r="4" fill="#619484"/>
+  <text x="420" y="40" class="mono" style="fill:#8c5917">src/lib.rs · apply_patch</text>
 
-  <rect x="438" y="264" width="344" height="70" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="454" y="292" style="font-weight:650">3. 落盘前路径级写权限预检</text>
-  <text x="454" y="318" style="font-size:14.2px">预先提取全部受影响文件路径一次性核验</text>
+  <!-- Visual Diff Hunk (No Line Numbers!) -->
+  <rect x="370" y="66" width="274" height="128" rx="6" fill="#faf6ec" stroke="#e5dcc8"/>
+  <text x="384" y="88" class="mono" style="fill:#7a7469;font-size:13px">@@ fn verify_token() @@</text>
+
+  <rect x="378" y="99" width="258" height="28" rx="4" fill="#f9e1d5"/>
+  <text x="390" y="118" class="mono" style="fill:#a13c26">-  check_legacy(raw);</text>
+
+  <rect x="378" y="133" width="258" height="28" rx="4" fill="#d9eee6"/>
+  <text x="390" y="152" class="mono" style="fill:#066a60">+  check_strict(raw)?;</text>
+
+  <g stroke="#d5d0c4" stroke-width="5" stroke-linecap="round">
+    <path d="M390 176H550"/>
+  </g>
+
+  <!-- 4-stage fuzzy seek pills -->
+  <text x="507" y="218" class="mid" style="font-size:14.5px;font-weight:700;fill:#8c5917">无行号四级渐进寻址 (seek_sequence)</text>
+  <g fill="#f4ead0" stroke="#cfb474">
+    <rect x="368" y="232" width="134" height="28" rx="5"/>
+    <rect x="512" y="232" width="134" height="28" rx="5"/>
+    <rect x="368" y="266" width="134" height="28" rx="5"/>
+    <rect x="512" y="266" width="134" height="28" rx="5"/>
+  </g>
+  <g class="mid" style="font-weight:650">
+    <text x="435" y="251" style="font-size:13.5px">1. 精确匹配</text>
+    <text x="579" y="251" style="font-size:13.5px">2. 忽略尾空</text>
+    <text x="435" y="285" style="font-size:13.5px">3. 忽略缩进</text>
+    <text x="579" y="285" style="font-size:13.5px">4. 标点归一</text>
+  </g>
 </svg>

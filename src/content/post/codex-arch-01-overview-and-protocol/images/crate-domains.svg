@@ -1,46 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 426" width="1230" height="639" role="img" aria-labelledby="td">
-  <title id="td">codex-rs 90+ Crates 的五层职责地图：从宿主交互、协议状态、核心编排到工具扩展与内核级沙箱传输</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 358" width="1020" height="537" role="img" aria-labelledby="td">
+  <title id="td">codex-rs 五层架构栈：用可视化模块砖块展示 L5 接入层至 L1 内核沙箱层的组件分布</title>
   <style>
-    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
-    .layer{font-weight:700;font-size:18px;fill:#fff;text-anchor:middle}
-    .sub{font-weight:500;font-size:14px;fill:#fff;text-anchor:middle}
-    .title{font-weight:650;font-size:17px}
-    .crates{font:600 13.5px ui-monospace,Menlo,Consolas,monospace;fill:#355661}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .lv{font-weight:700;font-size:17px;fill:#fff}
+    .chip{font:600 14px ui-monospace,Menlo,Consolas,monospace}
   </style>
-  <rect width="820" height="426" fill="#fbf8f0"/>
+  <rect width="680" height="358" fill="#fcf9f1"/>
 
-  <rect x="26" y="20" width="138" height="68" rx="10" fill="#8c6d32"/>
-  <text x="95" y="49" class="layer">L5 接入层</text>
-  <text x="95" y="71" class="sub">多端宿主入口</text>
-  <rect x="178" y="20" width="616" height="68" rx="10" fill="#f4ead0" stroke="#cfb474"/>
-  <text x="194" y="47" class="title">交互式终端、CI 无头执行、远程中继与 IDE 控制面服务</text>
-  <text x="194" y="73" class="crates">cli · arg0 · tui · exec · exec-server · app-server</text>
+  <!-- L5 -->
+  <rect x="20" y="18" width="112" height="54" rx="8" fill="#8c6d32"/>
+  <text x="76" y="51" class="lv">L5 接入层</text>
+  <rect x="144" y="18" width="516" height="54" rx="8" fill="#f4ead0" stroke="#cfb474"/>
+  <g fill="#fffef8" stroke="#cfb474">
+    <rect x="156" y="29" width="84" height="32" rx="5"/>
+    <rect x="250" y="29" width="84" height="32" rx="5"/>
+    <rect x="344" y="29" width="90" height="32" rx="5"/>
+    <rect x="444" y="29" width="100" height="32" rx="5"/>
+    <rect x="554" y="29" width="94" height="32" rx="5"/>
+  </g>
+  <text x="198" y="50" class="chip">cli/arg0</text>
+  <text x="292" y="50" class="chip">tui</text>
+  <text x="389" y="50" class="chip">exec</text>
+  <text x="494" y="50" class="chip">app-server</text>
+  <text x="601" y="50" class="chip">exec-srv</text>
 
-  <rect x="26" y="100" width="138" height="68" rx="10" fill="#3b6978"/>
-  <text x="95" y="129" class="layer">L4 契约层</text>
-  <text x="95" y="151" class="sub">协议与持久化</text>
-  <rect x="178" y="100" width="616" height="68" rx="10" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="194" y="127" class="title">SQ/EQ 消息类型、JSON-RPC 规范、分层配置与双存储状态</text>
-  <text x="194" y="153" class="crates">protocol · app-server-protocol · config · rollout · state</text>
+  <!-- L4 -->
+  <rect x="20" y="85" width="112" height="54" rx="8" fill="#395d79"/>
+  <text x="76" y="118" class="lv">L4 契约层</text>
+  <rect x="144" y="85" width="516" height="54" rx="8" fill="#e2ecf3" stroke="#82afbf"/>
+  <g fill="#fffef8" stroke="#82afbf">
+    <rect x="156" y="96" width="108" height="32" rx="5"/>
+    <rect x="276" y="96" width="132" height="32" rx="5"/>
+    <rect x="420" y="96" width="104" height="32" rx="5"/>
+    <rect x="536" y="96" width="112" height="32" rx="5"/>
+  </g>
+  <text x="210" y="117" class="chip">protocol</text>
+  <text x="342" y="117" class="chip">rpc-protocol</text>
+  <text x="472" y="117" class="chip">config</text>
+  <text x="592" y="117" class="chip">rollout/db</text>
 
-  <rect x="26" y="180" width="138" height="68" rx="10" fill="#096e60"/>
-  <text x="95" y="209" class="layer">L3 编排层</text>
-  <text x="95" y="231" class="sub">Agent 心脏</text>
-  <rect x="178" y="180" width="616" height="68" rx="10" fill="#e4f2ec" stroke="#6da997"/>
-  <text x="194" y="207" class="title">会话生命周期、Turn 循环、上下文压缩与 Guardian 自动审查</text>
-  <text x="194" y="233" class="crates">core (ThreadManager · Session · Turn · Compact · Guardian)</text>
+  <!-- L3 -->
+  <rect x="20" y="152" width="112" height="54" rx="8" fill="#066a60"/>
+  <text x="76" y="185" class="lv">L3 编排层</text>
+  <rect x="144" y="152" width="516" height="54" rx="8" fill="#e4f2ec" stroke="#6da997" stroke-width="1.6"/>
+  <g fill="#fffef8" stroke="#6da997">
+    <rect x="156" y="163" width="126" height="32" rx="5"/>
+    <rect x="294" y="163" width="112" height="32" rx="5"/>
+    <rect x="418" y="163" width="108" height="32" rx="5"/>
+    <rect x="538" y="163" width="110" height="32" rx="5"/>
+  </g>
+  <text x="219" y="184" class="chip" style="fill:#066a60">Session/Turn</text>
+  <text x="350" y="184" class="chip" style="fill:#066a60">Context</text>
+  <text x="472" y="184" class="chip" style="fill:#066a60">Compact</text>
+  <text x="593" y="184" class="chip" style="fill:#066a60">Guardian</text>
 
-  <rect x="26" y="260" width="138" height="68" rx="10" fill="#4f6367"/>
-  <text x="95" y="289" class="layer">L2 能力层</text>
-  <text x="95" y="311" class="sub">行动与协作</text>
-  <rect x="178" y="260" width="616" height="68" rx="10" fill="#eef2f0" stroke="#9eb3ae"/>
-  <text x="194" y="287" class="title">工具编排、补丁与 V8 代码模式、长期记忆、MCP 与多智能体</text>
-  <text x="194" y="313" class="crates">tools · apply-patch · code-mode · memories · skills · message-board</text>
+  <!-- L2 -->
+  <rect x="20" y="219" width="112" height="54" rx="8" fill="#4f6367"/>
+  <text x="76" y="252" class="lv">L2 能力层</text>
+  <rect x="144" y="219" width="516" height="54" rx="8" fill="#eef2f0" stroke="#9eb3ae"/>
+  <g fill="#fffef8" stroke="#9eb3ae">
+    <rect x="156" y="230" width="84" height="32" rx="5"/>
+    <rect x="250" y="230" width="96" height="32" rx="5"/>
+    <rect x="356" y="230" width="98" height="32" rx="5"/>
+    <rect x="464" y="230" width="90" height="32" rx="5"/>
+    <rect x="564" y="230" width="84" height="32" rx="5"/>
+  </g>
+  <text x="198" y="251" class="chip">tools</text>
+  <text x="298" y="251" class="chip">patch</text>
+  <text x="405" y="251" class="chip">code-mode</text>
+  <text x="509" y="251" class="chip">memories</text>
+  <text x="606" y="251" class="chip">swarm</text>
 
-  <rect x="26" y="340" width="138" height="68" rx="10" fill="#9c452b"/>
-  <text x="95" y="369" class="layer">L1 底座层</text>
-  <text x="95" y="391" class="sub">传输与内核安全</text>
-  <rect x="178" y="340" width="616" height="68" rx="10" fill="#f8e7dd" stroke="#d59b84"/>
-  <text x="194" y="367" class="title">SSE/WebSocket 推理传输、三端内核沙箱、网络代理与规则</text>
-  <text x="194" y="393" class="crates">codex-api · sandboxing · linux-sandbox · mxc-sandbox · network-proxy</text>
+  <!-- L1 -->
+  <rect x="20" y="286" width="112" height="54" rx="8" fill="#9c452b"/>
+  <text x="76" y="319" class="lv">L1 底座层</text>
+  <rect x="144" y="286" width="516" height="54" rx="8" fill="#f8e7dd" stroke="#d59b84"/>
+  <g fill="#fffef8" stroke="#d59b84">
+    <rect x="156" y="297" width="112" height="32" rx="5"/>
+    <rect x="278" y="297" width="128" height="32" rx="5"/>
+    <rect x="416" y="297" width="112" height="32" rx="5"/>
+    <rect x="538" y="297" width="110" height="32" rx="5"/>
+  </g>
+  <text x="212" y="318" class="chip">codex-api</text>
+  <text x="342" y="318" class="chip">os-sandbox</text>
+  <text x="472" y="318" class="chip">net-proxy</text>
+  <text x="593" y="318" class="chip">execpolicy</text>
 </svg>

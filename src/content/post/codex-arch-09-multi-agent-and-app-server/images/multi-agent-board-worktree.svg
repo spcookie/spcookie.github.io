@@ -1,48 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 382" width="1230" height="573" role="img" aria-labelledby="ma1">
-  <title id="ma1">多智能体安全隔离三支柱：权限单调收窄交集（父权限与请求权限求交集）、Git Worktree 物理写目录隔离、以及专职独立 Verifier 交叉验收</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 330" width="1020" height="495" role="img" aria-labelledby="ma1">
+  <title id="ma1">多智能体安全隔离：顶部维恩图展示父权限与角色请求求交集（只窄不宽），底部展示只读检索、独立 Git Worktree 目录与盲测复核</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:19px}
-    .mono{font:600 14.2px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .mono{font:600 13.2px ui-monospace,Menlo,Consolas,monospace}
+    .h{font-weight:700;font-size:17.5px}
   </style>
-  <defs>
-    <marker id="mm1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-      <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
-    </marker>
-  </defs>
-  <rect width="820" height="382" fill="#fbf8f0"/>
+  <rect width="680" height="330" fill="#fcf9f1"/>
 
-  <rect x="140" y="20" width="540" height="74" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="410" y="50" class="h">父会话（Coordinator · workspace-write）</text>
-  <text x="410" y="77" class="mono">intersect_effective_permission_profiles(authority, req)</text>
+  <!-- Top: Venn Diagram for Permission Intersection -->
+  <rect x="20" y="18" width="640" height="114" rx="10" fill="#fffef8" stroke="#d7d0c3" stroke-width="1.5"/>
+  <circle cx="236" cy="75" r="44" fill="#f4ead0" fill-opacity="0.85" stroke="#cfb474" stroke-width="1.6"/>
+  <circle cx="304" cy="75" r="44" fill="#e2ecf3" fill-opacity="0.85" stroke="#82afbf" stroke-width="1.6"/>
+  <!-- Intersection Lens -->
+  <path d="M270 43.2A44 44 0 0 1 270 106.8A44 44 0 0 1 270 43.2Z" fill="#066a60"/>
+  <text x="150" y="80" style="font-weight:700;fill:#8c5917">父会话权限</text>
+  <text x="270" y="80" class="mono" style="fill:#fff;font-size:14px">∩</text>
+  <text x="392" y="80" style="font-weight:700;fill:#24485c">角色请求</text>
 
-  <g fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mm1)">
-    <path d="M260 94l-110 38"/>
-    <path d="M410 94v38"/>
-    <path d="M560 94l110 38"/>
-  </g>
+  <text x="546" y="68" style="font-weight:700;fill:#066a60;font-size:16.5px">= 子会话有效权限</text>
+  <text x="546" y="94" style="font-size:13.5px;fill:#645f56">单调收窄 · 严禁提权</text>
 
-  <rect x="26" y="138" width="242" height="156" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="147" y="168" class="h">Explorer 调研员</text>
-  <text x="147" y="194" class="mono">权限交集 → read-only</text>
-  <text x="147" y="222" style="font-size:14.5px">共享主工作区并发检索</text>
-  <text x="147" y="246" style="font-size:14.5px">内核层零误改文件可能</text>
-  <text x="147" y="274" class="mono" style="fill:#245566">复用 parent_socket MCP</text>
+  <!-- Bottom 3 Visual Role Cards -->
+  <!-- 1. Explorer -->
+  <rect x="20" y="150" width="196" height="160" rx="10" fill="#e2ecf3" stroke="#82afbf" stroke-width="1.6"/>
+  <text x="118" y="180" class="h" style="fill:#24485c">🔍 Explorer</text>
+  <rect x="52" y="194" width="132" height="26" rx="5" fill="#395d79"/>
+  <text x="118" y="212" class="mono" style="fill:#fff">read-only</text>
+  <text x="118" y="248" style="font-size:14.5px">共享主仓库并发检索</text>
+  <text x="118" y="276" class="mono" style="fill:#395d79">复用 MCP 连接</text>
 
-  <rect x="289" y="138" width="242" height="156" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="410" y="168" class="h" style="fill:#065f4e">Worker 实现者</text>
-  <text x="410" y="194" class="mono">独立 Git Worktree</text>
-  <text x="410" y="222" style="font-size:14.5px">各自拥有物理检出目录</text>
-  <text x="410" y="246" style="font-size:14.5px">按 .worktreeinclude 同步</text>
-  <text x="410" y="274" class="mono" style="fill:#046955">并行编译测试互不踩踏</text>
+  <!-- 2. Workers with Git Worktree Folder Tree -->
+  <rect x="242" y="150" width="196" height="160" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.6"/>
+  <text x="340" y="180" class="h" style="fill:#066a60">🛠 Workers</text>
+  <path d="M276 206v62h20M276 232h20" fill="none" stroke="#066a60" stroke-width="2"/>
+  <circle cx="276" cy="206" r="4" fill="#066a60"/>
+  <rect x="302" y="218" width="118" height="26" rx="5" fill="#fffef8" stroke="#6da997"/>
+  <text x="361" y="236" class="mono" style="fill:#066a60">📁 worktree-1</text>
+  <rect x="302" y="254" width="118" height="26" rx="5" fill="#fffef8" stroke="#6da997"/>
+  <text x="361" y="272" class="mono" style="fill:#066a60">📁 worktree-2</text>
 
-  <rect x="552" y="138" width="242" height="156" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="673" y="168" class="h" style="fill:#8f3921">Verifier 复核官</text>
-  <text x="673" y="194" class="mono">干净上下文独立盲测</text>
-  <text x="673" y="222" style="font-size:14.5px">不继承实现者的侥幸假设</text>
-  <text x="673" y="246" style="font-size:14.5px">独立重跑边界用例与断言</text>
-  <text x="673" y="274" class="mono" style="fill:#a34428">有权一票否决打回重修</text>
-
-  <rect x="20" y="312" width="780" height="52" rx="10" fill="#233f47"/>
-  <text x="410" y="344" style="fill:#fff;font-weight:650;font-size:14.2px">安全铁律：子会话有效权限 = 父会话权限 ∩ 角色请求权限（Fail-Closed，绝不允许借子智能体越权提权）</text>
+  <!-- 3. Verifier -->
+  <rect x="464" y="150" width="196" height="160" rx="10" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.6"/>
+  <text x="562" y="180" class="h" style="fill:#9c452b">⚖ Verifier</text>
+  <rect x="496" y="194" width="132" height="26" rx="5" fill="#9c452b"/>
+  <text x="562" y="212" class="mono" style="fill:#fff">空白上下文盲测</text>
+  <text x="562" y="248" style="font-size:14.5px">独立重跑边界断言</text>
+  <text x="562" y="276" style="font-size:14px;font-weight:700;fill:#a13c26">✓ 放行 / ✕ 一票否决</text>
 </svg>

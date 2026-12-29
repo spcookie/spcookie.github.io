@@ -1,46 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 374" width="1230" height="561" role="img" aria-labelledby="lb1">
-  <title id="lb1">Linux 沙箱建桥阶段一：codex-linux-sandbox 创建 Unix Socket 控制对并 fork 出宿主机中继子进程，父进程调用 bwrap 创建独立挂载与网络命名空间</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 310" width="1020" height="465" role="img" aria-labelledby="lb1">
+  <title id="lb1">阶段一：隔离网络命名空间断绝外部网卡后，将内部环回监听句柄通过预置 Unix socketpair 的 SCM_RIGHTS 递回宿主机留守进程</title>
   <style>
-    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:17.2px}
-    .mono{font:600 14.2px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    .h{font-weight:700;font-size:18px}
   </style>
   <defs>
-    <marker id="sb1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
-      <path d="M0 0L7 3.5 0 7Z" fill="#096e60"/>
+    <marker id="mlb1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#8c5917"/>
     </marker>
   </defs>
-  <rect width="820" height="374" fill="#fbf8f0"/>
+  <rect width="680" height="310" fill="#fcf9f1"/>
 
-  <rect x="20" y="22" width="332" height="262" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="186" y="54" class="h">宿主机网络命名空间 (Host NetNS)</text>
+  <!-- Left: Host NetNS -->
+  <rect x="20" y="22" width="256" height="266" rx="10" fill="#f4ead0" stroke="#cfb474" stroke-width="1.6"/>
+  <text x="148" y="52" class="h">宿主机 Host NetNS</text>
+  <rect x="90" y="64" width="116" height="22" rx="4" fill="#d9eee6"/>
+  <text x="148" y="80" style="font-size:12.5px;font-weight:700;fill:#066a60">🌐 具备外网网卡</text>
 
-  <rect x="36" y="74" width="300" height="76" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="186" y="104" class="mono">codex-network-proxy</text>
-  <text x="186" y="131" style="font-size:14.8px">HTTP + SOCKS5 域名策略网关</text>
+  <rect x="38" y="102" width="220" height="64" rx="7" fill="#fffef8" stroke="#cfb474"/>
+  <text x="148" y="129" class="mono">network-proxy</text>
+  <text x="148" y="152" style="font-size:13.5px;fill:#645f56">HTTP / SOCKS5 网关</text>
 
-  <rect x="36" y="166" width="300" height="98" rx="8" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="186" y="195" style="font-weight:650">fork 留守宿主机子进程</text>
-  <text x="186" y="221" class="mono">HostProxyBridge</text>
-  <text x="186" y="246" style="font-size:13.8px">守在 socketpair 一端等待接收监听 FD</text>
+  <rect x="38" y="184" width="220" height="84" rx="7" fill="#e2ecf3" stroke="#82afbf"/>
+  <text x="148" y="212" class="mono" style="fill:#24485c">HostProxyBridge</text>
+  <text x="148" y="236" style="font-size:13.5px">fork 留守子进程</text>
+  <text x="148" y="256" style="font-size:13px;fill:#395d79">等待接收监听 FD</text>
 
-  <rect x="468" y="22" width="332" height="262" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="634" y="54" class="h" style="fill:#065f4e">隔离沙箱命名空间 (bwrap NetNS)</text>
+  <!-- Center Namespace Wall & Socketpair Tube -->
+  <path d="M340 18V292" stroke="#9eb3ae" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="284" y="198" width="112" height="54" rx="8" fill="#f6e6bd" stroke="#8c5917" stroke-width="1.8"/>
+  <text x="340" y="220" class="mono" style="fill:#8c5917;font-size:12.5px">SCM_RIGHTS</text>
+  <text x="340" y="241" style="fill:#8c5917;font-size:13px;font-weight:700">🔑 移交 FD</text>
+  <path d="M422 225h-22M284 225h-20" fill="none" stroke="#8c5917" stroke-width="2.4" marker-end="url(#mlb1)"/>
 
-  <rect x="484" y="74" width="300" height="84" rx="8" fill="#fffdf8" stroke="#6da997"/>
-  <text x="634" y="101" class="mono">--unshare-net / pid / ipc</text>
-  <text x="634" y="125" style="font-size:14px">--ro-bind 强制锁死 .git / .codex</text>
-  <text x="634" y="146" style="font-size:14px">--perms 000 遮蔽敏感 deny 路径</text>
+  <!-- Right: Isolated bwrap NetNS -->
+  <rect x="404" y="22" width="256" height="266" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.6"/>
+  <text x="532" y="52" class="h" style="fill:#066a60">沙箱 bwrap NetNS</text>
+  <rect x="472" y="64" width="120" height="22" rx="4" fill="#f9e1d5"/>
+  <text x="532" y="80" style="font-size:12.5px;font-weight:700;fill:#a13c26">✕ 无外部网卡</text>
 
-  <rect x="484" y="172" width="300" height="92" rx="8" fill="#fffdf8" stroke="#6da997"/>
-  <text x="634" y="200" style="font-weight:650">二次自举进入内层沙箱启动器</text>
-  <text x="634" y="224" class="mono">--apply-seccomp-then-exec</text>
-  <text x="634" y="248" style="font-size:14px">在隔离环回口创建 TCP Listener</text>
+  <rect x="422" y="102" width="220" height="64" rx="7" fill="#fffef8" stroke="#6da997"/>
+  <text x="532" y="128" class="mono">--unshare-net</text>
+  <text x="532" y="152" style="font-size:13.5px;fill:#645f56">只读锁死 .git / .codex</text>
 
-  <path d="M484 218H342" fill="none" stroke="#096e60" stroke-width="2.6" stroke-dasharray="6 4" marker-end="url(#sb1)"/>
-  <text x="410" y="202" class="mono" style="fill:#046955;font-size:13px">SCM_RIGHTS</text>
-  <text x="410" y="240" style="fill:#046955;font-size:13px;font-weight:650">移交监听 FD</text>
-
-  <rect x="26" y="302" width="768" height="54" rx="10" fill="#e0eef3" stroke="#82afbf"/>
-  <text x="410" y="335" style="font-weight:650">核心巧思：隔离网络命名空间彻底断绝外部网卡，仅把内部环回监听句柄递回宿主机中继进程</text>
+  <rect x="422" y="184" width="220" height="84" rx="7" fill="#fffef8" stroke="#6da997"/>
+  <text x="532" y="212" style="font-weight:650">内层环回口监听</text>
+  <text x="532" y="236" class="mono" style="fill:#066a60">127.0.0.1:PORT</text>
+  <text x="532" y="256" style="font-size:13px;fill:#645f56">创建 TCP Listener</text>
 </svg>

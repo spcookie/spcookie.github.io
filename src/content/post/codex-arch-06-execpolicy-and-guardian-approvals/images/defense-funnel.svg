@@ -1,47 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 404" width="1230" height="606" role="img" aria-labelledby="df">
-  <title id="df">Codex 四层审批与纵深防御漏斗：从 Shell AST 脱壳规范化、Starlark execpolicy 静态裁决、OS 沙箱试跑，到 Guardian AI 陪审团与人类 7 态兜底决策</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 344" width="1020" height="516" role="img" aria-labelledby="df">
+  <title id="df">Codex 四层纵深防御漏斗：从 Shell 脱壳、Starlark 规则快筛、OS 沙箱试跑到 Guardian AI 与人类兜底审批</title>
   <style>
-    text{font:16px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:17px}
-    .mono{font:600 13.6px ui-monospace,Menlo,Consolas,monospace}
-    .badge{fill:#fff;font-weight:700;font-size:15px}
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    .mid{text-anchor:middle}
+    .w{fill:#fff;font-weight:700}
   </style>
   <defs>
-    <marker id="fd" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <marker id="mdf" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
     </marker>
+    <marker id="mdg" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#066a60"/>
+    </marker>
+    <marker id="mdr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5 0 7Z" fill="#a13c26"/>
+    </marker>
   </defs>
-  <rect width="820" height="404" fill="#fbf8f0"/>
+  <rect width="680" height="344" fill="#fcf9f1"/>
 
-  <rect x="20" y="18" width="780" height="72" rx="11" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <rect x="36" y="34" width="128" height="40" rx="7" fill="#8c6d32"/>
-  <text x="100" y="59" class="badge">第 1 关：脱壳</text>
-  <text x="482" y="46" class="h">Shell 语法树拆解与命令规范化</text>
-  <text x="482" y="71" class="mono">拆解 bash -lc "cd x &amp;&amp; rm ..." 复合管道，提取全部真实子命令</text>
+  <!-- Funnel Stage 1 (widest) -->
+  <rect x="24" y="20" width="444" height="58" rx="9" fill="#f4ead0" stroke="#cfb474" stroke-width="1.6"/>
+  <rect x="38" y="33" width="104" height="32" rx="6" fill="#8c6d32"/>
+  <text x="90" y="54" class="mid w" style="font-size:14.5px">1. AST 脱壳</text>
+  <text x="304" y="46" class="mid" style="font-weight:700">拆解复合管道提取子命令</text>
+  <text x="304" y="66" class="mid mono" style="fill:#645f56">bash -lc "cd x &amp;&amp; rm …"</text>
 
-  <path d="M410 90v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <path d="M246 78v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mdf)"/>
 
-  <rect x="38" y="112" width="744" height="72" rx="11" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <rect x="54" y="128" width="128" height="40" rx="7" fill="#3b6978"/>
-  <text x="118" y="153" class="badge">第 2 关：规则</text>
-  <text x="482" y="140" class="h">Starlark execpolicy 静态确定性裁决（含加载期内联单测）</text>
-  <text x="482" y="165" class="mono">最严优先聚合：forbidden (秒拒) &gt; prompt (必审) &gt; allow (放行)</text>
+  <!-- Funnel Stage 2 -->
+  <rect x="50" y="100" width="392" height="58" rx="9" fill="#e2ecf3" stroke="#82afbf" stroke-width="1.6"/>
+  <rect x="64" y="113" width="104" height="32" rx="6" fill="#395d79"/>
+  <text x="116" y="134" class="mid w" style="font-size:14.5px">2. 静态规则</text>
+  <text x="306" y="126" class="mid" style="font-weight:700">Starlark execpolicy</text>
+  <text x="306" y="146" class="mid mono" style="fill:#395d79">forbidden &gt; prompt &gt; allow</text>
 
-  <path d="M410 184v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <!-- Stage 2 Early Exit -->
+  <path d="M442 129h40" fill="none" stroke="#a13c26" stroke-width="2.2" marker-end="url(#mdr)"/>
+  <rect x="488" y="106" width="168" height="46" rx="7" fill="#f9e1d5" stroke="#c96442"/>
+  <text x="572" y="135" class="mid" style="font-weight:700;fill:#a13c26;font-size:15px">✕ forbidden 秒拒</text>
 
-  <rect x="56" y="206" width="708" height="72" rx="11" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <rect x="72" y="222" width="128" height="40" rx="7" fill="#096e60"/>
-  <text x="136" y="247" class="badge">第 3 关：沙箱</text>
-  <text x="482" y="234" class="h">OS 原生内核沙箱执行或检测越界诉求</text>
-  <text x="482" y="259" style="font-size:14px">界内操作零弹窗静默完成；主动越界或触发 SandboxDenial 转入第 4 关</text>
+  <path d="M246 158v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mdf)"/>
 
-  <path d="M410 278v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#fd)"/>
+  <!-- Funnel Stage 3 -->
+  <rect x="68" y="180" width="356" height="58" rx="9" fill="#e4f2ec" stroke="#6da997" stroke-width="1.6"/>
+  <rect x="82" y="193" width="104" height="32" rx="6" fill="#066a60"/>
+  <text x="134" y="214" class="mid w" style="font-size:14.5px">3. 内核沙箱</text>
+  <text x="305" y="206" class="mid" style="font-weight:700;font-size:15px">Seatbelt / bwrap / MXC</text>
+  <text x="305" y="226" class="mid" style="font-size:13.5px;fill:#066a60">越界触发 SandboxDenial</text>
 
-  <rect x="74" y="300" width="672" height="86" rx="11" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <rect x="90" y="317" width="128" height="52" rx="7" fill="#9c452b"/>
-  <text x="154" y="340" class="badge">第 4 关：陪审</text>
-  <text x="154" y="359" class="badge" style="font-size:12.5px;font-weight:500">AI + 人类兜底</text>
-  <text x="482" y="328" class="h" style="fill:#8f3921">Guardian 独立审查子会话 &amp; 人类 7 态审批</text>
-  <text x="482" y="353" style="font-size:14.2px">低风险且契合人类原意 → Guardian 自动放行保心流</text>
-  <text x="482" y="374" style="font-size:14.2px">高危或疑似注入 → 阻断告警 / 交人类拍板并可沉淀新规则</text>
+  <!-- Stage 3 Early Exit -->
+  <path d="M424 209h58" fill="none" stroke="#066a60" stroke-width="2.2" marker-end="url(#mdg)"/>
+  <rect x="488" y="186" width="168" height="46" rx="7" fill="#d9eee6" stroke="#6da997"/>
+  <text x="572" y="215" class="mid" style="font-weight:700;fill:#066a60;font-size:15px">✓ 界内静默完成</text>
+
+  <path d="M246 238v16" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mdf)"/>
+
+  <!-- Funnel Stage 4 (narrowest tip) -->
+  <rect x="102" y="260" width="288" height="64" rx="9" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.6"/>
+  <rect x="116" y="276" width="104" height="32" rx="6" fill="#9c452b"/>
+  <text x="168" y="297" class="mid w" style="font-size:14.5px">4. 越界陪审</text>
+  <text x="306" y="287" class="mid" style="font-weight:700;fill:#9c452b">Guardian AI</text>
+  <text x="306" y="309" class="mid" style="font-size:13.5px;fill:#645f56">或 7 态人工审批弹窗</text>
+
+  <!-- Stage 4 Side Modal Mockup -->
+  <path d="M390 292h92" fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mdf)"/>
+  <rect x="488" y="262" width="168" height="60" rx="7" fill="#fffef8" stroke="#cfb474"/>
+  <rect x="502" y="276" width="64" height="32" rx="5" fill="#066a60"/>
+  <text x="534" y="297" class="mid w" style="font-size:13.5px">批准</text>
+  <rect x="578" y="276" width="64" height="32" rx="5" fill="#f4ead0" stroke="#cfb474"/>
+  <text x="610" y="297" class="mid" style="font-size:13.5px;font-weight:600">存规则</text>
 </svg>

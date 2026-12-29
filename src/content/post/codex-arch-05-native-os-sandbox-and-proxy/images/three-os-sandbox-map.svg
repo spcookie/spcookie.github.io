@@ -1,51 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 820 384" width="1230" height="576" role="img" aria-labelledby="os3">
-  <title id="os3">统一 PermissionProfile 向三大操作系统内核沙箱的翻译映射：macOS Seatbelt SBPL、Linux bubblewrap 加 seccomp-bpf、Windows MXC</title>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" viewBox="0 0 680 342" width="1020" height="513" role="img" aria-labelledby="os3">
+  <title id="os3">统一 PermissionProfile 经企业策略求交集后，分别映射为 macOS Seatbelt、Linux bwrap+seccomp 与 Windows MXC 原生沙箱</title>
   <style>
-    text{font:15.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
-    .h{font-weight:650;font-size:19.5px}
-    .mono{font:600 14.2px ui-monospace,Menlo,Consolas,monospace}
+    text{font:16.5px system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#233f47;text-anchor:middle}
+    .mono{font:600 13.5px ui-monospace,Menlo,Consolas,monospace}
+    .h{font-weight:700;font-size:18.5px}
   </style>
   <defs>
-    <marker id="so" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+    <marker id="mos" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path d="M0 0L7 3.5 0 7Z" fill="#40636a"/>
     </marker>
   </defs>
-  <rect width="820" height="384" fill="#fbf8f0"/>
+  <rect width="680" height="342" fill="#fcf9f1"/>
 
-  <rect x="66" y="20" width="688" height="78" rx="12" fill="#e0eef3" stroke="#82afbf" stroke-width="1.5"/>
-  <text x="410" y="50" class="h">统一权限契约：PermissionProfile + SandboxManager</text>
-  <text x="410" y="78" class="mono">config.toml [permissions.*] 递归表合并 ∩ requirements.toml 企业强制上限</text>
+  <!-- Top Policy Intersection Bar -->
+  <rect x="74" y="18" width="532" height="62" rx="10" fill="#e2ecf3" stroke="#82afbf" stroke-width="1.6"/>
+  <text x="340" y="44" class="h">PermissionProfile（统一权限契约）</text>
+  <text x="340" y="67" class="mono" style="fill:#395d79">config.toml ∩ requirements.toml (企业硬上限)</text>
 
-  <g fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#so)">
-    <path d="M230 98l-80 36"/>
-    <path d="M410 98v36"/>
-    <path d="M590 98l80 36"/>
+  <g fill="none" stroke="#40636a" stroke-width="2.2" marker-end="url(#mos)">
+    <path d="M210 80l-86 34"/><path d="M340 80v34"/><path d="M470 80l86 34"/>
   </g>
 
-  <rect x="20" y="140" width="248" height="222" rx="12" fill="#f4ead0" stroke="#cfb474" stroke-width="1.5"/>
-  <text x="144" y="170" class="h">macOS</text>
-  <text x="144" y="195" class="mono">Seatbelt (SBPL)</text>
-  <rect x="32" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#cfb474"/>
-  <text x="144" y="240" class="mono">/usr/bin/sandbox-exec</text>
-  <text x="144" y="266" style="font-size:13.8px">(deny default) 默认全拒</text>
-  <text x="144" y="292" style="font-size:13.8px">-DWRITABLE_ROOT 参数注入</text>
-  <text x="144" y="318" style="font-size:13.8px">仅放行本地代理监听端口</text>
+  <!-- 1. macOS -->
+  <rect x="20" y="120" width="200" height="202" rx="10" fill="#f4ead0" stroke="#cfb474" stroke-width="1.6"/>
+  <text x="120" y="149" class="h">macOS</text>
+  <rect x="36" y="162" width="168" height="28" rx="5" fill="#8c6d32"/>
+  <text x="120" y="181" class="mono" style="fill:#fff">Seatbelt (SBPL)</text>
+  <rect x="36" y="200" width="168" height="106" rx="7" fill="#fffef8" stroke="#cfb474"/>
+  <text x="120" y="226" class="mono" style="fill:#a13c26">(deny default)</text>
+  <text x="120" y="254" style="font-size:14px;fill:#066a60;font-weight:600">✓ 注入可写根目录</text>
+  <text x="120" y="282" style="font-size:14px">🔒 仅放行本地代理</text>
 
-  <rect x="286" y="140" width="248" height="222" rx="12" fill="#e4f2ec" stroke="#6da997" stroke-width="1.5"/>
-  <text x="410" y="170" class="h" style="fill:#065f4e">Linux</text>
-  <text x="410" y="195" class="mono">bwrap + seccomp-bpf</text>
-  <rect x="298" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#6da997"/>
-  <text x="410" y="240" class="mono">codex-linux-sandbox</text>
-  <text x="410" y="266" style="font-size:13.8px">Mount/PID/IPC/Net 隔离</text>
-  <text x="410" y="292" style="font-size:13.8px">动态编译 BPF 滤系统调用</text>
-  <text x="410" y="318" style="font-size:13.8px">Unix FD 跨命名空间桥接</text>
+  <!-- 2. Linux -->
+  <rect x="240" y="120" width="200" height="202" rx="10" fill="#e4f2ec" stroke="#6da997" stroke-width="1.6"/>
+  <text x="340" y="149" class="h" style="fill:#066a60">Linux</text>
+  <rect x="256" y="162" width="168" height="28" rx="5" fill="#066a60"/>
+  <text x="340" y="181" class="mono" style="fill:#fff">bwrap + seccomp</text>
+  <rect x="256" y="200" width="168" height="106" rx="7" fill="#fffef8" stroke="#6da997"/>
+  <text x="340" y="226" class="mono" style="fill:#066a60">unshare Net/PID</text>
+  <text x="340" y="254" style="font-size:14px;fill:#a13c26;font-weight:600">🔒 只读锁死 .git</text>
+  <text x="340" y="282" style="font-size:14px">🔑 FD 跨空间桥接</text>
 
-  <rect x="552" y="140" width="248" height="222" rx="12" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.5"/>
-  <text x="676" y="170" class="h" style="fill:#8f3921">Windows</text>
-  <text x="676" y="195" class="mono">MXC 原生进程隔离</text>
-  <rect x="564" y="212" width="224" height="132" rx="8" fill="#fffdf8" stroke="#d59b84"/>
-  <text x="676" y="240" class="mono">codex-mxc-sandbox</text>
-  <text x="676" y="266" style="font-size:13.8px">免管理员 UAC 提权启动</text>
-  <text x="676" y="292" style="font-size:13.8px">零宿主机 ACL/防火墙残留</text>
-  <text x="676" y="318" style="font-size:13.8px">禁用剪贴板与输入注入</text>
+  <!-- 3. Windows -->
+  <rect x="460" y="120" width="200" height="202" rx="10" fill="#f8e7dd" stroke="#d59b84" stroke-width="1.6"/>
+  <text x="560" y="149" class="h" style="fill:#9c452b">Windows</text>
+  <rect x="476" y="162" width="168" height="28" rx="5" fill="#9c452b"/>
+  <text x="560" y="181" class="mono" style="fill:#fff">MXC 原生容器</text>
+  <rect x="476" y="200" width="168" height="106" rx="7" fill="#fffef8" stroke="#d59b84"/>
+  <text x="560" y="226" style="font-size:14px;font-weight:600;fill:#066a60">✓ 免 UAC 提权</text>
+  <text x="560" y="254" style="font-size:14px">零 ACL/防火墙残留</text>
+  <text x="560" y="282" style="font-size:14px;fill:#a13c26">✕ 禁剪贴板/注入</text>
 </svg>
