@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">柔光（Bloom）的光学路径：强光在穿过老镜头镜片与镀膜时发生全通道漫射，在底片前方形成与光源同色的柔和雾气</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">镜头前的雾气：柔光（Bloom）在哪发生？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#395D79" text-anchor="end" class="mono">Linear RGB Bloom</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Optical Cross-section -->
+  <rect x="26" y="82" width="346" height="278" rx="8" fill="#FFFEF8" stroke="#395D79" stroke-width="1.6"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#395D79">光学位置：在到达底片之前散开</text>
+
+  <!-- Incoming Bright Light Source -->
+  <circle cx="68" cy="216" r="14" fill="#F6E6BD" stroke="#8C5917" stroke-width="1.8"/>
+  <text x="68" y="254" font-size="14" font-weight="650" fill="#2F302C" text-anchor="middle">强光源</text>
+
+  <!-- Lens Element -->
+  <path d="M156 142C174 182 174 250 156 290C138 250 138 182 156 142Z" fill="#E2ECF3" stroke="#395D79" stroke-width="1.8"/>
+  <text x="156" y="314" font-size="14" font-weight="700" fill="#395D79" text-anchor="middle">镜头镀膜 / 柔焦镜</text>
+
+  <!-- Film Plane on Right -->
+  <rect x="292" y="138" width="22" height="156" rx="3" fill="#EAE4D7" stroke="#645F56" stroke-width="1.4"/>
+  <rect x="314" y="138" width="10" height="156" fill="#313C3C"/>
+  <text x="308" y="314" font-size="14" font-weight="650" fill="#2F302C" text-anchor="middle">胶卷药膜</text>
+
+  <!-- Wide RGB Scattered Cone Rays -->
+  <path d="M82 216H144" fill="none" stroke="#8C5917" stroke-width="3" stroke-linecap="round"/>
+  <path d="M168 216L292 156L292 276Z" fill="#E2ECF3" fill-opacity="0.65"/>
+  <path d="M168 216H290" fill="none" stroke="#8C5917" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M168 208L290 166M168 224L290 266" fill="none" stroke="#395D79" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <text x="226" y="148" font-size="12.5" font-weight="650" fill="#395D79" text-anchor="middle">R·G·B 全通道散射</text>
+
+  <text x="199" y="343" font-size="13" font-weight="550" fill="#645F56" text-anchor="middle" class="mono">blur_large(max(0, RGB_lin - threshold))</text>
+
+  <!-- Right Card: Night Lamp Visual Appearance -->
+  <rect x="388" y="82" width="206" height="278" rx="8" fill="#FFFEF8" stroke="#395D79" stroke-width="1.6"/>
+  <text x="406" y="112" font-size="18" font-weight="700" fill="#395D79">夜间灯牌观感</text>
+
+  <rect x="408" y="128" width="166" height="154" rx="6" fill="#22282D"/>
+  <!-- Wide Soft Milky Same-Color Mist -->
+  <circle cx="491" cy="205" r="58" fill="#FDF8EC" fill-opacity="0.10"/>
+  <circle cx="491" cy="205" r="42" fill="#FDF8EC" fill-opacity="0.18"/>
+  <circle cx="491" cy="205" r="27" fill="#FDF8EC" fill-opacity="0.34"/>
+  <!-- Bright White Neon Sign Bar -->
+  <rect x="457" y="197" width="68" height="16" rx="8" fill="#FFFDF8"/>
+
+  <text x="491" y="308" font-size="15" font-weight="700" fill="#395D79" text-anchor="middle">大范围乳白柔和雾气</text>
+  <text x="491" y="332" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">颜色与灯本身一致</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">柔光像隔着薄雾看灯：白灯泛白雾，用来烘托柔和的空气感</text>
+</svg>

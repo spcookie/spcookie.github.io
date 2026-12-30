@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">辉光（Halation）的光学路径：刺眼强光射穿感蓝、感绿、感红三层药膜，红光到达透明片基背板后反弹回最底部的感红层，在强光源边缘渗出一圈紧致的红橙色光圈</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">灯牌边的红晕：辉光（Halation）从哪来？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">Red-Channel PSF</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Film Cross-section Back-reflection -->
+  <rect x="26" y="82" width="346" height="278" rx="8" fill="#FFFEF8" stroke="#A13C26" stroke-width="1.6"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#A13C26">光学位置：刺穿药膜，从底片背板反弹</text>
+
+  <!-- Incoming Piercing Ray -->
+  <path d="M48 214H154" fill="none" stroke="#8C5917" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="92" y="198" font-size="14" font-weight="700" fill="#2F302C" text-anchor="middle">刺眼强光</text>
+
+  <!-- 3 Emulsion Layers + Film Base (x: 156..312) -->
+  <!-- Blue-sensitive layer -->
+  <rect x="156" y="136" width="32" height="156" fill="#DCE8F2" stroke="#9BB6CC" stroke-width="1.2"/>
+  <text x="172" y="310" font-size="13" font-weight="650" fill="#395D79" text-anchor="middle">感蓝</text>
+  <!-- Green-sensitive layer -->
+  <rect x="190" y="136" width="32" height="156" fill="#DFEFE7" stroke="#96C2AD" stroke-width="1.2"/>
+  <text x="206" y="310" font-size="13" font-weight="650" fill="#066A60" text-anchor="middle">感绿</text>
+  <!-- Red-sensitive layer -->
+  <rect x="224" y="136" width="36" height="156" fill="#F9E3DC" stroke="#D99B8C" stroke-width="1.4"/>
+  <text x="242" y="310" font-size="13" font-weight="700" fill="#A13C26" text-anchor="middle">感红</text>
+  <!-- Clear Film Base -->
+  <rect x="262" y="136" width="46" height="156" rx="3" fill="#EFECE4" stroke="#645F56" stroke-width="1.6"/>
+  <text x="285" y="310" font-size="13" font-weight="700" fill="#2F302C" text-anchor="middle">片基</text>
+
+  <!-- Penetrating Ray & Red Bounce Back into Red Layer -->
+  <path d="M156 214H305" fill="none" stroke="#C94A32" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bounce-back Red Rays Re-exposing Surrounding Red Emulsion -->
+  <path d="M305 214L242 162M305 214L242 266" fill="none" stroke="#C94A32" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="242" cy="162" r="7" fill="#D94E34" fill-opacity="0.45"/>
+  <circle cx="242" cy="266" r="7" fill="#D94E34" fill-opacity="0.45"/>
+  <circle cx="305" cy="214" r="4.5" fill="#A13C26"/>
+  <text x="338" y="198" font-size="12" font-weight="650" fill="#A13C26" text-anchor="middle">无黑碳层</text>
+  <text x="338" y="216" font-size="12" font-weight="650" fill="#A13C26" text-anchor="middle">红光反弹</text>
+  <text x="338" y="234" font-size="12" font-weight="650" fill="#A13C26" text-anchor="middle">二次曝光</text>
+
+  <text x="199" y="343" font-size="13" font-weight="550" fill="#645F56" text-anchor="middle" class="mono">psf_2scale(max(0, R_lin - high_knee))</text>
+
+  <!-- Right Card: Night Lamp Visual Appearance -->
+  <rect x="388" y="82" width="206" height="278" rx="8" fill="#FFFEF8" stroke="#A13C26" stroke-width="1.6"/>
+  <text x="406" y="112" font-size="18" font-weight="700" fill="#A13C26">夜间灯牌观感</text>
+
+  <rect x="408" y="128" width="166" height="154" rx="6" fill="#22282D"/>
+  <!-- Outer Soft Crimson Bleed + Tight Red-Orange Rim Halo -->
+  <rect x="441" y="181" width="100" height="48" rx="24" fill="#C93B24" fill-opacity="0.22"/>
+  <rect x="448" y="188" width="86" height="34" rx="17" fill="#E05336" fill-opacity="0.52"/>
+  <rect x="453" y="193" width="76" height="24" rx="12" fill="#F07B48" fill-opacity="0.78"/>
+  <!-- Crisp White-Warm Neon Core -->
+  <rect x="457" y="197" width="68" height="16" rx="8" fill="#FFFDF8"/>
+
+  <text x="491" y="308" font-size="15" font-weight="700" fill="#A13C26" text-anchor="middle">紧贴边缘渗出红橙光圈</text>
+  <text x="491" y="332" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">只对刺眼真光源触发</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">红光穿透最深：反弹回来只把感红层照亮一圈，白云白墙不该泛红</text>
+</svg>

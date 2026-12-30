@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">假颗粒与数码白噪声：按固定像素网格均匀叠加随机噪点，暗部冒出红绿杂色，高光发脏，且物体锯齿边缘依然生硬</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">放大看纹理：为什么普通噪点贴图很假？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">pixel + rand()</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: 8x Zoom Pixel Grid Cross-section -->
+  <rect x="26" y="82" width="310" height="280" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#2F302C">局部放大（暗部 → 亮部交界）</text>
+
+  <!-- 3 Brightness Columns in Rigid Pixel Grid (x: 46..316, y: 128..296, cell 30x28) -->
+  <!-- Dark Zone (3 cols: 46..136) -->
+  <rect x="46" y="128" width="90" height="168" fill="#2B2C29"/>
+  <!-- Midtone Zone (3 cols: 136..226) -->
+  <rect x="136" y="128" width="90" height="168" fill="#9A9488"/>
+  <!-- Highlight Zone (3 cols: 226..316) -->
+  <rect x="226" y="128" width="90" height="168" fill="#F8F5EE"/>
+
+  <!-- Colored Digital Chroma Speckles in Dark Zone -->
+  <rect x="46" y="128" width="30" height="28" fill="#7D3248"/>
+  <rect x="106" y="156" width="30" height="28" fill="#2D6A4F"/>
+  <rect x="76" y="184" width="30" height="28" fill="#3B5482"/>
+  <rect x="46" y="240" width="30" height="28" fill="#2F6F54"/>
+  <rect x="106" y="268" width="30" height="28" fill="#8A384E"/>
+
+  <!-- Uniform Random Squares in Midtone -->
+  <rect x="136" y="156" width="30" height="28" fill="#7F7A6F"/>
+  <rect x="196" y="128" width="30" height="28" fill="#B6B0A3"/>
+  <rect x="166" y="212" width="30" height="28" fill="#7A756B"/>
+  <rect x="136" y="268" width="30" height="28" fill="#B3ADA0"/>
+  <rect x="196" y="240" width="30" height="28" fill="#827C71"/>
+
+  <!-- Dirty Gray Speckles Sitting on Pure Highlight -->
+  <rect x="256" y="128" width="30" height="28" fill="#D5CFC3"/>
+  <rect x="226" y="184" width="30" height="28" fill="#CFC8BB"/>
+  <rect x="286" y="212" width="30" height="28" fill="#D6D0C4"/>
+  <rect x="256" y="268" width="30" height="28" fill="#CECBC2"/>
+
+  <!-- Rigid Pixel Grid Lines & Harsh Digital Staircase Boundary -->
+  <path d="M76 128V296M106 128V296M136 128V296M166 128V296M196 128V296M226 128V296M256 128V296M286 128V296M46 156H316M46 184H316M46 212H316M46 240H316M46 268H316" fill="none" stroke="#B8B1A3" stroke-width="0.9" stroke-opacity="0.65"/>
+  <path d="M136 128V296M226 128V296" fill="none" stroke="#A13C26" stroke-width="2.2"/>
+  <rect x="46" y="128" width="270" height="168" fill="none" stroke="#645F56" stroke-width="1.4"/>
+
+  <text x="91" y="318" font-size="14" font-weight="700" fill="#A13C26" text-anchor="middle">暗部冒红绿彩噪</text>
+  <text x="181" y="318" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">网格方块感</text>
+  <text x="271" y="318" font-size="14" font-weight="700" fill="#A13C26" text-anchor="middle">纯白处也发脏</text>
+  <text x="181" y="344" font-size="14" font-weight="550" fill="#2F302C" text-anchor="middle">交界线依旧刀刻般僵硬</text>
+
+  <!-- Right Card: Flat/Shadow-heavy Distribution -->
+  <rect x="352" y="82" width="242" height="280" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="370" y="112" font-size="18" font-weight="700" fill="#2F302C">噪点强度分布</text>
+
+  <path d="M382 142V266H568" fill="none" stroke="#645F56" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Flat overlay noise line -->
+  <text x="476" y="154" font-size="13.5" font-weight="700" fill="#A13C26" text-anchor="middle">简单噪点贴图：全图一刀切</text>
+  <path d="M388 165H564" fill="none" stroke="#A13C26" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- High ISO sensor noise line -->
+  <path d="M388 188C432 204 484 226 564 238" fill="none" stroke="#395D79" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <text x="476" y="254" font-size="13" font-weight="600" fill="#395D79" text-anchor="middle">数码高 ISO：越暗底噪越脏</text>
+
+  <text x="392" y="288" font-size="14" font-weight="500" fill="#645F56">纯黑</text>
+  <text x="475" y="288" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">中间调</text>
+  <text x="558" y="288" font-size="14" font-weight="500" fill="#645F56" text-anchor="end">纯白</text>
+
+  <rect x="370" y="304" width="206" height="42" rx="6" fill="#F9E6DF"/>
+  <text x="473" y="330" font-size="14" font-weight="650" fill="#A13C26" text-anchor="middle">单像素独立随机，没有团簇质感</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">撒胡椒粉式噪点：浮在清晰数码图表面，暗部发花、白处显脏</text>
+</svg>

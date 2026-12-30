@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">欠曝与褪色灰雾：暗部光线未越过感光门槛，冲扫时强行抬升黑位，使纯黑浮起变成一层灰蒙蒙的复古雾感</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="24" font-weight="700" fill="#2F302C">灰蒙蒙的“褪色感”，是怎么来的？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#8C5917" text-anchor="end" class="mono">Black Point Lift</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Lifted Black Point Curve -->
+  <rect x="26" y="82" width="368" height="278" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#8C5917">冲扫提亮后亮度</text>
+  <text x="376" y="112" font-size="15" font-weight="500" fill="#645F56" text-anchor="end">黑位下不去</text>
+
+  <!-- Lifted Fog Band -->
+  <rect x="78" y="270" width="294" height="40" fill="#F6E6BD"/>
+  <path d="M78 270H372" fill="none" stroke="#8C5917" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="225" y="295" font-size="14" font-weight="700" fill="#8C5917" text-anchor="middle">片基灰雾层（原本无细节的死黑被整体拉灰）</text>
+
+  <!-- Axes -->
+  <path d="M78 132H372" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+  <path d="M78 221H372" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+  <path d="M78 124V310H374" fill="none" stroke="#645F56" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="68" y="137" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">1.0</text>
+  <text x="68" y="226" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.5</text>
+  <text x="68" y="274" font-size="14" font-weight="700" fill="#8C5917" text-anchor="end" class="mono">0.2</text>
+  <text x="68" y="314" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.0</text>
+
+  <!-- Reference Normal S-Curve -->
+  <path d="M78 308C122 307 148 292 178 248C208 204 232 166 276 149C312 136 344 134 372 133" fill="none" stroke="#D7D0C3" stroke-width="1.8" stroke-dasharray="4 4"/>
+
+  <!-- Lifted Toe / Faded Curve -->
+  <path d="M78 270C132 270 162 263 196 232C232 198 262 166 308 150C336 141 356 139 372 138" fill="none" stroke="#8C5917" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="132" cy="269" r="5.5" fill="#8C5917" stroke="#FFFEF8" stroke-width="1.8"/>
+  <text x="86" y="248" font-size="14" font-weight="700" fill="#8C5917">未达唤醒门槛</text>
+
+  <text x="92" y="336" font-size="14" font-weight="650" fill="#8C5917">欠曝暗部</text>
+  <text x="216" y="336" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">中间调</text>
+  <text x="344" y="336" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">高光</text>
+  <text x="225" y="353" font-size="14" font-weight="550" fill="#645F56" text-anchor="middle">对数进光量 log(E) →</text>
+
+  <!-- Right Card: Visual Scene Preview -->
+  <rect x="410" y="82" width="184" height="278" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="428" y="112" font-size="18" font-weight="700" fill="#8C5917">画面观感</text>
+  <rect x="428" y="128" width="148" height="150" rx="6" fill="#DEDAD0" stroke="#D7D0C3" stroke-width="1.2"/>
+  <circle cx="524" cy="166" r="21" fill="#EFE4C8"/>
+  <path d="M444 198C444 187 454 180 467 180C474 171 487 168 498 172C508 176 514 186 512 196H454C448 196 444 201 444 198Z" fill="#ECE6D8"/>
+  <!-- Milky Lifted Shadow Rooftop -->
+  <path d="M428 242L468 220L502 238L542 214L576 232V278H428Z" fill="#66635B"/>
+  <rect x="454" y="246" width="12" height="16" fill="#D8BC84"/>
+  <!-- Subtle Gritty Fog Dots in Shadow -->
+  <circle cx="446" cy="262" r="1.4" fill="#8A857A"/>
+  <circle cx="478" cy="256" r="1.3" fill="#8A857A"/>
+  <circle cx="514" cy="266" r="1.5" fill="#8A857A"/>
+  <circle cx="548" cy="252" r="1.4" fill="#8A857A"/>
+  <circle cx="562" cy="268" r="1.2" fill="#8A857A"/>
+  <text x="502" y="306" font-size="15" font-weight="700" fill="#8C5917" text-anchor="middle">暗部发灰，像洗旧的布</text>
+  <text x="502" y="330" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">欠曝硬拉出来的“复古雾”</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">胶片怕欠曝：暗处没唤醒银盐，后期硬提亮只会把纯黑拉成灰雾</text>
+</svg>

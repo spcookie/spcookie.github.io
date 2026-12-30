@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">数码传感器的线性响应：亮度随进光量直线上升，触及上限 1.0 后被直接截断削平，高光细节合并成一片纯白</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">强光进来时，数码为何容易“死白”？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">clamp(E, 0.0, 1.0)</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Tone Response Curve -->
+  <rect x="26" y="82" width="368" height="278" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#2F302C">记录亮度</text>
+  <text x="376" y="112" font-size="15" font-weight="500" fill="#645F56" text-anchor="end">上限 1.0（255 满溢）</text>
+
+  <!-- Clipped Highlight Zone -->
+  <rect x="268" y="132" width="104" height="178" fill="#F9E6DF"/>
+  <text x="320" y="218" font-size="15" font-weight="650" fill="#A13C26" text-anchor="middle">溢出截断区</text>
+  <text x="320" y="240" font-size="14" font-weight="500" fill="#A13C26" text-anchor="middle">云层与灯芯同白</text>
+
+  <!-- Axes & Ceiling -->
+  <path d="M78 132H372" fill="none" stroke="#A13C26" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M78 221H372" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+  <path d="M78 124V310H374" fill="none" stroke="#645F56" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="68" y="137" font-size="15" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">1.0</text>
+  <text x="68" y="226" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.5</text>
+  <text x="68" y="314" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.0</text>
+
+  <!-- Digital Linear + Hard Clip Curve -->
+  <path d="M78 310L268 132H372" fill="none" stroke="#A13C26" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="268" cy="132" r="6" fill="#A13C26" stroke="#FFFEF8" stroke-width="2"/>
+  <text x="174" y="154" font-size="15" font-weight="700" fill="#A13C26">撞墙切平</text>
+
+  <text x="92" y="336" font-size="14" font-weight="500" fill="#645F56">暗部</text>
+  <text x="210" y="336" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">中间调</text>
+  <text x="344" y="336" font-size="14" font-weight="600" fill="#A13C26" text-anchor="middle">强高光</text>
+  <text x="225" y="353" font-size="14" font-weight="550" fill="#645F56" text-anchor="middle">场景真实进光量 →</text>
+
+  <!-- Right Card: Visual Scene Preview -->
+  <rect x="410" y="82" width="184" height="278" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="428" y="112" font-size="18" font-weight="700" fill="#2F302C">画面观感</text>
+  <rect x="428" y="128" width="148" height="150" rx="6" fill="#CFE0EC" stroke="#D7D0C3" stroke-width="1.2"/>
+  <!-- Merged Flat White Blob (Sun + Clouds clipped together) -->
+  <path d="M446 196C446 178 460 166 477 166C483 150 500 140 518 140C542 140 560 158 560 180C560 198 547 210 528 210H462C452 210 446 204 446 196Z" fill="#FFFFFF" stroke="#A13C26" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="504" y="182" font-size="14" font-weight="700" fill="#A13C26" text-anchor="middle">死白一片</text>
+  <!-- Rooftop Silhouette -->
+  <path d="M428 242L468 220L502 238L542 214L576 232V278H428Z" fill="#2C3539"/>
+  <rect x="454" y="246" width="12" height="16" fill="#F2C879"/>
+  <text x="502" y="306" font-size="15" font-weight="650" fill="#2F302C" text-anchor="middle">太阳与云层糊成一团</text>
+  <text x="502" y="330" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">暗部虽干净，亮部刺眼</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">水杯接满直接溢出：超过上限的光线全部变成同一种纯白</text>
+</svg>

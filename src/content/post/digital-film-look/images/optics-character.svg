@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 446" width="930" height="669">
+  <title id="title">现代计算摄影采用高频过冲白边锐化与抠图高斯模糊；胶片光学则表现为压高频提中频的油润边缘、圆盘弥散圆散景、径向微色差与余弦四次方自然暗角</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="446" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">为什么拍得“太清楚”，反而有塑料感？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#066A60" text-anchor="end" class="mono">MTF · Bokeh · CA</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Digital / Computational Look -->
+  <rect x="26" y="80" width="274" height="308" rx="8" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.4"/>
+  <text x="44" y="110" font-size="18" font-weight="700" fill="#A13C26">现代数码 / 手机计算摄影</text>
+  <path d="M44 123H282" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+
+  <!-- Row 1: USM Overshoot Edge Profile -->
+  <text x="44" y="146" font-size="15" font-weight="700" fill="#2F302C">1. 高频算法锐化（描白边）</text>
+  <path d="M52 194H124L134 210L148 162L160 176H256" fill="none" stroke="#A13C26" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="212" y="198" font-size="13" font-weight="650" fill="#A13C26" text-anchor="middle">过冲白边刺眼</text>
+
+  <!-- Row 2: Fake Gaussian Blur & Cutout -->
+  <text x="44" y="236" font-size="15" font-weight="700" fill="#2F302C">2. 抠图高斯涂抹（无光斑）</text>
+  <circle cx="96" cy="268" r="19" fill="#9AAAB8" fill-opacity="0.22"/>
+  <circle cx="96" cy="268" r="11" fill="#9AAAB8" fill-opacity="0.45"/>
+  <circle cx="96" cy="268" r="5" fill="#9AAAB8" fill-opacity="0.80"/>
+  <text x="132" y="264" font-size="13" font-weight="500" fill="#645F56">中心亮、边缘散成雾</text>
+  <text x="132" y="283" font-size="13" font-weight="500" fill="#645F56">发丝与背景一刀切</text>
+
+  <!-- Row 3: Flat Corners & Perfect Pixel Alignment -->
+  <text x="44" y="322" font-size="15" font-weight="700" fill="#2F302C">3. 完美校正与全平亮度</text>
+  <rect x="44" y="334" width="238" height="38" rx="5" fill="#F9E6DF"/>
+  <text x="163" y="358" font-size="13" font-weight="600" fill="#A13C26" text-anchor="middle">多帧 HDR 抹平光影，细节干瘪</text>
+
+  <!-- Right Card: Analog Lens & Emulsion Character -->
+  <rect x="320" y="80" width="274" height="308" rx="8" fill="#FFFEF8" stroke="#066A60" stroke-width="1.6"/>
+  <text x="338" y="110" font-size="18" font-weight="700" fill="#066A60">胶片老镜头 + 药膜脾气</text>
+  <path d="M338 123H576" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+
+  <!-- Row 1: Film Acutance (Soft High-Freq, Strong Mid-Freq) -->
+  <text x="338" y="146" font-size="15" font-weight="700" fill="#2F302C">1. 油润锐度（压高频 · 提中频）</text>
+  <path d="M346 196C388 196 412 198 424 182C436 166 454 170 550 170" fill="none" stroke="#066A60" stroke-width="3" stroke-linecap="round"/>
+  <text x="500" y="196" font-size="13" font-weight="700" fill="#066A60" text-anchor="middle">轮廓润泽无白边</text>
+
+  <!-- Row 2: Disk Bokeh Kernel (CoC) -->
+  <text x="338" y="236" font-size="15" font-weight="700" fill="#2F302C">2. 物理散景（弥散圆盘核）</text>
+  <circle cx="382" cy="268" r="16" fill="#F6E6BD" fill-opacity="0.75" stroke="#DFC07C" stroke-width="1.6"/>
+  <circle cx="404" cy="264" r="13" fill="#E5F1EE" fill-opacity="0.75" stroke="#8FBDB3" stroke-width="1.5"/>
+  <text x="430" y="264" font-size="13" font-weight="600" fill="#066A60">光斑边缘圆润饱满</text>
+  <text x="430" y="283" font-size="13" font-weight="500" fill="#645F56">随距离连续融化</text>
+
+  <!-- Row 3: Radial UV Chromatic Aberration + Cos^4 Vignette -->
+  <text x="338" y="322" font-size="15" font-weight="700" fill="#2F302C">3. 径向微色差 + 自然暗角</text>
+  <rect x="338" y="334" width="238" height="38" rx="5" fill="#E5F1EE"/>
+  <!-- Tiny Red/Cyan Subpixel Fringe Icon -->
+  <circle cx="360" cy="353" r="8" fill="none" stroke="#C94A32" stroke-width="1.6"/>
+  <circle cx="363" cy="353" r="8" fill="none" stroke="#2F7F77" stroke-width="1.6"/>
+  <text x="466" y="358" font-size="13" font-weight="700" fill="#066A60" text-anchor="middle" class="mono">UV ±0.15% · cos⁴(θ) 收光</text>
+
+  <text x="310" y="420" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">胶片镜头不是“糊”，而是抹掉刺眼毛刺、保留立体轮廓与景深呼吸感</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 430" width="930" height="645">
+  <title id="title">胶片的对数 S 型特性曲线：暗部有平缓趾部，高光进入平缓肩部渐近压缩，多容纳数挡强光层次而不死白</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="24" font-weight="700" fill="#2F302C">胶片的高光为什么绵软不刺眼？</text>
+  <text x="594" y="44" font-size="18" font-weight="600" fill="#066A60" text-anchor="end" class="mono">Filmic S-Curve</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Left Card: Tone Response Curve -->
+  <rect x="26" y="82" width="368" height="278" rx="8" fill="#FFFEF8" stroke="#066A60" stroke-width="1.6"/>
+  <text x="44" y="112" font-size="18" font-weight="700" fill="#066A60">冲印后亮度</text>
+  <text x="376" y="112" font-size="15" font-weight="500" fill="#645F56" text-anchor="end">渐近逼近，不硬撞顶</text>
+
+  <!-- Soft Shoulder Highlight Zone -->
+  <rect x="252" y="132" width="120" height="178" fill="#E5F1EE"/>
+  <text x="312" y="218" font-size="15" font-weight="700" fill="#066A60" text-anchor="middle">高光肩部</text>
+  <text x="312" y="240" font-size="14" font-weight="500" fill="#066A60" text-anchor="middle">多留住 2~3 挡层次</text>
+
+  <!-- Axes & Ceiling -->
+  <path d="M78 132H372" fill="none" stroke="#619484" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <path d="M78 221H372" fill="none" stroke="#EAE4D7" stroke-width="1.2"/>
+  <path d="M78 124V310H374" fill="none" stroke="#645F56" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="68" y="137" font-size="15" font-weight="600" fill="#066A60" text-anchor="end" class="mono">1.0</text>
+  <text x="68" y="226" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.5</text>
+  <text x="68" y="314" font-size="15" font-weight="500" fill="#645F56" text-anchor="end" class="mono">0.0</text>
+
+  <!-- Faint Digital Reference Line -->
+  <path d="M78 310L268 132" fill="none" stroke="#D7D0C3" stroke-width="1.8" stroke-dasharray="4 4"/>
+
+  <!-- Filmic S-Curve (Toe -> Midtone Slope -> Shoulder Roll-off) -->
+  <path d="M78 308C122 307 148 292 178 248C208 204 232 166 276 149C312 136 344 134 372 133" fill="none" stroke="#066A60" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="132" cy="296" r="5" fill="#066A60"/>
+  <text x="134" y="278" font-size="14" font-weight="650" fill="#066A60" text-anchor="middle">趾部</text>
+  <circle cx="276" cy="149" r="5.5" fill="#066A60" stroke="#FFFEF8" stroke-width="1.8"/>
+  <text x="272" y="176" font-size="14" font-weight="700" fill="#066A60">肩部缓收</text>
+
+  <text x="92" y="336" font-size="14" font-weight="500" fill="#645F56">暗部</text>
+  <text x="210" y="336" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">中间调</text>
+  <text x="344" y="336" font-size="14" font-weight="650" fill="#066A60" text-anchor="middle">强高光</text>
+  <text x="225" y="353" font-size="14" font-weight="550" fill="#645F56" text-anchor="middle">对数进光量 log(E) →</text>
+
+  <!-- Right Card: Visual Scene Preview -->
+  <rect x="410" y="82" width="184" height="278" rx="8" fill="#FFFEF8" stroke="#066A60" stroke-width="1.6"/>
+  <text x="428" y="112" font-size="18" font-weight="700" fill="#066A60">画面观感</text>
+  <rect x="428" y="128" width="148" height="150" rx="6" fill="#D9E5DC" stroke="#D7D0C3" stroke-width="1.2"/>
+  <!-- Layered Creamy Sun & Distinct Clouds -->
+  <circle cx="524" cy="166" r="27" fill="#F6E6BD"/>
+  <circle cx="524" cy="166" r="18" fill="#FBEFD2"/>
+  <circle cx="524" cy="166" r="9" fill="#FFFDF8"/>
+  <path d="M442 198C442 185 453 177 467 177C474 166 488 162 500 167C512 172 518 183 516 195C514 204 505 209 492 209H456C447 209 442 204 442 198Z" fill="#FAF3E3" stroke="#E2D5BC" stroke-width="1.2"/>
+  <!-- Rooftop Silhouette with Rich Midtone -->
+  <path d="M428 242L468 220L502 238L542 214L576 232V278H428Z" fill="#333B38"/>
+  <rect x="454" y="246" width="12" height="16" fill="#E9BE72"/>
+  <text x="502" y="306" font-size="15" font-weight="700" fill="#066A60" text-anchor="middle">日轮与云边层层过渡</text>
+  <text x="502" y="330" font-size="14" font-weight="500" fill="#645F56" text-anchor="middle">过曝一两挡依然温润</text>
+
+  <text x="310" y="398" font-size="19" font-weight="600" fill="#2F302C" text-anchor="middle">停车场找车位：越接近满员越难进，强光被柔和地压缩下来</text>
+</svg>
