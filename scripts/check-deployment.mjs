@@ -25,7 +25,8 @@ const base = (process.env.BASE_PATH || "/").replace(/\/?$/, "/");
 const site = new URL(base, process.env.SITE_URL || "https://blog.spcookie.top");
 const robots = readFileSync("dist/robots.txt", "utf8");
 assert.ok(robots.includes(`Sitemap: ${new URL("sitemap-index.xml", site)}`));
-const unescapeUrl = (value) => value.replaceAll("&apos;", "'").replaceAll("&#39;", "'").replaceAll("&amp;", "&");
+const unescapeUrl = (value) =>
+	value.replaceAll("&apos;", "'").replaceAll("&#39;", "'").replaceAll("&amp;", "&");
 const sitemap = new Set();
 for (const file of globSync("dist/sitemap-[0-9]*.xml")) {
 	for (const [, loc] of readFileSync(file, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)) {
@@ -37,8 +38,11 @@ for (const file of globSync("dist/sitemap-[0-9]*.xml")) {
 
 function checkSeo(html, path, kind) {
 	const [head] = html.split(/<\/head>|<body\b/i, 1);
-	const canonical = [...head.matchAll(/<link\b(?=[^>]*\brel=["']?canonical\b)[^>]*\bhref=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)]
-		.map(([, double, single, bare]) => unescapeUrl(double ?? single ?? bare));
+	const canonical = [
+		...head.matchAll(
+			/<link\b(?=[^>]*\brel=["']?canonical\b)[^>]*\bhref=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g,
+		),
+	].map(([, double, single, bare]) => unescapeUrl(double ?? single ?? bare));
 	const noindex = /<meta\b(?=[^>]*\bname=["']?robots\b)[^>]*\bnoindex\b/.test(head);
 	const url = new URL(path.slice(1), site).href;
 	const redirect = posts.get(path)?.externalUrl;
@@ -51,7 +55,9 @@ function checkSeo(html, path, kind) {
 		return;
 	}
 
-	const charsets = [...head.matchAll(/<meta\b[^>]*\s(?:charset=|http-equiv=["']?content-type\b)[^>]*>/gi)];
+	const charsets = [
+		...head.matchAll(/<meta\b[^>]*\s(?:charset=|http-equiv=["']?content-type\b)[^>]*>/gi),
+	];
 	assert.equal(charsets.length, 1, path);
 	const [charset] = charsets;
 	assert.match(charset[0], /^<meta\s+charset=(?:"utf-8"|'utf-8'|utf-8)\s*>$/i, path);
@@ -69,9 +75,13 @@ function checkSeo(html, path, kind) {
 		assert.match(head, /property=["']?og:image:alt\b/, path);
 		assert.match(head, /name=["']?twitter:image:alt\b/, path);
 	}
-	const items = [...head.matchAll(/<script type=["']?application\/ld\+json["']?>(.*?)<\/script>/gs)]
-		.map(([, json]) => JSON.parse(json));
-	if (path === "/") assert.equal(items.find((item) => item["@type"] === "WebSite")?.url, url);
+	const items = [
+		...head.matchAll(/<script type=["']?application\/ld\+json["']?>(.*?)<\/script>/gs),
+	].map(([, json]) => JSON.parse(json));
+	if (path === "/") {
+		assert.match(head, /<title>咸小鱼的猫会发光<\/title>/, path);
+		assert.equal(items.find((item) => item["@type"] === "WebSite")?.url, url);
+	}
 	if (kind === "post") {
 		const post = items.find((item) => item["@type"] === "BlogPosting");
 		assert.equal(post?.url, url, path);
