@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" xml:lang="zh-CN" aria-labelledby="title" viewBox="0 0 620 436" width="930" height="654">
+  <title id="title">数字胶片七步标准渲染管线：从屏幕 sRGB 解码进入线性物理光空间，依次经过镜头色差与暗角、药膜频率塑形、红光辉光与柔光、两步冲印 3D LUT 与软膝曲线、画幅银盐颗粒，最后编码回 sRGB</title>
+  <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
+  <rect x="0" y="0" width="620" height="436" fill="#FCF8EF"/>
+  <text x="26" y="44" font-size="21" font-weight="700" fill="#2F302C">数字胶片七步渲染管线（顺序不可颠倒）</text>
+  <text x="594" y="44" font-size="17" font-weight="600" fill="#066A60" text-anchor="end" class="mono">Linear-First Pipeline</text>
+  <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Linear Light Processing Container (Steps 2 - 5) -->
+  <rect x="190" y="74" width="404" height="214" rx="10" fill="#FFFEF8" stroke="#066A60" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="580" y="94" font-size="12.5" font-weight="700" fill="#066A60" text-anchor="end" class="mono">物理线性光工作区 Linear RGB</text>
+
+  <!-- Step 1: Decode -->
+  <rect x="26" y="102" width="146" height="72" rx="7" fill="#F6E6BD" stroke="#D8BE80" stroke-width="1.4"/>
+  <text x="99" y="126" font-size="15.5" font-weight="700" fill="#8C5917" text-anchor="middle">1. 输入解码</text>
+  <text x="99" y="146" font-size="12.5" font-weight="600" fill="#2F302C" text-anchor="middle" class="mono">sRGB → Linear</text>
+  <text x="99" y="163" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">还原真实光子比例</text>
+
+  <!-- Arrow 1 -> Step 2 (drawn above container background) -->
+  <path d="M172 138H203m-5-5 5 5-5 5" fill="none" stroke="#2F302C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2: Lens Optics -->
+  <rect x="206" y="102" width="174" height="72" rx="7" fill="#E2ECF3" stroke="#AFC5D6" stroke-width="1.3"/>
+  <text x="293" y="126" font-size="15.5" font-weight="700" fill="#395D79" text-anchor="middle">2. 镜头光学层</text>
+  <text x="293" y="146" font-size="12.5" font-weight="550" fill="#2F302C" text-anchor="middle">径向微色差 · cos⁴θ 暗角</text>
+  <text x="293" y="163" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">（若有深度图）圆盘散景核</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M380 138H404m-5-5 5 5-5 5" fill="none" stroke="#066A60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3: MTF Acutance -->
+  <rect x="408" y="102" width="172" height="72" rx="7" fill="#E5F1EE" stroke="#9EC7BD" stroke-width="1.3"/>
+  <text x="494" y="126" font-size="15.5" font-weight="700" fill="#066A60" text-anchor="middle">3. 药膜频率塑形</text>
+  <text x="494" y="146" font-size="12.5" font-weight="550" fill="#2F302C" text-anchor="middle">压极高频抹掉数码白边</text>
+  <text x="494" y="163" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">提中频托起油润轮廓</text>
+
+  <!-- Turn-around Arrow 3 -> 4 -->
+  <path d="M494 174V200m-5-5 5 5 5-5" fill="none" stroke="#066A60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4: Halation & Bloom (Bottom-Right inside Linear Zone) -->
+  <rect x="408" y="204" width="172" height="72" rx="7" fill="#F9E6DF" stroke="#DDA899" stroke-width="1.3"/>
+  <text x="494" y="228" font-size="15.5" font-weight="700" fill="#A13C26" text-anchor="middle">4. 辉光与柔光散射</text>
+  <text x="494" y="248" font-size="12.5" font-weight="550" fill="#2F302C" text-anchor="middle">红通道高阈值双尺度辉光</text>
+  <text x="494" y="265" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">全通道高亮大核柔光</text>
+
+  <!-- Arrow 4 -> 5 (Right to Left) -->
+  <path d="M408 240H384m5-5-5 5 5 5" fill="none" stroke="#066A60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 5: Two-Stage Color & Filmic Curve -->
+  <rect x="206" y="204" width="174" height="72" rx="7" fill="#E5F1EE" stroke="#066A60" stroke-width="1.5"/>
+  <text x="293" y="228" font-size="15.5" font-weight="700" fill="#066A60" text-anchor="middle">5. 两步冲印与曲线</text>
+  <text x="293" y="248" font-size="12.5" font-weight="550" fill="#2F302C" text-anchor="middle">色温偏移 · 3D LUT 插值</text>
+  <text x="293" y="265" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">对数 S 型软膝与灰雾</text>
+
+  <!-- Row 3: Step 6 (Grain) -> Step 7 (Encode back to sRGB) -->
+  <path d="M293 276V310m-5-5 5 5 5-5" fill="none" stroke="#066A60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 6: Silver Halide Grain -->
+  <rect x="206" y="314" width="174" height="72" rx="7" fill="#E5F1EE" stroke="#9EC7BD" stroke-width="1.4"/>
+  <text x="293" y="338" font-size="15.5" font-weight="700" fill="#066A60" text-anchor="middle">6. 银盐团簇颗粒</text>
+  <text x="293" y="358" font-size="12.5" font-weight="550" fill="#2F302C" text-anchor="middle">按画幅毫米缩放频率</text>
+  <text x="293" y="375" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">中间调钟形 + 暗部禁彩噪</text>
+
+  <!-- Arrow 6 -> 7 -->
+  <path d="M380 350H404m-5-5 5 5-5 5" fill="none" stroke="#2F302C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 7: Output sRGB Encode -->
+  <rect x="408" y="314" width="186" height="72" rx="7" fill="#F6E6BD" stroke="#D8BE80" stroke-width="1.4"/>
+  <text x="501" y="338" font-size="15.5" font-weight="700" fill="#8C5917" text-anchor="middle">7. 输出编码成片</text>
+  <text x="501" y="358" font-size="12.5" font-weight="600" fill="#2F302C" text-anchor="middle" class="mono">Linear → sRGB</text>
+  <text x="501" y="375" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">分段伽马压缩交由屏幕显示</text>
+
+  <!-- Warning / Non-commutativity Note on Bottom Left -->
+  <rect x="26" y="314" width="164" height="72" rx="7" fill="#FFFEF8" stroke="#D7D0C3" stroke-width="1.3"/>
+  <text x="108" y="339" font-size="13.5" font-weight="700" fill="#A13C26" text-anchor="middle">常见顺序翻车点</text>
+  <text x="108" y="358" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">先加颗粒再拉高反差曲线</text>
+  <text x="108" y="374" font-size="12" font-weight="500" fill="#645F56" text-anchor="middle">或在 sRGB 里直接涂红晕</text>
+
+  <text x="310" y="416" font-size="18.5" font-weight="600" fill="#2F302C" text-anchor="middle">顺着光子走过的路：先光学与线性散射，再冲印显色，最后铺入颗粒</text>
+</svg>
