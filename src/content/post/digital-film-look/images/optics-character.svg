@@ -2,8 +2,8 @@
   <title id="title">现代计算摄影采用高频过冲白边锐化与抠图高斯模糊；胶片光学则表现为压高频提中频的油润边缘、圆盘弥散圆散景、径向微色差与余弦四次方自然暗角</title>
   <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
   <rect x="0" y="0" width="620" height="446" fill="#FCF8EF"/>
-  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">为什么拍得“太清楚”，反而有塑料感？</text>
-  <text x="594" y="44" font-size="18" font-weight="600" fill="#066A60" text-anchor="end" class="mono">MTF · Bokeh · CA</text>
+  <text x="26" y="44" font-size="20.5" font-weight="700" fill="#2F302C">为什么拍得“太清楚”，反而有塑料感？</text>
+  <text x="594" y="44" font-size="17" font-weight="600" fill="#066A60" text-anchor="end" class="mono">MTF · Bokeh · CA</text>
   <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
 
   <!-- Left Card: Digital / Computational Look -->

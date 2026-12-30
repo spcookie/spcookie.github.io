@@ -2,8 +2,8 @@
   <title id="title">假颗粒与数码白噪声：按固定像素网格均匀叠加随机噪点，暗部冒出红绿杂色，高光发脏，且物体锯齿边缘依然生硬</title>
   <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
   <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
-  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">放大看纹理：为什么普通噪点贴图很假？</text>
-  <text x="594" y="44" font-size="18" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">pixel + rand()</text>
+  <text x="26" y="44" font-size="21" font-weight="700" fill="#2F302C">放大看纹理：普通噪点贴图假在哪？</text>
+  <text x="594" y="44" font-size="17" font-weight="600" fill="#A13C26" text-anchor="end" class="mono">pixel + rand()</text>
   <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
 
   <!-- Left Card: 8x Zoom Pixel Grid Cross-section -->

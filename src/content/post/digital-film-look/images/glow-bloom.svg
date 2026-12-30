@@ -2,8 +2,8 @@
   <title id="title">柔光（Bloom）的光学路径：强光在穿过老镜头镜片与镀膜时发生全通道漫射，在底片前方形成与光源同色的柔和雾气</title>
   <style>text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.mono{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
   <rect x="0" y="0" width="620" height="430" fill="#FCF8EF"/>
-  <text x="26" y="44" font-size="22" font-weight="700" fill="#2F302C">镜头前的雾气：柔光（Bloom）在哪发生？</text>
-  <text x="594" y="44" font-size="18" font-weight="600" fill="#395D79" text-anchor="end" class="mono">Linear RGB Bloom</text>
+  <text x="26" y="44" font-size="21" font-weight="700" fill="#2F302C">镜头前的雾气：柔光在哪发生？</text>
+  <text x="594" y="44" font-size="17" font-weight="600" fill="#395D79" text-anchor="end" class="mono">Linear RGB Bloom</text>
   <path d="M26 63H594" fill="none" stroke="#D7D0C3" stroke-width="1.4" stroke-linecap="round"/>
 
   <!-- Left Card: Optical Cross-section -->
